@@ -16,10 +16,10 @@ from chunker import make_chunks
 from token_count import MODEL, NUM_CTX, raw_count, read_docs, special_tokens, split_sentences
 
 TEMPERATURE, SEED = 0, 42
-FINAL_WORDS, FINAL_NUM_PREDICT = 600, 1000  # same target for every document and for the baseline
+FINAL_WORDS, FINAL_NUM_PREDICT = 500, 1000  # same target for every document and for the baseline
 PROMPT_MARGIN = 200                         # room for the instructions and the chat template
 INPUT_BUDGET = NUM_CTX - FINAL_NUM_PREDICT - PROMPT_MARGIN
-MAP_WORDS_PER_TOKEN = 0.06                  # low on purpose: gemma3 wrote about 1.5x the requested length
+MAP_WORDS_PER_TOKEN = 0.05                  # low on purpose: gemma3 wrote about 1.5x the requested length
 OUT_DIR = Path("project_3_summarization/data/outputs")
 
 SECTION_SYSTEM = (
