@@ -8,6 +8,8 @@ import argparse
 
 from token_count import raw_count, read_docs, special_tokens, split_sentences
 
+MIN_LAST_SHARE = 0.25  # a last chunk below this share of the budget joins the previous one
+
 
 def make_chunks(sentences, counts, budget):
     """Greedy packing: add sentences in order until the next one would exceed the budget."""
@@ -21,7 +23,13 @@ def make_chunks(sentences, counts, budget):
         current.append(sentence)
         size += tokens
     if current:  # the last chunk is usually shorter than the budget
-        chunks.append({"text": " ".join(current), "sentences": len(current), "tokens": size})
+        last = {"text": " ".join(current), "sentences": len(current), "tokens": size}
+        if chunks and size < MIN_LAST_SHARE * budget:
+            # too little text to summarize on its own: the previous chunk may exceed the budget slightly
+            previous = chunks.pop()
+            last = {key: previous[key] + last[key] for key in ("sentences", "tokens")}
+            last["text"] = previous["text"] + " " + " ".join(current)
+        chunks.append(last)
     return chunks
 
 
