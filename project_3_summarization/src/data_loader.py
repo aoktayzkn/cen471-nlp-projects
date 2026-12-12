@@ -8,6 +8,7 @@ Run from the repository root:
 """
 import json
 import random
+import re
 from pathlib import Path
 
 from datasets import load_dataset
@@ -19,12 +20,26 @@ SIZES = {"val": ("validation", 1), "test": ("test", 5)}
 MIN_WORDS, MAX_WORDS = 9000, 15000  # report length filter (state this in the report)
 OUTPUT_DIR = Path("project_3_summarization/data/raw")
 
+# Some reports hold UTF-8 bytes that were read as Latin-1 (a section sign shows up as two characters).
+# This matches only character runs that have the shape of one UTF-8 byte sequence.
+BROKEN = re.compile("[\xc2-\xdf][\x80-\xbf]|[\xe0-\xef][\x80-\xbf]{2}|[\xf0-\xf4][\x80-\xbf]{3}")
+
+
+def repair(text):
+    """Re-read each broken run as UTF-8 and leave all other characters untouched."""
+    def decode(match):
+        try:
+            return match.group().encode("latin-1").decode("utf-8")
+        except UnicodeDecodeError:
+            return match.group()
+    return BROKEN.sub(decode, text)
+
 
 def select(rows, n, seed=SEED):
     """Keep reports inside the length range, then take a seeded random sample."""
     pool = []
     for index, row in enumerate(rows):
-        report, summary = row["report"].strip(), row["summary"].strip()
+        report, summary = repair(row["report"]).strip(), repair(row["summary"]).strip()
         if summary and MIN_WORDS <= len(report.split()) <= MAX_WORDS:
             pool.append({"id": index, "report": report, "summary": summary})
     if len(pool) < n:
