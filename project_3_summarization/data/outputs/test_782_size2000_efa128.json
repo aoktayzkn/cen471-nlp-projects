@@ -1,0 +1,128 @@
+{
+  "doc_id": 782,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "gemma3:4b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1985,
+      "sentences": 50
+    },
+    {
+      "tokens": 1969,
+      "sentences": 54
+    },
+    {
+      "tokens": 1969,
+      "sentences": 53
+    },
+    {
+      "tokens": 1988,
+      "sentences": 53
+    },
+    {
+      "tokens": 1978,
+      "sentences": 55
+    },
+    {
+      "tokens": 1961,
+      "sentences": 61
+    },
+    {
+      "tokens": 1803,
+      "sentences": 53
+    },
+    {
+      "tokens": 774,
+      "sentences": 1
+    }
+  ],
+  "map": [
+    {
+      "text": "Over the past 30 years, pilot confusion due to automated cockpit systems has contributed to numerous accidents. The 2018 and 2019 Boeing 737 Max accidents, grounded worldwide, triggered investigations into cockpit design, aircraft certification, and regulatory roles. Key policy issues include adequate standards for pilot training, safe system design with fault tolerance, and the FAA’s certification process. The report highlights the increasing reliance on automated features in modern jetliners, leading to potential misuse or inadequate responses when automation malfunctions. \n\nHistorically, the U.S. commercial airline safety record has been unsurpassed, with a rate of 0.44 accidents per 100,000 flight departures between 2008 and 2017.  Prior to 1996, concerns arose after the Valujet flight 592 crash, leading to the Federal Aviation Reauthorization Act and the establishment of the Gore Commission. The Gore Commission advocated for streamlined certification, performance-based regulations, and human factors training. \n\nFollowing the 2009 Southwest Airlines engine failure, the Airline Safety and Federal Aviation Administration Extension Act of 2010 mandated increased pilot flight time requirements. Despite improvements, safety concerns remain in regions like Africa and the Asia-Pacific, where accident rates have historically been higher than the global average, with ICAO and IATA expressing continued concern. Worldwide, the fatal accident rate dropped from 4.2 per million flights in 1977 to 0.4 per million flights in 2017.",
+      "prompt_tokens": 2060,
+      "output_tokens": 326,
+      "seconds": 3.88,
+      "cut_off": false
+    },
+    {
+      "text": "Following two high-profile Boeing 737 Max crashes in 2018 and 2019, global commercial airline safety has been scrutinized. Lax regulatory oversight and poor flight crew performance in regions like Southeast Asia, including the Philippines and Indonesia, have contributed to high accident rates. The FAA’s role in certifying the 737 Max aircraft brought increased attention to its certification process and broader aircraft type certification practices. \n\nRecent advancements in aircraft systems, such as flight deck automation and autopilot technology, have improved safety over the past three decades. However, these same systems have been linked to accidents, particularly when combined with pilot error. Modern aircraft utilize complex computer systems that analyze pilot inputs, environmental factors, and aircraft states to ensure safe operation. \n\nFly-by-wire technology, introduced with the Airbus A320 in 1988, is a key feature of many modern aircraft. It uses sensors and computers to control flight surfaces, offering advantages like reduced weight and redundancy. Redundancy is achieved through multiple flight data computers that cross-check information. These systems continuously monitor the aircraft’s flight envelope – its operational limits – to prevent unsafe maneuvers. The design of these systems, coupled with pilot understanding of their operation, is a critical safety consideration, as highlighted by the 1994 China Airlines crash, where an inadvertent activation of the autothrottle system contributed to the accident.",
+      "prompt_tokens": 2044,
+      "output_tokens": 292,
+      "seconds": 3.61,
+      "cut_off": false
+    },
+    {
+      "text": "The report details recurring issues with automated flight guidance systems and their impact on pilot awareness and control. Investigations into several high-profile accidents, including Air France Flight 447 (June 1, 2009), Asiana Airlines Flight 302 (July 6, 2013), and Lion Air Flight 610 and Ethiopian Airlines Flight 302 (March 10 & March 10, 2019), highlighted deficiencies in system design and pilot training. The Air France crash, involving an Airbus A330, stemmed from icing on pitot tubes leading to autopilot disconnection and an alternate law activation, resulting in a stall. The Asiana crash involved autopilot and autothrottle complexities contributing to a low-altitude impact. The Ethiopian Airlines crashes mirrored these issues, with discrepancies between angle-of-attack sensors triggering MCAS commands and destabilizing the aircraft. \n\nThese incidents prompted the FAA to revise certification requirements in 2006, mandating quick disengagement controls and limiting transient changes to aircraft flight paths. Following the 737 Max crashes, the FAA grounded all 737 Max aircraft in March 2019 due to concerns about the MCAS system’s reliance on a single angle-of-attack sensor and its potential for triggering dangerous maneuvers. The investigations revealed a lack of integration between the MCAS system and other flight control laws, contributing to pilot confusion and ultimately, the crashes.",
+      "prompt_tokens": 2044,
+      "output_tokens": 305,
+      "seconds": 3.72,
+      "cut_off": false
+    },
+    {
+      "text": "The Boeing 737 Max’s MCAS system, added to address longitudinal stability, operated based on data from a single angle-of-attack (AoA) sensor. Following data from Lion Air flight 610 and Ethiopian Airlines flight 302, it was suspected the system engaged due to faulty AoA sensor readings falsely indicating a nose-high attitude. The MCAS would then activate a nose-down pitch trim command, potentially countered by pilots, triggering a reset and repeat cycle. \n\nThe FAA, alongside NASA and foreign aviation authorities, formed the Joint Authorities Technical Review (JATR) led by Christopher Hart, convened in April 2019 to evaluate the 737 Max’s automated flight control system. The Department of Transportation’s Office of Inspector General initiated an audit of FAA’s certification process. \n\nFollowing the crashes, NTSB issued recommendations for Boeing and FAA to revise certification standards, incorporating pilot response assessments and exploring sensor fusion. Research highlighted pilot overconfidence in automation and potential confusion regarding automated features, raising concerns about training and standardization. The investigation extended to the Boeing 787 Dreamliner’s certification, prompting recommendations for early expert consultant involvement in the certification process.",
+      "prompt_tokens": 2063,
+      "output_tokens": 252,
+      "seconds": 3.2,
+      "cut_off": false
+    },
+    {
+      "text": "The FAA is implementing changes to pilot training following the Asiana Airlines flight 214 crash and subsequent NTSB recommendations. Section 2102 of the FAA Extension, Safety, and Security Act of 2016 directed the agency to verify automated systems monitoring and manual flying skills training. The Air Carrier Training Aviation Rulemaking Committee has recommended enhanced pilot monitoring and operational mode awareness training. FAA is incorporating these recommendations into airline training programs and considering rulemaking regarding cockpit interfaces. \n\nThe Aircraft Certification Service, staffed by approximately 1,330 engineers and inspectors, plays a key role in certifying aircraft designs and components. This process involves extensive testing and evaluations, overseen by FAA designees and consultants. Type certification, the initial step for new aircraft, is governed by 14 C.F.R §21.19. \n\nFlight Standardization Boards, like the Boeing 737 board, develop training standards and requirements, including Master Difference Requirements tables for variant aircraft. FAA Advisory Circular 120-53B guides these boards in evaluating training needs. A draft report from the Boeing 737 flight standardization board, released in April 2019, mandated MCAS training, including computer-based instruction and potential simulator training, sparking debate and raising questions about international training standards. Concerns were also raised regarding FAA inspector qualifications, highlighting the complexities of ensuring aviation safety.",
+      "prompt_tokens": 2053,
+      "output_tokens": 287,
+      "seconds": 3.59,
+      "cut_off": false
+    },
+    {
+      "text": "The FAA utilizes a system of delegated certification functions, relying on individuals and organizations like Boeing, Pratt & Whitney, and Honeywell to perform tasks related to aircraft type, production, and airworthiness certification. This practice dates back to the 1940s, formalized through programs like Designated Airworthiness Representatives (DARs) and Organizational Designated Airworthiness Representatives (ODARs), authorized under 49 U.S.C. §44702(d). The Organization Designation Authorization (ODA) program, established in 2005, formally allows companies to conduct a broad range of these delegated functions. Industry groups like SAE International and the Forum for Aeronautical Software contribute through technical committees and guidance documents, notably DO-178C. The International Organization for Standardization (ISO) TC 20 and SAE’s S-7 committee also play a role in setting standards. Since the 1990s, the Aviation Rulemaking Advisory Committee (ARAC) has advised the FAA on these matters, with recommendations leading to the ODA framework. The 2012 and 2018 FAA reauthorization acts have repeatedly directed FAA to improve the ODA program, particularly following the Boeing 737 Max crisis, with ongoing efforts to enhance efficiency and oversight.",
+      "prompt_tokens": 2036,
+      "output_tokens": 265,
+      "seconds": 3.36,
+      "cut_off": false
+    },
+    {
+      "text": "The FAA’s Operational Data Analytics (ODA) program has been subject to criticism, with some arguing it allows aircraft manufacturers like Boeing to self-certify product safety. In response to the 2012 law, P.L. 112-95, the FAA established rulemaking committees and recommended expanding ODA to include noise and emissions certification. Reforms mandated by the 2018 FAA act, P.L. 115-254, included establishing the Safety Oversight and Certification Advisory Committee and setting performance objectives for certification. Following the Boeing 737 Max grounding, scrutiny intensified, particularly regarding delegation authorities. \n\nSenator Markey’s Safety is Not for Sale Act of 2019 proposes requiring manufacturers to include certain safety features at no additional cost. International cooperation is crucial, with the FAA accepting EASA certification for Airbus aircraft and vice versa. However, differing views between agencies, exemplified by the ongoing Boeing 737 Max review, can create uncertainty. Pilot training also raises concerns, with debates surrounding the level of system knowledge pilots should possess, particularly regarding automated systems. ICAO sets international standards, but individual countries retain significant control over pilot licensing and training, leading to variations in experience levels globally.",
+      "prompt_tokens": 1878,
+      "output_tokens": 257,
+      "seconds": 3.22,
+      "cut_off": false
+    },
+    {
+      "text": "During the 1990s, numerous U.S. air carrier accidents involving passenger fatalities occurred. These included crashes like USAir 1493 and Skywest 5569 in 1991, United 585 in 1991, and ValuJet 592 in 1996, alongside others involving airlines such as Atlantic Southeast, American Eagle, Northwest, and TWA.",
+      "prompt_tokens": 849,
+      "output_tokens": 94,
+      "seconds": 1.28,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Over the past 30 years, the safety of commercial aviation has seen significant fluctuations, marked by periods of exceptional performance followed by critical incidents. Initially, the U.S. commercial airline safety record was outstanding, with a rate of 0.44 accidents per 100,000 flight departures between 2008 and 2017. However, this stability was disrupted by a series of accidents, notably the Valujet Flight 592 crash in 1996, which prompted the Federal Aviation Reauthorization Act and the establishment of the Gore Commission. \n\nThe Gore Commission advocated for streamlined certification, performance-based regulations, and enhanced human factors training, aiming to address concerns arising from previous accidents. Following the 2009 Southwest Airlines engine failure, the Airline Safety and Federal Aviation Administration Extension Act of 2010 mandated increased pilot flight time requirements, a response to perceived shortcomings in pilot training. Despite these efforts, safety concerns persisted, particularly in regions like Africa and the Asia-Pacific, where accident rates historically exceeded the global average, prompting continued concern from organizations like the International Civil Aviation Organization (ICAO) and the International Air Transport Association (IATA). \n\nThe 2018 and 2019 Boeing 737 Max accidents dramatically shifted the focus of aviation safety. These crashes, which grounded aircraft worldwide, exposed vulnerabilities in cockpit design, aircraft certification, and the FAA’s role. A key issue was the increasing reliance on automated features in modern jetliners, leading to potential misuse or inadequate responses when automation malfunctioned. The design of fly-by-wire technology, introduced with the Airbus A320, aimed to improve safety through redundancy and computer control, but this technology was implicated in several accidents, including the 1994 China Airlines crash, where an inadvertent activation of the autothrottle system contributed to the accident. \n\nThe investigations into high-profile accidents, including Air France Flight 447, Asiana Airlines Flight 302, and Lion Air Flight 610 and Ethiopian Airlines Flight 302, highlighted deficiencies in system design and pilot training. The Ethiopian Airlines crashes, in particular, revealed discrepancies between angle-of-attack sensors triggering MCAS commands, destabilizing the aircraft. Following these events, the FAA revised certification requirements in 2006, mandating quick disengagement controls and limiting transient changes to aircraft flight paths. \n\nThe Boeing 737 Max’s MCAS system, designed to address longitudinal stability, relied on a single angle-of-attack (AoA) sensor, which, as evidenced by the Lion Air and Ethiopian Airlines crashes, could lead to dangerous maneuvers if the sensor provided faulty data. The Joint Authorities Technical Review (JATR) was convened to evaluate the system, and the FAA initiated an audit of its certification process. \n\nFollowing the 737 Max grounding, the NTSB issued recommendations for Boeing and the FAA to revise certification standards, incorporating pilot response assessments and exploring sensor fusion. The FAA is now implementing changes to pilot training, incorporating recommendations from the Air Carrier Training Aviation Rulemaking Committee and addressing concerns about pilot overconfidence in automation. The Aircraft Certification Service, responsible for certifying aircraft designs, plays a crucial role in this process, and ongoing efforts are focused on improving oversight and efficiency, particularly in light of the Boeing 737 Max crisis.",
+    "prompt_tokens": 2156,
+    "output_tokens": 706,
+    "seconds": 7.94,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2895,
+    "sentences": 76,
+    "text": "This report details the evolving challenges and ongoing debates surrounding aircraft certification and pilot training in the face of increasingly complex flight control systems. The core of the report focuses on the need for improved standards, regulations, and certification processes within the aviation industry, particularly following recent high-profile incidents.\n\nInitially, the report establishes the historical context, highlighting a 30-year trend of pilot confusion stemming from the unintended behaviors of automated cockpit systems. This confusion has been linked to several accidents and safety incidents, most notably the 2018 and 2019 crashes involving the Boeing 737 Max aircraft. These events triggered investigations and broader policy inquiries into the design and certification of commercial airplanes. The report identifies three key policy issues: the adequacy of cockpit interface standards and pilot training, the safety design of aircraft systems and sensors, and the FAA’s role in the certification process for new technologies. \n\nMoving into the middle section, the report emphasizes the increasing complexity of modern jetliners and their reliance on automation. It explains how pilots’ lack of understanding of these automated systems, or the unforeseen consequences of complex designs, have contributed to accidents. The 737 Max crashes served as a catalyst, prompting a re-evaluation of certification practices globally. The report details the efforts to improve safety through performance-based regulations, emphasizing human factors and training to address the interaction between pilots and evolving technologies. It references the Gore Commission’s 1996 report, which advocated for streamlining certification processes, establishing continuous safety improvement standards, and developing better analytical techniques. This commission’s recommendations, along with subsequent legislation like the Airline Safety and Federal Aviation Administration Extension Act of 2010, aimed to reduce accident rates and improve pilot training, particularly in the regional airline sector where safety incidents had been a concern. The report highlights the ongoing challenges in Africa and the Asia-Pacific region, where accident rates remained higher due to regulatory oversight and pilot performance issues. \n\nFinally, the report concludes by reiterating the overall progress in commercial aviation safety over the past three decades, largely due to advancements in flight control systems and automation. It acknowledges the paradoxical situation where these advancements, while enhancing safety, can also contribute to accidents if not properly understood and managed. The report underscores the importance of continued vigilance and investment in safety improvements, particularly in regions where safety indicators remain a concern. It concludes with a reminder that while commercial airline safety has shown overall improvements, ongoing scrutiny and a focus on human factors and system understanding are crucial to maintaining this progress.",
+    "prompt_tokens": 2974,
+    "output_tokens": 513,
+    "seconds": 6.25,
+    "cut_off": false
+  }
+}
