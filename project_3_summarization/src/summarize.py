@@ -19,7 +19,7 @@ TEMPERATURE, SEED = 0, 42
 FINAL_WORDS, FINAL_NUM_PREDICT = 600, 1000  # same target for every document and for the baseline
 PROMPT_MARGIN = 200                         # room for the instructions and the chat template
 INPUT_BUDGET = NUM_CTX - FINAL_NUM_PREDICT - PROMPT_MARGIN
-MAP_WORDS_PER_TOKEN = 0.11                  # about 15% of the chunk (one token is about 0.75 words)
+MAP_WORDS_PER_TOKEN = 0.06                  # low on purpose: gemma3 wrote about 1.5x the requested length
 OUT_DIR = Path("project_3_summarization/data/outputs")
 
 SECTION_SYSTEM = (
