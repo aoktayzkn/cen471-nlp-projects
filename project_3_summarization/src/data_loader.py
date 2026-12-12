@@ -23,10 +23,10 @@ OUTPUT_DIR = Path("project_3_summarization/data/raw")
 def select(rows, n, seed=SEED):
     """Keep reports inside the length range, then take a seeded random sample."""
     pool = []
-    for row in rows:
+    for index, row in enumerate(rows):
         report, summary = row["report"].strip(), row["summary"].strip()
         if summary and MIN_WORDS <= len(report.split()) <= MAX_WORDS:
-            pool.append({"id": row["id"], "report": report, "summary": summary})
+            pool.append({"id": index, "report": report, "summary": summary})
     if len(pool) < n:
         raise ValueError(f"Only {len(pool)} usable reports, {n} requested")
     print(f"{len(pool)} reports have {MIN_WORDS}-{MAX_WORDS} words")
