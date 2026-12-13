@@ -1,7 +1,7 @@
 ﻿id;region;position_percent;case;key_fact;map_reduce_2000;map_reduce_1000;baseline
 1;beginning;2;Flowers v. Mississippi;"Striking a black juror was motivated by discriminatory intent; the conviction cannot stand";no;no;yes
 2;beginning;7;Madison v. Alabama;Not remembering the crime does not bar execution, but dementia can if there is no rational understanding;yes;yes;wrong
-3;beginning;11;Moore v. Texas;The Texas court again erred in rejecting the intellectual-disability claim;yes;yes;wrong
+3;beginning;11;Moore v. Texas;The Texas court again erred in rejecting the intellectual-disability claim;wrong;yes;wrong
 4;beginning;17;Shoop v. Hill;Precedent decided after the state proceedings cannot be used for federal habeas relief;wrong;no;yes
 5;beginning;19;Bucklew v. Precythe;A method-of-execution challenge must show severe pain and a feasible, readily available alternative;wrong;no;wrong
 6;middle;39;Stokeling v. United States;Florida robbery counts as a violent felony under the ACCA elements clause;wrong;no;no
