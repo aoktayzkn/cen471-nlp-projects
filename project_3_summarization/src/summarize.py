@@ -19,6 +19,8 @@ from token_count import (MODEL, NUM_CTX, current_model, model_suffix, raw_count,
 TEMPERATURE, SEED = 0, 42
 # qwen3.5 ships with presence_penalty 1.5, which discourages repeating names and terms
 MODEL_OPTIONS = {"qwen3.5:9b": {"presence_penalty": 0}}
+# qwen3.5 writes longer than asked; a higher cap only avoids cutting its final summary off
+FINAL_CAP = {"qwen3.5:9b": 1100}
 FINAL_WORDS, FINAL_NUM_PREDICT = 500, 1000  # same target for every document and for the baseline
 PROMPT_MARGIN = 200                         # room for the instructions and the chat template
 INPUT_BUDGET = NUM_CTX - FINAL_NUM_PREDICT - PROMPT_MARGIN
@@ -67,9 +69,13 @@ def summarize_section(text, tokens):
     return generate(SECTION_SYSTEM, user, num_predict=round(tokens * 0.3) + 100)
 
 
+def final_num_predict():
+    return FINAL_CAP.get(current_model(), FINAL_NUM_PREDICT)
+
+
 def summarize_final(text):
     user = f"Write a summary of about {FINAL_WORDS} words of the following text.\n\n{text}"
-    return generate(FINAL_SYSTEM, user, FINAL_NUM_PREDICT)
+    return generate(FINAL_SYSTEM, user, final_num_predict())
 
 
 def reduce_summaries(parts):
@@ -95,7 +101,7 @@ def run_settings():
         **thinking_off(),
         "ollama_version": (version.stdout + version.stderr).strip(),
         "temperature": TEMPERATURE, "seed": SEED, "num_ctx": NUM_CTX,
-        "final_words": FINAL_WORDS, "final_num_predict": FINAL_NUM_PREDICT,
+        "final_words": FINAL_WORDS, "final_num_predict": final_num_predict(),
         "input_budget": INPUT_BUDGET, "map_words_per_token": MAP_WORDS_PER_TOKEN,
         "section_system": SECTION_SYSTEM, "final_system": FINAL_SYSTEM,
     }
