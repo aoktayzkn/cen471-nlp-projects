@@ -13,9 +13,12 @@ from pathlib import Path
 import ollama
 
 from chunker import make_chunks
-from token_count import MODEL, NUM_CTX, raw_count, read_docs, special_tokens, split_sentences
+from token_count import (MODEL, NUM_CTX, current_model, model_suffix, raw_count, read_docs,
+                         special_tokens, split_sentences, thinking_off, use_model)
 
 TEMPERATURE, SEED = 0, 42
+# qwen3.5 ships with presence_penalty 1.5, which discourages repeating names and terms
+MODEL_OPTIONS = {"qwen3.5:9b": {"presence_penalty": 0}}
 FINAL_WORDS, FINAL_NUM_PREDICT = 500, 1000  # same target for every document and for the baseline
 PROMPT_MARGIN = 200                         # room for the instructions and the chat template
 INPUT_BUDGET = NUM_CTX - FINAL_NUM_PREDICT - PROMPT_MARGIN
@@ -39,10 +42,11 @@ FINAL_SYSTEM = (
 def generate(system, user, num_predict):
     """One chat call. Stops if the input and the answer could not both fit into num_ctx."""
     response = ollama.chat(
-        model=MODEL,
+        model=current_model(),
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-        options={"temperature": TEMPERATURE, "seed": SEED,
-                 "num_ctx": NUM_CTX, "num_predict": num_predict},
+        options={"temperature": TEMPERATURE, "seed": SEED, "num_ctx": NUM_CTX,
+                 "num_predict": num_predict, **MODEL_OPTIONS.get(current_model(), {})},
+        **thinking_off(),
     )
     prompt_tokens = response["prompt_eval_count"]
     if prompt_tokens + num_predict > NUM_CTX:
@@ -85,8 +89,10 @@ def run_settings():
     """Details needed to reproduce the run."""
     version = subprocess.run(["ollama", "--version"], capture_output=True, text=True, timeout=15)
     return {
-        "model": MODEL,
-        "quantization": ollama.show(MODEL)["details"]["quantization_level"],
+        "model": current_model(),
+        "quantization": ollama.show(current_model())["details"]["quantization_level"],
+        **MODEL_OPTIONS.get(current_model(), {}),
+        **thinking_off(),
         "ollama_version": (version.stdout + version.stderr).strip(),
         "temperature": TEMPERATURE, "seed": SEED, "num_ctx": NUM_CTX,
         "final_words": FINAL_WORDS, "final_num_predict": FINAL_NUM_PREDICT,
@@ -106,7 +112,9 @@ def main():
     parser.add_argument("--split", choices=["val", "test"], default="val")
     parser.add_argument("--id", type=int, help="document id (default: first document of the split)")
     parser.add_argument("--size", type=int, default=2000, help="token budget of a chunk")
+    parser.add_argument("--model", default=MODEL)
     args = parser.parse_args()
+    use_model(args.model)
 
     docs = read_docs(args.split)
     doc = next((d for d in docs if args.id in (None, d["id"])), None)
@@ -142,7 +150,7 @@ def main():
     }
     # changed settings or prompts give a new file name, so earlier runs are not overwritten
     tag = hashlib.sha1(json.dumps(settings, sort_keys=True).encode()).hexdigest()[:6]
-    path = OUT_DIR / f"{args.split}_{doc['id']}_size{args.size}_{tag}.json"
+    path = OUT_DIR / f"{args.split}_{doc['id']}_size{args.size}{model_suffix()}_{tag}.json"
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"\nFINAL SUMMARY\n{final['text']}\n\nBASELINE SUMMARY\n{baseline['text']}\n\nSaved {path}")

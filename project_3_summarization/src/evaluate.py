@@ -43,6 +43,7 @@ def main():
         for system, key in (("map_reduce", "final"), ("baseline", "baseline")):
             summary = run[key]["text"]
             rows.append({
+                "model": run["settings"]["model"],
                 "doc_id": run["doc_id"],
                 "chunk_size": run["chunk_size"],
                 "map_words_per_token": run["settings"]["map_words_per_token"],
@@ -55,10 +56,10 @@ def main():
     if not rows:
         raise SystemExit(f"No {args.split} outputs in {OUT_DIR}. Run summarize.py first.")
 
-    print("doc  size  map   words  system      len | R1 R/F1     | R2 R/F1     | RL R/F1")
+    print("model        doc  size  map   words  system      len | R1 R/F1     | R2 R/F1     | RL R/F1")
     for r in rows:
         scores = " | ".join(f"{r[m + '_r']:5.1f}/{r[m + '_f1']:5.1f}" for m in METRICS)
-        print(f"{r['doc_id']:<4} {r['chunk_size']:<5} {r['map_words_per_token']:<5} "
+        print(f"{r['model']:<12} {r['doc_id']:<4} {r['chunk_size']:<5} {r['map_words_per_token']:<5} "
               f"{r['final_words']:<6} {r['system']:<10} {r['words']:>4} | {scores}"
               f"{'  CUT OFF' if r['cut_off'] else ''}")
 

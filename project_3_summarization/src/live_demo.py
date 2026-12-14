@@ -11,7 +11,7 @@ from rouge_score import rouge_scorer
 from chunker import make_chunks
 from evaluate import METRICS, score
 from summarize import FINAL_SYSTEM, generate, reduce_summaries, run_settings, summarize_section
-from token_count import NUM_CTX, raw_count, read_docs, special_tokens, split_sentences
+from token_count import MODEL, NUM_CTX, raw_count, read_docs, special_tokens, split_sentences, use_model
 
 PART_TOKENS = 6000  # enough for at least 3 chunks of 2000 tokens
 SIZES = [2000, 1000]
@@ -44,7 +44,9 @@ def main():
     parser.add_argument("--split", choices=["val", "test"], default="test")
     parser.add_argument("--id", type=int, help="document id (default: first document of the split)")
     parser.add_argument("--start", type=float, default=0.0, help="where the part begins, 0 to 0.6")
+    parser.add_argument("--model", default=MODEL)
     args = parser.parse_args()
+    use_model(args.model)
     if not 0 <= args.start <= 0.6:
         raise SystemExit("--start must be between 0 and 0.6, so that the part is long enough")
 

@@ -6,7 +6,7 @@ Run from the repository root:
 """
 import argparse
 
-from token_count import raw_count, read_docs, special_tokens, split_sentences
+from token_count import MODEL, raw_count, read_docs, special_tokens, split_sentences, use_model
 
 MIN_LAST_SHARE = 0.25  # a last chunk below this share of the budget joins the previous one
 
@@ -46,7 +46,9 @@ def main():
     parser.add_argument("--split", choices=["val", "test"], default="test")
     parser.add_argument("--id", type=int, help="document id (default: first document of the split)")
     parser.add_argument("--size", type=int, default=2000, help="token budget of a chunk")
+    parser.add_argument("--model", default=MODEL, help="model whose tokenizer counts the tokens")
     args = parser.parse_args()
+    use_model(args.model)
 
     docs = read_docs(args.split)
     doc = next((d for d in docs if args.id in (None, d["id"])), None)
