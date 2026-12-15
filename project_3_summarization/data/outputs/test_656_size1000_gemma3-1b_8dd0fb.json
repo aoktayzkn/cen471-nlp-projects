@@ -1,0 +1,222 @@
+{
+  "doc_id": 656,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 986,
+      "sentences": 32
+    },
+    {
+      "tokens": 996,
+      "sentences": 30
+    },
+    {
+      "tokens": 971,
+      "sentences": 31
+    },
+    {
+      "tokens": 957,
+      "sentences": 24
+    },
+    {
+      "tokens": 996,
+      "sentences": 26
+    },
+    {
+      "tokens": 985,
+      "sentences": 28
+    },
+    {
+      "tokens": 996,
+      "sentences": 32
+    },
+    {
+      "tokens": 964,
+      "sentences": 26
+    },
+    {
+      "tokens": 984,
+      "sentences": 27
+    },
+    {
+      "tokens": 968,
+      "sentences": 25
+    },
+    {
+      "tokens": 980,
+      "sentences": 35
+    },
+    {
+      "tokens": 1000,
+      "sentences": 43
+    },
+    {
+      "tokens": 992,
+      "sentences": 21
+    },
+    {
+      "tokens": 989,
+      "sentences": 39
+    },
+    {
+      "tokens": 1030,
+      "sentences": 29
+    }
+  ],
+  "map": [
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe Supreme Court reviewed twenty criminal law cases concerning sentencing, pretrial questions, and federal firearms laws. The Court largely relied on existing case law to dispense with capital punishment cases. Five cases focused on drunk driving, double jeopardy, and law enforcement officers’ conduct. Two cases addressed congressional intent in firearms and sex offender cases. An ineffective assistance of counsel decision was included. The Court held that the State’s use of peremptory challenges in the Flowers case, which involved a mentally impaired defendant, was not motivated by race. The Court also ruled that the “clearly established Supreme Court precedent” exception to habeas relief applied to state inmates. The Court emphasized the importance of the Baze-Glossip standards in challenging methods of execution.",
+      "prompt_tokens": 1058,
+      "output_tokens": 160,
+      "seconds": 0.88,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe case centers on Madison’s mental health challenges, stemming from a stroke and a history of violent behavior. The Supreme Court’s decision, stemming from Ford and Panetti cases, dictates that the Eighth Amendment prohibits execution if Madison’s competency is compromised due to dementia or delusion, rather than a specific crime.\n\nMadison suffered a series of strokes that eroded his mental capacity, leading to a petition for a stay on his execution. The state court denied the stay, and Madison petitioned federal habeas corpus. The Supreme Court ruled that the state court’s interpretation of federal law was incorrect, emphasizing the importance of assessing whether Madison could understand the connection between his crime and the death sentence.\n\nThe Texas Court of Criminal Appeals again found Madison intellectually disabled, leading to a reversal and a new trial. The Supreme Court reaffirmed the Texas standard for intellectual disability, requiring a test related to intellectual functioning, adaptive deficits, and the onset of these deficits while a minor.",
+      "prompt_tokens": 1069,
+      "output_tokens": 208,
+      "seconds": 1.11,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court addressed a death-row challenge, citing five instances of the lower court misapplying the standard. The court rejected the lower court’s focus on adaptive strengths, emphasizing risk factors like childhood abuse and trauma. The court also found the state’s method of execution to be excessively painful, considering the challenged medical condition. The case involved a man who stole a car, raped his former girlfriend, and murdered someone, seeking a preliminary injunction to block his execution. The Court agreed with the state’s motion for summary judgment, concluding that the state’s method of execution posed a significant risk of severe pain, violating the Eighth Amendment.",
+      "prompt_tokens": 1043,
+      "output_tokens": 146,
+      "seconds": 0.81,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court, in 2019, addressed a case concerning the definition of “violent felony” under the ACCA. Justice Gorsuch rejected a challenge to the existing standard, arguing that the Court’s previous ruling in *Baze and Glossip* established that an Eighth Amendment analysis always compares alternative levels of suffering. The Court’s decision centered on three statutes: the ACCA, 18 U.S.C. § 924(e), 18 U.S.C. § 924(c), and 18 U.S.C. § 16. These statutes define crimes involving physical force against individuals or property, with specific elements and residual clauses.\n\nThe Court held that the ACCA’s definition of “violent felony” – encompassing burglary, arson, and extortion – is consistent with the Court’s previous ruling in *Taylor v. United States*.  The Court emphasized that the ACCA’s definition of “violent felony” is designed to ensure a significant risk of physical injury.  The case involved a defendant convicted of federal unlawful possession of a firearm, and the Court ruled that the state’s burglary conviction did not qualify as an ACCA burglary conviction due to the state’s specific definition of burglary.",
+      "prompt_tokens": 1029,
+      "output_tokens": 282,
+      "seconds": 1.47,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe Supreme Court vacated the Section 924(c) conviction of the defendant, David Davis, finding it unconstitutionally vague. The case centered on a gas station robbery where Davis was convicted of multiple offenses. The Court reasoned that the residual clause, which requires a categorical analysis, is problematic because it could be interpreted as requiring a case-specific approach, which undermines the intent of the law. The Court emphasized that the residual clause refers to an offense that risks physical force, and that Congress initially defined the “crime of violence” within the same statute. The Court also noted that the original language of the statute required a categorical analysis, and subsequent revisions have shifted this requirement. The Court’s decision supports a case-specific approach, consistent with the language of the ACCA.",
+      "prompt_tokens": 1069,
+      "output_tokens": 174,
+      "seconds": 0.93,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court unanimously overturned both appellate court decisions regarding the Tennessee statute’s application to the ACCA generic burglary definition. The Tennessee statute broadened the definition beyond the ACCA’s scope, rendering Sims’s Arkansas burglary convictions ineligible as ACCA predicate offenses. The Court emphasized that the ACCA’s generic definition focused on unlawful entry, while the Tennessee statute included the intent to commit a crime while remaining present.  Sims’s case, joined with Stitt’s, involved a guilty plea to a felon-in-possession charge, including convictions for drug offenses and residential burglary. The U.S. Court of Appeals for the Eighth Circuit held that Arkansas residential burglary definitions should be interpreted more broadly than the ACCA’s generic definition, thus rejecting Sims’s convictions. The Supreme Court affirmed this ruling, emphasizing the importance of the ACCA’s specific crime clause and the Court’s understanding of the risk of violent confrontations.",
+      "prompt_tokens": 1055,
+      "output_tokens": 208,
+      "seconds": 1.12,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe case of Stokeling challenges the application of the Florida robbery statute, which includes “sudden snatch” robbery. The U.S. Court of Appeals for the Eleventh Circuit reversed the district court’s decision, affirming the Eleventh Circuit’s earlier ruling. The Supreme Court, in a ruling by Justice Thomas, held that the ACCA’s elements clause encompasses robbery offenses requiring force, mirroring common-law robbery. This interpretation is based on the concept of “physical force” as a necessary component of robbery. The Indiana Supreme Court reversed the trial court’s decision, finding that the excessive fine clause should not be incorporated, as the U.S. Supreme Court had already addressed this issue. The Court traced the concept of excessive fines back to Magna Carta and English common law, emphasizing its importance for protecting liberty. The Court’s decision, stemming from the Privileges and Immunities Clause, reinforces the fundamental protection against government overreach.",
+      "prompt_tokens": 1069,
+      "output_tokens": 205,
+      "seconds": 1.09,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\n§ 3583, a federal statute, governs supervised release for inmates. It allows courts to revoke supervision based on violations of conditions, potentially up to a lifetime.  A court can impose a minimum of five years of imprisonment for sex offenses, such as Haymond’s case with child pornography.  The statute’s provisions, particularly Subsection 3583(k), increase the term of imprisonment beyond a reasonable doubt, requiring a judge to determine the length of the punishment.  The court found that Haymond’s cell phone data, discovered after a probation officer’s seizure, violated his release conditions, triggering a new sentencing.  The court ordered Haymond back to prison for five years, with a mandatory minimum, reflecting a new criminal offense. Justice Breyer concurred with the judgment, emphasizing that the statute’s features suggest a new crime rather than continuation of punishment.",
+      "prompt_tokens": 1036,
+      "output_tokens": 199,
+      "seconds": 1.06,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe U.S. federal government established supervised release for Mont, a former federal prisoner, following his term of five years.  He was sentenced to six years in prison upon being arrested for drug trafficking, with credit for the remaining time served in state pretrial detention.  The court revoked his supervised release and sentenced him to an additional 42 months.  This decision, based on the Sixth Circuit’s precedent, clarifies that supervised release begins after a conviction, even if the detention is credited as time served.  Justice Thomas emphasized that supervised release is a “conditional liberty” during good behavior, but it also carries the potential for punishment.  The Supreme Court, in a majority opinion, supported this interpretation, arguing that the statute doesn’t define the end of supervised release precisely.  The Court acknowledged supervised release is a “conditional liberty” but also recognized that it can be a punishment.",
+      "prompt_tokens": 1057,
+      "output_tokens": 197,
+      "seconds": 1.08,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text in approximately 48 words:\n\nThe U.S. Court of Appeals for the Eleventh Circuit affirmed Rehaif’s conviction, focusing on the government’s requirement to prove a defendant’s knowledge of their status, particularly regarding disqualified possessors. The Court emphasized the importance of congressional intent and limited application to jurisdictional elements, leaving the Eleventh Circuit to determine further.",
+      "prompt_tokens": 1040,
+      "output_tokens": 85,
+      "seconds": 0.54,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nFour Justices considered SORNA’s delegation of authority. Congress passed SORNA in 2006, designed to provide a federal registration system. The Attorney General authorized implementing regulations, including retroactive application. Gundy, a federal offender, was sentenced to prison for violating SORNA’s requirements. Maryland transferred him to a federal correctional facility.  Federal authorities transferred him to a federal halfway house in New York, and he was charged with interstate travel without registration. The Second Circuit reversed the district court’s dismissal, upholding the failure to register charge. The Supreme Court addressed four questions regarding SORNA’s delegation: whether convicted sex offenders are required to register, whether all offenders convicted before SORNA are required to register, whether a defendant violates 18 U.S.C. § 2250(a), and whether SORNA’s delegation to the Attorney General violates the nondelegation doctrine.",
+      "prompt_tokens": 1052,
+      "output_tokens": 202,
+      "seconds": 1.09,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court addressed the question of whether the Double Jeopardy Clause, which protects against prosecution for the same offense, should be applied in cases involving the warrantless performance of blood alcohol tests. Justice Gorsuch argued that the Court’s precedents have limited the scope of executive authority over such matters, suggesting that the dual sovereignty doctrine should be maintained. Justices Kagan and Alito emphasized the importance of upholding the Double Jeopardy Clause’s prohibition against prosecution under the same laws.\n\nThe Court reviewed cases like Gamble v. United States, Mitchell v. Wisconsin, and Nieves v. Bartlett, focusing on the Fourth Amendment’s protection against warrantless bodily intrusions.  The Court ultimately affirmed the Double Jeopardy Clause, citing the “same offence” principle and the historical precedent of the early Nineteenth Century cases that endorsed it.  The majority opinion, written by Justice Alito, referenced a continuous line of cases emphasizing the ban on prosecution under the same laws.\n\nThe Court’s decision centered on the balance between the executive’s authority to gather information and the individual’s right to privacy.",
+      "prompt_tokens": 1068,
+      "output_tokens": 232,
+      "seconds": 1.23,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nJustice Alito, for the four, addressed the Wisconsin case concerning the state’s interest in testing for intoxication. The court considered the circumstances surrounding a police officer’s arrest of Bartlett, who refused to speak to Officer Nieves. The officers’ probable cause to arrest Bartlett was found to be sufficient, leading to dismissal of the complaint. The court ultimately rejected the majority’s application of the “disparate-application exception” to the First Amendment retaliatory arrest claim, holding that the officer’s words – “Bet you wish you would have talked to me now” – were sufficient to establish the arrest. The case’s outcome, with concurrence from Justices Ginsburg and Kagan, underscores the importance of probable cause in determining whether a warrantless blood test is justified.",
+      "prompt_tokens": 1063,
+      "output_tokens": 171,
+      "seconds": 0.94,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nJustice Gorsuch and Justice Ginsburg concurred in part, while Justice Sotomayor dissented in part. The majority opinion centered on a Section 1983 claim alleging falsification of evidence against McDonough, who was arrested for forging absentee ballots. The court established that the statute of limitations for this claim began to run when McDonough was acquitted of the malicious prosecution charge.\n\nThe case involved a grand jury indictment and a mistrial trial. The court ruled that the statute of limitations for the fabrication claim began to run when McDonough became aware of the fabrication, not when he was acquitted. This led to the court of appeals affirming the Second Circuit’s decision. The Supreme Court is considering the issue of whether the statute of limitations begins with the claimant’s exoneration or knowledge of the fabrication.\n\nThe Court of Appeals defined the clearly established right at a high level of generality – that the right to be free of excessive force is clearly established. The case highlights a potential conflict between state and federal law regarding the length of the statute of limitations in Section 1983 cases.",
+      "prompt_tokens": 1060,
+      "output_tokens": 237,
+      "seconds": 1.23,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, adhering to the requested word count and focusing on key facts:\n\nThe U.S. Supreme Court reversed the district court’s decision regarding Officer Craig’s motion for summary judgment, citing the importance of clearly established law. The Court found that the right to be free of excessive force was not sufficiently defined, requiring the Ninth Circuit to re-examine the case. The Supreme Court emphasized that the Ninth Circuit should not define clearly established law at a high level of generality.\n\nOfficer Craig was not entitled to qualified immunity because the right to be free of excessive force was clearly established at the time of the events. The Court instructed the Ninth Circuit to ask whether clearly established law prohibited the officers from stopping and taking down a man in these circumstances. The Ninth Circuit, in response, concluded that Officer Craig was entitled to qualified immunity, acknowledging the potential for ineffective assistance of counsel.\n\nThe case involved a plea agreement where Garza waived his right to appeal, and the trial court affirmed the agreement. The Idaho Court of Appeals and Supreme Court affirmed the Ninth Circuit’s decision, emphasizing that the defendant’s right to appeal remains with them, not with counsel.",
+      "prompt_tokens": 1099,
+      "output_tokens": 241,
+      "seconds": 1.31,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [
+    [
+      {
+        "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court addressed a challenge to the Tennessee statute’s application to the ACCA’s burglary definition. The Court rejected a challenge to the existing standard, emphasizing the ACCA’s definition of “violent felony” encompassing physical force and requiring a risk of injury. The Court held that the ACCA’s definition of “violent felony” is designed to ensure a significant risk of physical injury, reflecting the Court’s previous ruling in *Taylor v. United States*. The Court also emphasized the importance of the ACCA’s specific crime clause and the Court’s understanding of the risk of violent confrontations. The Court’s decision supports a case-specific approach, consistent with the language of the ACCA.",
+        "prompt_tokens": 2358,
+        "output_tokens": 162,
+        "seconds": 1.01,
+        "cut_off": false
+      },
+      {
+        "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court reversed a District Court’s decision regarding Officer Craig’s motion for summary judgment, emphasizing that the right to be free of excessive force was not clearly established. The Court instructed the Ninth Circuit to re-examine the case, concluding that Officer Craig was entitled to qualified immunity. The Idaho Court of Appeals and Supreme Court affirmed the Ninth Circuit’s decision, preserving the defendant’s right to appeal.",
+        "prompt_tokens": 719,
+        "output_tokens": 100,
+        "seconds": 0.58,
+        "cut_off": false
+      }
+    ]
+  ],
+  "final": {
+    "text": "The Supreme Court issued a ruling that effectively reversed a District Court’s decision concerning Officer Craig’s motion for summary judgment, signaling a rejection of the established right to be free of excessive force. The Court’s decision underscores a fundamental principle of legal interpretation – that the right to be free from unreasonable force is not a clearly defined right, requiring further examination and judicial discretion. The core of the ruling centers on the interpretation of the ACCA’s burglary definition and its connection to the risk of physical injury.\n\nThe Court’s analysis focused on the ACCA’s definition of “violent felony” as encompassing physical force and requiring a demonstrable risk of injury. This definition is crucial to the Court’s reasoning, reflecting a consistent trend established in the *Taylor v. United States* case. The Court emphasized that this specific definition is designed to prioritize a significant risk of physical injury, a characteristic the Court has previously recognized as a key element in its previous rulings. \n\nThe Court’s decision reinforces the importance of the ACCA’s crime clause, a foundational element of the statute’s purpose. The Court’s understanding of this clause – which explicitly outlines the specific types of crimes the statute applies to – is central to the ruling. The Court’s interpretation of this clause suggests a deliberate focus on the potential for violent confrontations and physical harm. \n\nFurthermore, the Court acknowledged the significance of the ACCA’s specific crime clause, highlighting the Court’s understanding of the inherent risk of violent confrontations that the statute seeks to address. This understanding underscores the need for a case-specific approach to interpreting and applying the statute. The Court’s decision supports a method of adjudication that aligns with the language of the ACCA itself, indicating a commitment to a tailored interpretation.\n\nThe ruling’s implications are significant for the application of the burglary statute. The Court’s rejection of a challenge to the existing standard, specifically concerning the ACCA’s definition of “violent felony,” suggests a shift in how the statute is interpreted and applied. The Court’s instruction to the Ninth Circuit to re-examine the case reinforces the importance of a thorough review of the facts and legal arguments presented. The decision preserves the defendant’s right to appeal, maintaining the principle of judicial review. \n\nIn essence, the Supreme Court’s decision represents a reaffirmation of the Court’s established precedent regarding the right to be free from excessive force, emphasizing the importance of a case-specific approach and the significance of the ACCA’s definition of “violent felony.”",
+    "prompt_tokens": 337,
+    "output_tokens": 518,
+    "seconds": 2.47,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2874,
+    "sentences": 89,
+    "text": "Here’s a summary of the provided text, focusing on the main points from the beginning, middle, and end, presented in plain paragraphs:\n\nThe Supreme Court’s 2018 term saw the Court address a significant number of criminal law cases, primarily focusing on sentencing issues, congressional intent, firearms cases, and sex offender cases.  Twelve cases centered on sentencing, with the Court largely relying on existing case law to address capital punishment challenges. Five cases centered on pretrial questions related to drunk driving, double jeopardy, and lawsuits against law enforcement. Two cases explored congressional intent in firearms and sex offender cases. An ineffective assistance of counsel decision was also included. The Court’s decision in *Flowers v. Mississippi* established a three-part test for challenging a Batson finding, which was revisited in subsequent cases.\n\nThe Court’s analysis of pretrial questions, particularly regarding the use of peremptory challenges, was a central theme.  The Court held that prosecutors must explain their challenges without discriminatory intent, and that the state must demonstrate a reasonable justification for these challenges.  The Court also addressed the application of the “Baze-Glossip” standard to individual circumstances, and the potential for the state to reconsider previously rejected intellectual disability analysis.  The Court also addressed the execution of Madison, finding that the state’s method of execution was flawed.\n\nThe Court’s decision in *Madison v. Alabama* centered on the question of whether the state’s method of execution violated the Eighth Amendment’s prohibition against cruel and unusual punishment. The Court returned the case to the state court for reconsideration, emphasizing the importance of the state’s failure to apply the third Batson test.  The Court ultimately reiterated the standard that the state must demonstrate a reasonable justification for the challenges, and that the state must have satisfied the standard that its peremptory strikes be race-neutral.\n\nFinally, the Court addressed the issue of intellectual disability and the potential for executing individuals with mental health conditions, particularly those who cannot remember their crimes. The Court’s decision in *Hall v. Hinton* established a strict rule that no one with an IQ above 70 could be considered “intellectually disabled” for death penalty purposes, and the Court reversed the previous ruling. The Court also addressed the potential for the state to use a rigid rule that would prevent executions of individuals with intellectual disabilities.",
+    "prompt_tokens": 2949,
+    "output_tokens": 481,
+    "seconds": 2.53,
+    "cut_off": false
+  }
+}

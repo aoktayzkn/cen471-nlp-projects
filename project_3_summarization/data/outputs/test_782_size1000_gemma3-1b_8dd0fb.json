@@ -1,0 +1,205 @@
+{
+  "doc_id": 782,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 897,
+      "sentences": 25
+    },
+    {
+      "tokens": 971,
+      "sentences": 23
+    },
+    {
+      "tokens": 984,
+      "sentences": 27
+    },
+    {
+      "tokens": 956,
+      "sentences": 25
+    },
+    {
+      "tokens": 982,
+      "sentences": 28
+    },
+    {
+      "tokens": 944,
+      "sentences": 25
+    },
+    {
+      "tokens": 984,
+      "sentences": 26
+    },
+    {
+      "tokens": 1000,
+      "sentences": 24
+    },
+    {
+      "tokens": 983,
+      "sentences": 31
+    },
+    {
+      "tokens": 997,
+      "sentences": 28
+    },
+    {
+      "tokens": 983,
+      "sentences": 29
+    },
+    {
+      "tokens": 997,
+      "sentences": 31
+    },
+    {
+      "tokens": 967,
+      "sentences": 27
+    },
+    {
+      "tokens": 976,
+      "sentences": 29
+    },
+    {
+      "tokens": 811,
+      "sentences": 2
+    }
+  ],
+  "map": [
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe section addresses challenges posed by increasing automation in flight control systems, particularly concerning pilot confusion and the potential for accidents. Over the past 30 years, numerous accidents involving Boeing 737 Max aircraft have prompted investigations into design and certification standards. These investigations have focused on three key areas: cockpit interface design, safety system design, and aircraft technology certification.\n\nThe section highlights that pilots’ lack of understanding of automated features has led to inappropriate use of automation, while latent flaws in complex systems have resulted in accidents. The FAA and other regulators are currently grappling with these issues, including a global policy debate about aircraft certification practices and pilot training.  The section also points to a significant improvement in commercial airline safety compared to the 1990s, with a lower accident rate among U.S. airlines.  The establishment of the Gore Commission in 1996 underscored the importance of aviation safety as a national priority.",
+      "prompt_tokens": 971,
+      "output_tokens": 204,
+      "seconds": 1.11,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe report highlights improvements in U.S. commercial aviation safety following the Gore Commission’s recommendations, particularly after the 1999 and 2000 crashes. The Commission emphasized streamlining certification processes and focusing on human factors, training, and data analysis.\n\nSignificant changes were enacted in 2000, including pilot training requirements and regulations regarding flight time and rest, aiming to address safety deficiencies. The airline industry implemented new safety management programs and training reforms.\n\nA major incident in 2009, involving an uncontained engine failure on a Southwest Airlines Boeing 737, highlighted the ongoing need for safety improvements.  Fatalities have decreased globally, with a notable drop in fatal accident rates since 2014.\n\nDespite these advancements, safety concerns remain, particularly in Africa and Asia-Pacific, and are addressed by international organizations like ICAO and IATA.",
+      "prompt_tokens": 1045,
+      "output_tokens": 200,
+      "seconds": 1.07,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nBetween 2014 and 2018, airlines experienced a significantly higher accident rate than the global average, with 6.04 accidents and 1.03 fatal accidents per million flights across Africa and the Asia-Pacific region. The Asia-Pacific region saw the highest number of accidents and fatalities, accounting for 77 accidents and 748 fatalities.  Worldwide commercial airline safety has increased due to advancements in aircraft systems technology and flight deck automation, particularly in the introduction of autopilot systems.  Despite these improvements, factors like lax regulatory oversight and pilot performance continue to contribute to accidents.  The 2018 and 2019 Boeing 737 Max crashes highlighted the need for stricter certification processes and prompted FAA’s scrutiny of aircraft type certification practices.  The text also notes that the complexity of modern flight control systems, including autopilot and computer-based systems, presents challenges for pilots.  The most common causes of commercial jet accidents are loss of control and controlled flight into terrain, highlighting the importance of pilot training and understanding of complex systems.",
+      "prompt_tokens": 1054,
+      "output_tokens": 239,
+      "seconds": 1.27,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe text details the design of fly-by-wire flight control systems, which utilize flight control computers to minimize pilot training time. These systems continuously monitor pilot inputs and aircraft data, cross-checking for anomalies and incorporating “flight control laws” – logic embedded in the firmware that simplifies pilot transitions. The flight envelope protects the aircraft from outside parameters like pitch, bank, and airspeed, limiting maneuvers that could endanger flight.  The system analyzes data from various sensors, including airspeed, angle-of-attack, and engine performance, and responds to pilot input through different modes, prioritizing safety and limiting pilot control when necessary.  The FAA’s 1996 study highlighted the importance of understanding these flight envelope protections and their impact on pilot safety.",
+      "prompt_tokens": 1027,
+      "output_tokens": 167,
+      "seconds": 0.91,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text in approximately 49 words:\n\nDuring the Air France flight 447 crash in 2009, pilots’ lack of understanding of automated flight control systems, particularly the autothrottle, led to a temporary airspeed inconsistency. This resulted in a loss of protection against aerodynamic stalls and resulted in a catastrophic crash. The investigation highlighted pilot error and the absence of adequate situational awareness, raising concerns about the potential for future safety issues with complex automation.",
+      "prompt_tokens": 1054,
+      "output_tokens": 103,
+      "seconds": 0.62,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text in approximately 47 words:\n\nThe NTSB investigated two Boeing 737 Max crashes – Lion Air and Ethiopian Airlines – linked by discrepancies in angle-of-attack sensors. Pilots failed to recognize the impact of these discrepancies, leading to rapid pitch control commands. The aircraft experienced high-pitch conditions, culminating in a steep dive, and ultimately crashed. Boeing implemented the MCAS system, relying on a single sensor, raising concerns about its effectiveness in mitigating these dangerous situations.",
+      "prompt_tokens": 1016,
+      "output_tokens": 108,
+      "seconds": 0.63,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nFollowing the Lion Air flight 610 crash, the FAA issued an emergency directive requiring U.S. operators of Boeing 737 Max airplanes to implement runaway stabilizer procedures. FAA expanded the directive to all Boeing 737 Max airplanes worldwide. The MCAS system, originally designed with a single angle-of-attack sensor, was redesigned to utilize two sensors and incorporate triple-validity checks.\n\nIn December 2018, the FAA introduced additional safeguards, including warnings for erroneous angle-of-attack data and a revised system logic to limit nose-down stabilizer trim commands. Boeing is also modifying the MCAS system to limit its actions and avoid resetting after pilot input. The FAA is conducting a thorough review of the Boeing 737 Max certification process, including a technical advisory board and a multinational review, to determine whether the aircraft can safely return to passenger service.",
+      "prompt_tokens": 1056,
+      "output_tokens": 198,
+      "seconds": 1.05,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe report examines the safety concerns surrounding the Boeing 737 Max, particularly after the Ethiopian Airlines crash and subsequent investigations. The Department of Transportation Office of Inspector General is initiating an audit of FAA’s oversight of the aircraft’s certification process. The audit focuses on FAA’s process for certifying the Max series based on a detailed history of events leading to certification. Simultaneously, the NTSB is investigating the certification process for the 787 Dreamliner and the Boeing 787’s lithium-ion battery issues.\n\nThe report highlights concerns about faulty sensor data triggering chain reactions that led to the crashes. Design considerations may not adequately account for potential sensor failures, and advancements in sensor fusion could improve detection and recovery. The report emphasizes the importance of pilot training and understanding of automated systems, as well as the potential for pilot confusion and diminished piloting skills due to automation.",
+      "prompt_tokens": 1073,
+      "output_tokens": 195,
+      "seconds": 1.05,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe FAA’s Aircraft Certification Service oversees the process of certifying new aircraft types and variants, ensuring they meet safety standards and are safe for flight. This involves extensive examinations, inspections, engineering tests, and flight tests. The FAA’s primary responsibility is to certify aircraft designs, ensuring they are reliable and can be produced.\n\nThe text highlights several key aspects of this process:\n\n*   **Training Requirements:** FAA has established requirements for pilot training programs to address automation and pilot monitoring capabilities, particularly with the NTSB’s recommendations.\n*   **Operational Mode Awareness:** FAA is developing guidance for enhancing pilot training and procedures to address unintended autoflight states.\n*   **Regulatory Oversight:** FAA oversees aircraft design and manufacturing, including inspections, testing, and airworthiness certification, which is delegated to designees and consultants.\n*   **New Aircraft Types:** FAA oversees the certification of new aircraft types, ensuring compliance with safety standards.\n*   **Delegation of Authority:** The FAA has recently established new regulations regarding delegation of certification functions to manufacturing and engineering consultants.",
+      "prompt_tokens": 1056,
+      "output_tokens": 233,
+      "seconds": 1.22,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a 50-word summary of the section:\n\nThe FAA’s Flight Standards Service establishes requirements for aircraft type certifications, including pilot training and operational procedures. The FAA’s Air Certification Service oversees aircraft operations, and the Flight Standardization Board develops Master Difference Requirements, which dictate training for pilots transitioning between aircraft variants. These requirements address differences in training and operational procedures, ensuring pilot understanding of aircraft variations.",
+      "prompt_tokens": 1070,
+      "output_tokens": 85,
+      "seconds": 0.57,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Boeing 737 Max flight standardization board, established following the grounding, has become a focal point due to conflicting interpretations of FAA safety inspections. FAA reasserted its authority over inspectors, but industry advisory groups and standards organizations, including ISO and SAE, play a crucial role in setting industry norms and best practices.\n\nThe International Organization for Standardization (ISO) develops internationally recognized standards for air vehicle components, while the Forum for Aeronautical Software (RTCA/EUROCAE) provides guidance on software development for aircraft systems.  These groups contribute directly to FAA rulemaking through advisory capacity, working groups, and committees.\n\nFAA’s Advisory Circular 20-115D recognizes DO-178C as a key guideline for software certification, while manufacturers utilize alternative compliance methods. The ARAC, comprised of diverse stakeholders, oversees rulemaking activities and provides crucial input to FAA’s policy decisions.",
+      "prompt_tokens": 1052,
+      "output_tokens": 200,
+      "seconds": 1.07,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nCongress has authorized FAA to delegate certain aircraft certification tasks to designated individuals and entities, primarily to focus resources on safety-critical issues. This practice began with private individuals participating in aircraft examination and testing in the 1920s and expanded significantly in the 1980s and 1990s, with the establishment of programs like the DAR and ODA. FAA uses designated entities, including corporations, to perform these delegated functions, ensuring compliance with established policies.\n\nThe FAA’s delegation process includes a formal framework called the Organization Designation Authorization (ODA) program, which has been expanded over the past 15 years based on industry recommendations and GAO audits.  The program allows companies like Boeing and Pratt & Whitney to act as designated entities, and the GAO has observed concerns regarding resource allocation for expanding the ODA program.",
+      "prompt_tokens": 1073,
+      "output_tokens": 187,
+      "seconds": 1.01,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe FAA, in collaboration with industry, established the ODA scorecard to measure outcomes related to its ODA initiatives, including manufacturer compliance and FAA oversight. Following congressional oversight, Congress emphasized improvements to the ODA program, expanding upon existing reforms.  The Boeing 737 Max grounding and subsequent scrutiny of aircraft certification processes have intensified the focus on FAA’s delegation and designation authority.\n\nThe 2012 FAA reauthorization act mandated specific aircraft certification reforms, including expanding delegation and performance objectives for aircraft certification.  The Safety is Not for Sale Act of 2019, proposed by Senator Markey, seeks to strengthen FAA’s oversight of aircraft manufacturers, particularly Boeing and Airbus, through enhanced safety equipment requirements and performance standards.  These measures aim to address concerns about industry self-regulation and ensure adequate oversight of the certification process.",
+      "prompt_tokens": 1043,
+      "output_tokens": 189,
+      "seconds": 1.05,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe FAA and EASA collaborate on safety oversight, but sometimes disagree on safety design. The Boeing 737 Max grounding highlighted differing views on certification processes and design changes. FAA has insisted on additional testing and engineering evaluations for modifications to aircraft designs, negotiating with developers and observers. International groups and organizations have questioned FAA’s coordination and have proposed design fixes and inspections.\n\nThe text also details the differences in pilot experience requirements between the U.S. and some foreign airlines. U.S. pilots typically require 1,500 hours of flight time, while foreign airlines often hire pilots with less experience.  ICAO sets general training standards, but individual countries retain the authority to establish specific pilot requirements.  FAA’s influence over foreign pilot training is limited, primarily focused on Boeing aircraft.",
+      "prompt_tokens": 1048,
+      "output_tokens": 179,
+      "seconds": 0.97,
+      "cut_off": false
+    },
+    {
+      "text": "The FAA has urged ICAO to update standards and guidance to address pilot training deficiencies following a series of U.S. air carrier accidents in the 1990s. These accidents included crashes involving passenger flights, notably the February 1, 1991, runway collision between USAir and Skywest, March 3, 1991, United Airlines flight 585, April 5, 1991, Atlantic Southeast Airlines turboprop, and January 3, 1992, CommutAir turboprop.  The FAA recommends additional training to prepare pilots for manual operation when automated systems fail.",
+      "prompt_tokens": 884,
+      "output_tokens": 135,
+      "seconds": 0.74,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Here’s a summary of the provided text, focusing on key facts, approximately 490 words:\n\nThe report examines the evolving landscape of aviation safety, particularly following the 2018 and 2019 Boeing 737 Max crashes. The FAA’s focus has shifted from solely focusing on pilot training to incorporating rigorous design reviews and enhanced certification processes.  Between 2014 and 2018, U.S. commercial airline accident rates were significantly higher than the global average, with 6.04 accidents and 1.03 fatal accidents per million flights across Africa and the Asia-Pacific region.  The Asia-Pacific region experienced the highest number of accidents and fatalities, accounting for 77 accidents and 748 fatalities.  Worldwide, commercial airline safety has increased due to advancements in aircraft systems technology and automation, particularly the introduction of autopilot systems.\n\nFollowing the 2018 Max crashes, the FAA initiated a global policy debate about aircraft certification practices and pilot training.  The report highlights a significant improvement in U.S. commercial aviation safety compared to the 1990s, with a lower accident rate among U.S. airlines.  The FAA established the Gore Commission in 1996 to underscore the importance of aviation safety as a national priority.  The report details the redesign of the MCAS system, a critical component of the Boeing 737 Max, to address pilot error and improve situational awareness.\n\nThe report emphasizes the complexities of modern flight control systems, including autopilot and computer-based systems, which present challenges for pilots.  The FAA’s 1996 study underscored the need for understanding these flight envelope protections and their impact on pilot safety.  The report also points to a growing concern about faulty sensor data triggering chain reactions that led to the crashes.  The FAA is currently conducting a thorough review of the Boeing 737 Max certification process, including a technical advisory board and a multinational review, to determine whether the aircraft can safely return to passenger service.\n\nThe report details the design of fly-by-wire flight control systems, which utilize flight control computers to minimize pilot training time. These systems continuously monitor pilot inputs and aircraft data, cross-checking for anomalies and incorporating “flight control laws” – logic embedded in the firmware that simplifies pilot transitions. The flight envelope protects the aircraft from outside parameters like pitch, bank, and airspeed, limiting maneuvers that could endanger flight. The system analyzes data from various sensors, including airspeed, angle-of-attack, and engine performance, and responds to pilot input through different modes, prioritizing safety and limiting pilot control when necessary.\n\nThe report also highlights the importance of pilot training and understanding of complex systems, as well as the potential for pilot confusion and diminished piloting skills due to automation.  The FAA has expanded the directive to all Boeing 737 Max airplanes worldwide, recognizing the need for enhanced pilot training and operational procedures.\n\nThe report details the FAA’s delegation of certain aircraft certification tasks to designated entities, primarily to focus resources on safety-critical issues.  This practice began with private individuals participating in aircraft examination and testing in the 1920s and expanded significantly in the 1980s and 1990s, with the establishment of programs like the DAR and ODA.  The FAA uses designated entities, including corporations, to perform these delegated functions, ensuring compliance with established policies.\n\nThe report also addresses the differences in pilot experience requirements between the U.S. and some foreign airlines. U.S. pilots typically require 1,500 hours of flight time, while foreign airlines often hire pilots with less experience.  ICAO sets general training standards, but individual countries retain the authority to establish specific pilot requirements.  FAA’s influence over foreign pilot training is limited, primarily focused on Boeing aircraft.\n\nThe report concludes by emphasizing the importance of rigorous testing and engineering evaluations for modifications to aircraft designs, particularly concerning sensor failures.  The FAA is urging ICAO to update standards and guidance to address pilot training deficiencies following a series of U.S. air carrier accidents in the 1990s.  The report also highlights the need for increased oversight of aircraft manufacturers, particularly Boeing and Airbus, to ensure adequate safety standards and operational procedures.",
+    "prompt_tokens": 2696,
+    "output_tokens": 891,
+    "seconds": 4.44,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2896,
+    "sentences": 76,
+    "text": "Here’s a summary of the provided text, focusing on the main points:\n\nThe text examines the challenges posed by increasing automation in flight control systems, particularly concerning pilot training and certification. Over the past 30 years, accidents have highlighted the importance of robust standards and regulations across various areas, including cockpit interface design, safety system design, and aircraft technology certification. Recent events, notably the Boeing 737 Max crashes, have underscored the need for a re-evaluation of aviation safety practices, including the role of human factors and the complexities of advanced flight control systems.\n\nThe text details a significant decline in fatal accident rates for commercial airline safety, with a marked improvement following the Gore Commission’s recommendations, which focused on streamlining certification processes and improving training programs.  While the industry has seen improvements, concerns remain regarding regional airline safety and the complexities of international aviation regulations.  The text also points to the increasing prevalence of complex flight control systems, including autopilot systems, and the potential challenges pilots face in understanding and responding to these systems.  The text highlights that while modern aircraft incorporate advanced technology, the complexity of these systems can create challenges for pilots, potentially leading to errors and accidents.\n\nFinally, the text emphasizes the importance of continuous monitoring and improvement in aviation safety, driven by data analysis and a commitment to addressing identified safety deficiencies and improving overall aviation safety standards.",
+    "prompt_tokens": 2972,
+    "output_tokens": 277,
+    "seconds": 1.62,
+    "cut_off": false
+  }
+}

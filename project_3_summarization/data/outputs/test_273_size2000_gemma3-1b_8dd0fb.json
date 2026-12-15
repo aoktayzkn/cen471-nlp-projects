@@ -1,0 +1,106 @@
+{
+  "doc_id": 273,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1959,
+      "sentences": 51
+    },
+    {
+      "tokens": 1996,
+      "sentences": 52
+    },
+    {
+      "tokens": 1983,
+      "sentences": 61
+    },
+    {
+      "tokens": 1992,
+      "sentences": 57
+    },
+    {
+      "tokens": 1990,
+      "sentences": 65
+    },
+    {
+      "tokens": 2314,
+      "sentences": 49
+    }
+  ],
+  "map": [
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\n**Summary of the Section on Federal Records Management**\n\nThe section details the FRA’s efforts to modernize federal agency records management, driven by a presidential memorandum. The FRA issued the “Managing Government Records Directive” to federal departments and agencies, requiring them to establish robust electronic recordkeeping systems.\n\nKey requirements include:\n\n*   **Record Preservation:** Agencies must preserve records documenting organizational, functional, and transactional activities.\n*   **Electronic Recordkeeping:** Agencies are required to transition to electronic recordkeeping to the fullest extent possible, including utilizing email records.\n*   **Electronic Record Management Directive:** The directive outlines specific requirements for managing electronic records, including implementing two requirements related to email records between December 2016 and December 2019.\n*   **NARA Oversight:** NARA is responsible for overseeing agency records management, including archiving permanent records documenting government activities.\n*   **Record Inventory & Scheduling:** Agencies must maintain records, including electronic records, in a system that identifies and manages information systems.\n*   **Record Disposition:** Agencies must establish procedures for the proper disposition of records, including transferring them to NARA for archiving and destruction.\n\nThe FRA mandates agencies to establish records management programs, including record schedules, to ensure compliance with federal regulations. The section also highlights the importance of addressing specific requirements related to email records, including retention and management.",
+      "prompt_tokens": 2031,
+      "output_tokens": 295,
+      "seconds": 1.6,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Managing Government Records Directive requires agencies to establish and maintain active, continuing records management programs, including creating, maintaining, and using records. Thirteen agencies – AFRH, CFPB, EAC, FHFA, FTC, NASA, NSF, OPIC, ONDCP, OPM, Peace Corps, and SIGAR – have established programs, documenting record creation, maintenance, and use.  However, two agencies – EAC and OPM – did not address the requirement.\n\nThe agencies’ records management documentation outlined plans for establishing a program, including creating lists and schedules of records.  All three agencies indicated they intend to take action to establish a program.\n\nThe remaining agencies – Commerce, NSF, OMB, and OPM – did not maintain records or documentation of electronic systems, posing a risk of lost records.  The Managing Government Records Directive requires agencies to manage permanent electronic records in an electronic format, with the exception of EAC and OPM, who have not yet fully addressed this requirement.",
+      "prompt_tokens": 2068,
+      "output_tokens": 216,
+      "seconds": 1.23,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\n**Summary of Key Findings**\n\nSeven agencies – CFPB, Commerce, FHFA, FTC, NASA, NSF, OMB, and SIGAR – established records management programs, including documented policies and preservation considerations. These agencies, including OPIC, had partially addressed requirements, but lacked comprehensive documentation for key functionalities like usability, content, and structure.  The remaining agencies – AFRH, EAC, OMB, ONDCP, Peace Corps, and SIGAR – did not address these requirements, relying on existing policies and practices.\n\n**Key Facts:**\n\n*   **Lack of a Plan:** Neither agency provided a time frame for developing and implementing a plan for managing permanent electronic records.\n*   **Required Functionalities:** Eight agencies had documented policies addressing key recordkeeping functionalities, including record declaration, security, and preservation.\n*   **OPIC’s Partial Compliance:** OPIC partially addressed the requirement, but did not define controls for usability, content, context, and structure.\n*   **Retention and Management:** Nine agencies issued retention and management instructions, but these were not consistently implemented.\n*   **Non-Official Messaging:** Twelve agencies had policies regarding non-official electronic messaging, but lacked documentation for retention and management.\n*   **NARA’s Role:** NARA provided guidance and assistance to the selected agencies, including monitoring compliance and providing best practices.\n*   **Risk of Inaccessibility:** Without comprehensive record management controls, agencies risk losing records when needed, hindering agency operations.",
+      "prompt_tokens": 2053,
+      "output_tokens": 322,
+      "seconds": 1.74,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nNARA issued guidance to selected agencies regarding electronic record management, emphasizing the importance of managing email and utilizing the Capstone approach. Specifically, NARA provided recommendations for agencies to develop plans to address weaknesses in their records management programs, including updating records schedules and ensuring compliance with federal regulations. These recommendations were targeted at small and micro agencies, who were assessed as high-risk of non-compliance. NARA also provided training and support to agencies, including assigning archivists to assist with record management tasks. The agency is monitoring agencies’ progress through self-assessments and conducting phone interviews. NARA is continuing to provide guidance and training while also focusing on identifying areas needing improvement through inspections and data analysis.",
+      "prompt_tokens": 2064,
+      "output_tokens": 157,
+      "seconds": 0.97,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided section, focusing on key facts:\n\nThe report examines the implementation of federal recordkeeping requirements by 17 agencies, selected through a process involving reviewing agency policies and procedures against the Federal Records Act and Presidential and Federal Records Act Amendments of 2014. The selection process, initiated in 2015, involved a rigorous review of agencies’ records management practices.\n\nThe report’s analysis focused on three key objectives: determining whether agencies adequately addressed electronic recordkeeping requirements (specifically managing permanent and temporary records, email records, and electronic records management programs), assessing NARA’s role in assisting agencies, and understanding the extent of NARA’s support.\n\nSpecifically, the report reviewed agency policies, NARA’s guidance, and agency reports to determine whether agencies were complying with the requirements. Interviews were conducted with agency officials to gain deeper insights into their practices.\n\nThe report concludes that while agencies have made progress, NARA’s assistance was insufficient, and further action was needed to ensure full compliance with federal recordkeeping laws.",
+      "prompt_tokens": 2061,
+      "output_tokens": 220,
+      "seconds": 1.27,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts and avoiding headings:\n\nThe report, conducted from March 2018 to February 2020, aimed to identify agencies to be categorized as small or micro based on employee numbers. It recommended specific actions for each agency to address electronic recordkeeping requirements, including establishing timeframes for inventory updates, policy revisions, and record management controls. These recommendations cover data management, retention, and accessibility of records.\n\nSpecifically, the report recommends:\n\n*   Establishing timeframes for inventory updates, including destruction/deletion of temporary records and transfer to NARA.\n*   Updating policies to include specific record management controls (usability, content, context, and structure).\n*   Implementing retention and management procedures for email records.\n*   Ensuring the agency’s email system manages permanent records effectively.\n*   Developing policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n*   Updating policies for email retention and management.\n\nThe report concludes that these actions are crucial for ensuring the agency’s records are effectively managed and accessible.",
+      "prompt_tokens": 2388,
+      "output_tokens": 321,
+      "seconds": 1.75,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Here’s a summary of the provided text, focusing on key facts and avoiding headings:\n\nThe report, initiated in 2018, assessed the compliance of 17 federal agencies with requirements related to recordkeeping, particularly concerning electronic records. The primary goal was to identify agencies needing support from NARA.\n\nThe report’s analysis focused on three key areas: adequacy of recordkeeping policies, NARA’s role in assisting agencies, and the extent of NARA’s support. It reviewed agency records management practices, NARA’s guidance, and agency reports to determine compliance.\n\nThe report recommends specific actions for each agency, including establishing timeframes for record inventory, updating policies, and implementing retention and management procedures for email records. It also highlights the importance of ensuring email systems effectively manage permanent records.  The report concludes that these actions are critical for maintaining records accessibility and compliance with federal laws.",
+    "prompt_tokens": 1605,
+    "output_tokens": 186,
+    "seconds": 1.07,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2870,
+    "sentences": 72,
+    "text": "Here’s a summary of the text, focusing on the main points:\n\nThe Managing Government Records Directive, enacted by the Director of OMB and Archivist of the United States, aimed to modernize federal record management practices, particularly for electronic records. The directive required agencies to establish robust records management frameworks for electronic files, including email records, to ensure transparency, efficiency, and accountability.\n\n**Key Points:**\n\n*   **Directive’s Goal:** To create a framework for electronic records that complied with statutes and regulations, achieving the benefits outlined in the presidential memorandum.\n*   **Requirements:** Agencies were required to preserve permanent and temporary email records in an accessible electronic format by December 2016, and permanent electronic records by December 2019.\n*   **Specific Actions:** Agencies were instructed to implement two key requirements:\n    *   Eliminate paper documents and use electronic recordkeeping to the fullest extent possible.\n    *   Establish records management programs, including establishing records management programs, and providing records schedules to the Archivist.\n*   **NARA’s Role:** NARA is responsible for overseeing agency management of temporary and permanent records, including archiving records, issuing guidance, and providing storage facilities.\n*   **Focus on Email:** The directive emphasized the importance of managing email records as part of the broader electronic record management framework.\n*   **Agency Responses:** Several agencies, including the Department of Commerce and the Office of Personnel Management, had taken initial steps to address the directive’s requirements, but some agencies did not fully meet all the requirements.",
+    "prompt_tokens": 2946,
+    "output_tokens": 323,
+    "seconds": 1.83,
+    "cut_off": false
+  }
+}

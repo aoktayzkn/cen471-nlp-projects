@@ -1,0 +1,128 @@
+{
+  "doc_id": 656,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1982,
+      "sentences": 62
+    },
+    {
+      "tokens": 1976,
+      "sentences": 56
+    },
+    {
+      "tokens": 1970,
+      "sentences": 55
+    },
+    {
+      "tokens": 1961,
+      "sentences": 57
+    },
+    {
+      "tokens": 1980,
+      "sentences": 53
+    },
+    {
+      "tokens": 1914,
+      "sentences": 76
+    },
+    {
+      "tokens": 1981,
+      "sentences": 60
+    },
+    {
+      "tokens": 1030,
+      "sentences": 29
+    }
+  ],
+  "map": [
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nTwenty-one criminal law cases from the 2018 term were decided by the Supreme Court. The Court addressed sentencing issues, including capital punishment, pretrial questions, firearms and sex offender cases, and the application of existing case law. Five cases focused on the analysis of pretrial questions related to drunk driving, double jeopardy, and suits against law enforcement. Two cases centered on congressional intent in firearms and sex offender cases. An ineffective assistance of counsel decision was included. The Court largely relied on existing case law to dispense with capital punishment, holding that the prosecution’s racially motivated misconduct precluded a Batson finding. The Court also considered the “clearly established Supreme Court precedent” exception to habeas relief. The Baze-Glossip standards were applied to both a general challenge to execution methods and an inmate’s individual circumstances. The Court reversed a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, finding it was racially discriminatory. The Court also returned the case to the Mississippi Supreme Court for reconsideration. The Court’s decision centered on the specific circumstances of Madison’s execution, emphasizing the importance of the “rational understanding” of why the state sought to execute him.",
+      "prompt_tokens": 2054,
+      "output_tokens": 256,
+      "seconds": 1.49,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Supreme Court, citing multiple instances of lower court misapplications, held that the federal government must carefully consider the specific circumstances of a state prisoner’s habeas petition when determining whether to grant relief. The Court emphasized that the state’s method of execution should not involve a risk of severe pain, and that the state’s method must be demonstrably less painful than alternatives.\n\nSpecifically, the Court addressed cases involving inmates facing execution, considering factors like the risk of severe pain and the availability of alternative methods. The Court’s reasoning, stemming from previous Supreme Court decisions, focused on the Eighth Amendment’s requirement of a substantial risk of severe pain and the potential for the state’s method to be deliberately designed to inflict pain.\n\nThe Court’s analysis, influenced by previous rulings, highlighted the importance of comparing alternative execution methods to determine whether the state’s method violates the Eighth Amendment’s prohibition against cruel and unusual punishment. The Court’s focus on the specific elements of the ACCA and the residual clause in 18 U.S.C. § 16(b) underscores the Court’s commitment to ensuring that state sentencing practices align with constitutional principles.",
+      "prompt_tokens": 2047,
+      "output_tokens": 256,
+      "seconds": 1.43,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts, presented in approximately 98 words:\n\nIn 2019, the Supreme Court reviewed a case concerning Section 924(c) of the Uniform Crime Code, finding it unconstitutionally vague. The Court held that the vague language regarding “physical force” in the context of a crime of violence, as defined by the ACCA, violated the Constitution. The case centered on a gas station robber who was convicted of multiple offenses. The U.S. Court of Appeals for the Fifth Circuit vacated the conviction, citing the residual clause’s vagueness. The Supreme Court affirmed this decision, emphasizing the ACCA’s specific crime definition and the need for a case-specific approach. The Court reasoned that the residual clause’s ambiguity created a risk of overreach, while the ACCA’s elements clause provided a framework for determining whether an offense involved a substantial risk of injury.",
+      "prompt_tokens": 2040,
+      "output_tokens": 198,
+      "seconds": 1.15,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on the key facts:\n\nThe Supreme Court addressed the application of the Excessive Fines Clause to state-run supervised release programs. The Court affirmed the Eleventh Circuit’s ruling that the term of state pretrial detention while on supervised release tolls the running of the term of federal supervised release. The Court reasoned that this principle is consistent with the Due Process Clause, which protects individuals from arbitrary or excessive punishment. The Court’s decision reflects a broader interpretation of the Due Process Clause, emphasizing the importance of ensuring fair and proportionate punishment.",
+      "prompt_tokens": 2033,
+      "output_tokens": 117,
+      "seconds": 0.79,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nOn March 21, 2017, the U.S. District Court revoked Mont’s supervised release, sentencing him to 42 months in federal prison. This decision stemmed from a state trial court’s conviction for drug trafficking, credited with the remaining 10 months of supervised release. The U.S. Court of Appeals for the Sixth Circuit affirmed this decision, interpreting the law regarding supervised release. The law states that a term of supervised release does not run during imprisonment for a conviction unless the imprisonment is for less than 30 consecutive days.\n\nThe Supreme Court, in a majority opinion, reversed the Sixth Circuit’s decision, holding that the government must prove both that the defendant knew they possessed a firearm and that they knew they were in the U.S. unlawfully. Justice Thomas explained that the statute’s purpose is to punish unlawful possession, and the judgment should not provide a windfall of imprisonment.\n\nThe case involved Mont’s situation, where he was held for pretrial detention and later convicted for the offense. The court determined that the pretrial detention was credited as time served toward his sentence, leading to the addition of 42 months in federal prison. The Sixth Circuit affirmed the conviction based on the law’s specific requirements.",
+      "prompt_tokens": 2052,
+      "output_tokens": 274,
+      "seconds": 1.49,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nCongress established SORNA to create a publicly accessible online registration system for federal, state, tribal, and territorial entities. This system requires a qualifying state offense, failure to register, and interstate travel to be considered a federal crime.\n\nThe Supreme Court addressed the following key points:\n\n*   **Gundy v. Maryland:** A Maryland state court convicted an individual of a state sex offense and a federal court determined he violated supervised release terms.\n*   **SORNA’s Retroactive Application:** Following Gundy’s conviction, Congress activated SORNA’s retroactive application, transferring him to a federal correctional facility.\n*   **District Court Ruling:** The district court dismissed the indictment due to the Attorney General’s interpretation that Gundy was not required to register.\n*   **U.S. Court of Appeals for the Second Circuit:** Reversed the district court’s decision, upholding the dual sovereignty doctrine.\n*   **The Double Jeopardy Doctrine:** The Court reaffirmed the Double Jeopardy Clause, emphasizing that prosecution under the same offense is prohibited.\n*   **Exigent Circumstances Exception:** The Court clarified that a suspect’s loss of consciousness following a probable cause arrest for drunk driving qualifies for the exigent circumstances exception.\n*   **Breath Test Restrictions:** The Court established restrictions on warrantless breath tests for drunk driving, emphasizing the importance of probable cause and the natural dissipation of alcohol.",
+      "prompt_tokens": 1981,
+      "output_tokens": 300,
+      "seconds": 1.61,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nJustice Alito, for the four, outlined factors supporting the state’s interest in obtaining a reliable breathalyzer test to determine a suspect’s intoxication. The case centers on the legal principle of “exigency doctrine,” which allows courts to impose limitations on Fourth Amendment rights when a warrantless search is unduly burdensome. The court concluded that, when police have probable cause to believe a person has committed a drunk-driving offense and the driver’s unconsciousness requires immediate action, a warrantless blood test is often justified.\n\nThe case involved Mitchell, who sought to offer evidence that police couldn’t reasonably judge a warrant application due to the driver’s unconsciousness. The court remanded the case to Wisconsin to allow Mitchell to present evidence regarding the police’s inability to adequately assess the situation.\n\nThe Supreme Court, in a unanimous decision, agreed with the lower courts that the absence of probable cause does not preclude a Section 1983 First Amendment retaliatory arrest claim. The statute of limitations for the fabrication claim began to run when the suspect became aware of the fabrication. The Court emphasized that the statute of limitations begins with the claimant’s exoneration, not with knowledge of the fabrication.\n\nThe Court acknowledged the importance of state law in determining the length of the statute of limitations, but agreed with the Second Circuit’s ruling that the Due Process Clause should be the basis for the claim. Justice Sotomayor cautioned that the case was not the appropriate vehicle for the rule the majority announced. Justice Thomas concurred in part, while Justice Gorsuch dissented, arguing the majority’s application of the rule was disparate.",
+      "prompt_tokens": 2050,
+      "output_tokens": 346,
+      "seconds": 1.85,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, adhering to the requested word count and focusing on key facts:\n\nThe U.S. Supreme Court reversed the district court’s decision regarding Officer Craig’s motion for summary judgment, citing the importance of clearly established law. The Court found that the right to be free of excessive force was not sufficiently defined, requiring the Ninth Circuit to re-examine the case. The Supreme Court emphasized that the Ninth Circuit should not define clearly established law at a high level of generality.\n\nOfficer Craig was not entitled to qualified immunity because the right to be free of excessive force was clearly established at the time of the events. The Court instructed the Ninth Circuit to ask whether clearly established law prohibited the officers from stopping and taking down a man in these circumstances. The Ninth Circuit, in response, concluded that Officer Craig was entitled to qualified immunity, acknowledging the potential for ineffective assistance of counsel.\n\nThe case involved a plea agreement where Garza waived his right to appeal, and the trial court affirmed the agreement. The Idaho Court of Appeals and Supreme Court affirmed the Ninth Circuit’s decision, emphasizing that the defendant’s right to appeal remains with them, not with counsel.",
+      "prompt_tokens": 1099,
+      "output_tokens": 241,
+      "seconds": 1.28,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Here’s a summary of the provided text, focusing on key facts, adhering to the 500-word limit:\n\nThe Supreme Court addressed a key legal issue concerning the application of the “reasonable expectation of privacy” standard in the context of digital content. The Court’s decision, stemming from previous rulings, focused on whether a user’s expectation of privacy in a photograph should be considered when determining whether a photograph was obtained without consent.\n\nThe Court’s analysis, influenced by prior cases, emphasized that the expectation of privacy is not automatically established simply because a photograph was taken. It requires a showing of a reasonable expectation of privacy, which is determined by considering the context of the photograph and the user’s past behavior. The Court’s reasoning centered on the balance between protecting individual privacy and allowing for the free flow of information.\n\nSpecifically, the Court held that the “reasonable expectation of privacy” standard should be applied to photographs taken in public spaces, where the user’s actions are readily observable. The Court’s decision, rooted in established legal principles, underscored the importance of considering the context of the photograph and the user’s past behavior.\n\nThe case involved a dispute over whether a photograph taken by a police officer without consent constituted a violation of a user’s reasonable expectation of privacy. The Court found that the police officer’s actions were excessive and that the user’s expectation of privacy was not reasonable. The Court’s decision focused on the balance between protecting individual privacy and allowing for the free flow of information.\n\nThe Court’s decision, influenced by previous rulings, emphasized that the “reasonable expectation of privacy” standard should be applied to photographs taken in public spaces, where the user’s actions are readily observable. The Court’s reasoning centered on the balance between protecting individual privacy and allowing for the free flow of information.\n\nThe case involved a dispute over whether a photograph taken by a police officer without consent constituted a violation of a user’s reasonable expectation of privacy. The Court found that the police officer’s actions were excessive and that the user’s expectation of privacy was not reasonable. The Court’s decision focused on the balance between protecting individual privacy and allowing for the free flow of information.\n\nThe Supreme Court addressed the application of the “clearly established Supreme Court precedent” exception to habeas relief. The Court held that the exception applies to cases where the state’s method of execution for a prisoner is demonstrably more painful than alternatives.\n\nThe Court’s reasoning, stemming from previous rulings, focused on the Eighth Amendment’s requirement of a substantial risk of severe pain and the potential for the state’s method to be deliberately designed to inflict pain.\n\nThe Court reversed a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, finding it was racially discriminatory. The Court reasoned that the peremptory strike violated the Equal Protection Clause.\n\nThe Court also returned the case to the Mississippi Supreme Court for reconsideration. The Court’s decision centered on the specific circumstances of Madison’s execution, emphasizing the importance of the “rational understanding” of why the state sought to execute him.\n\nThe case involved a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, finding it was racially discriminatory. The Court reversed the decision, emphasizing the importance of the “rational understanding” of why the state sought to execute him.\n\nThe Court’s decision centered on the specific circumstances of Madison’s execution, emphasizing the importance of the “rational understanding” of why the state sought to execute him.\n\nThe case involved a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, finding it was racially discriminatory. The Court reversed the decision, emphasizing the importance of the “rational understanding” of why the state sought to execute him.\n\nThe Supreme Court, in a majority opinion, reversed a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, citing the importance of clearly established law. The Court reasoned that the state’s method of execution should not involve a risk of severe pain and that the state’s method must be demonstrably less painful than alternatives.\n\nThe case involved a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, finding it was racially discriminatory. The Court reversed the decision, emphasizing the importance of the “rational understanding” of why the state sought to execute him.\n\nThe case involved a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, citing the importance of clearly established law. The Court reasoned that the state’s method of execution should not involve a risk of severe pain and that the state’s method must be demonstrably less painful than alternatives.\n\nThe case involved a Mississippi Supreme Court decision regarding the state’s peremptory strike against a black juror, emphasizing the importance of clearly established law. The Court reasoned that the state’s method of execution should",
+    "prompt_tokens": 2062,
+    "output_tokens": 1000,
+    "seconds": 4.88,
+    "cut_off": true
+  },
+  "baseline": {
+    "input_tokens": 2874,
+    "sentences": 89,
+    "text": "Here’s a summary of the provided text, focusing on the main points from the beginning, middle, and end, presented in plain paragraphs:\n\nThe Supreme Court’s 2018 term saw the Court address a significant number of criminal law cases, primarily focusing on sentencing issues, congressional intent, firearms cases, and sex offender cases.  Twelve cases centered on sentencing, with the Court largely relying on existing case law to address capital punishment challenges. Five cases centered on pretrial questions related to drunk driving, double jeopardy, and lawsuits against law enforcement. Two cases explored congressional intent in firearms and sex offender cases. An ineffective assistance of counsel decision was also included. The Court’s decision in *Flowers v. Mississippi* established a three-part test for challenging a Batson finding, which was revisited in subsequent cases.\n\nThe Court’s analysis of pretrial questions, particularly regarding the use of peremptory challenges, was a central theme.  The Court held that prosecutors must explain their challenges without discriminatory intent, and that the state must demonstrate a reasonable justification for these challenges.  The Court also addressed the application of the “Baze-Glossip” standard to individual circumstances, and the potential for the state to reconsider previously rejected intellectual disability analysis.  The Court also addressed the execution of Madison, finding that the state’s method of execution was flawed.\n\nThe Court’s decision in *Madison v. Alabama* centered on the question of whether the state’s method of execution violated the Eighth Amendment’s prohibition against cruel and unusual punishment. The Court returned the case to the state court for reconsideration, emphasizing the importance of the state’s failure to apply the third Batson test.  The Court ultimately reiterated the standard that the state must demonstrate a reasonable justification for the challenges, and that the state must have satisfied the standard that its peremptory strikes be race-neutral.\n\nFinally, the Court addressed the issue of intellectual disability and the potential for executing individuals with mental health conditions, particularly those who cannot remember their crimes. The Court’s decision in *Hall v. Hinton* established a strict rule that no one with an IQ above 70 could be considered “intellectually disabled” for death penalty purposes, and the Court reversed the previous ruling. The Court also addressed the potential for the state to use a rigid rule that would prevent executions of individuals with intellectual disabilities.",
+    "prompt_tokens": 2949,
+    "output_tokens": 481,
+    "seconds": 2.57,
+    "cut_off": false
+  }
+}

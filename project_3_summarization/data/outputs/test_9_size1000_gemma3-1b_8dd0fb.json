@@ -1,0 +1,227 @@
+{
+  "doc_id": 9,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1000,
+      "sentences": 32
+    },
+    {
+      "tokens": 982,
+      "sentences": 32
+    },
+    {
+      "tokens": 991,
+      "sentences": 39
+    },
+    {
+      "tokens": 960,
+      "sentences": 30
+    },
+    {
+      "tokens": 991,
+      "sentences": 36
+    },
+    {
+      "tokens": 994,
+      "sentences": 37
+    },
+    {
+      "tokens": 975,
+      "sentences": 35
+    },
+    {
+      "tokens": 996,
+      "sentences": 37
+    },
+    {
+      "tokens": 967,
+      "sentences": 37
+    },
+    {
+      "tokens": 980,
+      "sentences": 25
+    },
+    {
+      "tokens": 992,
+      "sentences": 33
+    },
+    {
+      "tokens": 995,
+      "sentences": 29
+    },
+    {
+      "tokens": 967,
+      "sentences": 32
+    },
+    {
+      "tokens": 989,
+      "sentences": 29
+    },
+    {
+      "tokens": 992,
+      "sentences": 33
+    },
+    {
+      "tokens": 987,
+      "sentences": 31
+    },
+    {
+      "tokens": 497,
+      "sentences": 15
+    }
+  ],
+  "map": [
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe Senate Committee on Homeland Security and Governmental Affairs’ PMIAA Act requires OMB to implement a new job series and update existing job series for program and project management within federal agencies. OMB is tasked with establishing new occupational standards, reviewing existing ones, and providing guidance to agencies on workforce development. These standards are designed to ensure agencies have a trained workforce capable of managing complex programs and projects. The act also mandates the creation of a new career path and requires OMB to oversee the implementation of these standards through existing processes, leveraging the GPRAMA tool.  The goal is to improve agency decision-making by aligning strategic objectives with relevant management challenges, as outlined in the President’s Management Agenda.",
+      "prompt_tokens": 1072,
+      "output_tokens": 153,
+      "seconds": 0.89,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Office of Management Administration (PMIAA) established a five-year strategic plan for program and project management, requiring OMB to oversee implementation. OMB developed three key strategies: coordinated governance, regular OMB and agency reviews, and workforce capacity strengthening. OMB followed strategic planning practices, including stakeholder input and interagency collaboration. OMB published standards for executive agencies, aligning with PMI standards but allowing agencies to use existing policies. OMB staff chose principle-based standards over specific, detailed standards to provide flexibility. OMB’s standards are similar to PMI standards, but OMB standards do not provide a minimum threshold for agency verification.",
+      "prompt_tokens": 1051,
+      "output_tokens": 137,
+      "seconds": 0.77,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe report details that OMB’s standards for program and project management differ significantly from PMI’s detailed standards. OMB’s standards lack clear roles and responsibilities for decision-making and accountability, including stakeholder input. OMB’s governance structure is incomplete, particularly regarding future development and stakeholder involvement.  The report highlights a lack of detailed plans for ongoing standards development and the importance of incorporating stakeholder feedback, which could hinder the effectiveness of the standards.",
+      "prompt_tokens": 1067,
+      "output_tokens": 105,
+      "seconds": 0.64,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided section, focusing on key facts:\n\nThe report details OMB’s approach to the Program Management and Assessment Initiative (PMIAA), a new framework for program management. OMB has not defined a process for ongoing assessment or updates to existing standards. OMB’s current strategy involves reviewing agencies’ portfolios of programs, particularly major acquisitions, to ensure compliance with strategic goals. These portfolio reviews will focus on strengthening acquisition workforce skills, utilizing modern acquisition flexibilities, and employing program management principles. OMB also emphasizes the use of portfolio reviews to identify areas for improvement and provide lessons learned. OMB staff suggests the pilot project with IT major acquisitions provided valuable insights for future portfolio reviews.",
+      "prompt_tokens": 1034,
+      "output_tokens": 140,
+      "seconds": 0.8,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe OMB pilot program aimed to determine how well agencies manage non-IT major acquisition portfolios. OMB staff directed agencies to assess cost, schedule, and performance. Pilot agencies demonstrated varying levels of data collection capabilities. The pilot focused on major construction projects, demonstrating agencies’ ability to collect data on these types of acquisitions. OMB officials noted that agencies’ data collection methods were effective for these projects. The pilot program also highlighted the importance of tailoring portfolio reviews to agency and program specifics. OMB learned that agencies needed to improve data quality and develop more robust portfolio management practices. OMB intends to expand portfolio reviews to other program areas, potentially including grants. OMB’s initial focus was solely on non-IT major acquisitions, with a planned strategy to continue this approach in fiscal year 2019.",
+      "prompt_tokens": 1066,
+      "output_tokens": 174,
+      "seconds": 0.96,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe OMB staff recommended several actions regarding the federal program inventory, initiated in October 2014. OMB staff considered an information architecture approach, similar to USASpending.gov, but hasn’t determined how it could be applied to the inventory’s reporting requirements. They also recommended revising OMB guidance to provide timeframes and milestones for implementation. OMB’s guidance, while providing a timetable, lacks specific milestones. The agency inventory is expected to be used for program-level spending reporting under the DATA Act, starting in the 2021 budget cycle. OMB’s definitions for “program” and “program activity” differ significantly, reflecting different legislative intent. The goal is to improve transparency, manage fragmentation, and better align program resources across the federal government.",
+      "prompt_tokens": 1066,
+      "output_tokens": 172,
+      "seconds": 0.95,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe OMB has defined program and program activity, but inconsistencies across agencies are causing confusion. OPM released updated job series classification guidance in May 2019, clarifying the requirements for program and project management positions. These efforts aim to streamline resource management and identify synergies across the three laws. OPM also developed competency modeling, including general and technical skills, and created a career path for program and project managers, requiring agencies to implement these guidelines by May 1, 2020.",
+      "prompt_tokens": 1046,
+      "output_tokens": 116,
+      "seconds": 0.69,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe OPM report outlines a new career path for program and project managers, including a job identifier code to streamline identification. The report details that OPM plans to release a program and project management career path by the end of 2019, encompassing training, degree requirements, and job identifier assignments.  The report highlights that while 15,000 employees across all CFO Act agencies were identified in the 0340 job series, not all are program and project managers, with some agencies facing challenges in identifying managers.  The Department of Commerce and the DOE are struggling to accurately count program and project managers, requiring a resource-intensive manual effort. OPM acknowledges the need for workforce planning, specifically focusing on analyzing workload demands, skills gaps, and strategic planning within agencies’ APPs. The five-step workforce planning model, including setting strategic direction, is being utilized to strengthen the program management workforce.",
+      "prompt_tokens": 1067,
+      "output_tokens": 203,
+      "seconds": 1.08,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Office of Personnel Management (OPM) is developing a strategy to improve workforce capabilities through training and mentorship for program and project managers. OPM is working with agencies to analyze workforce skills gaps and develop action plans. OMB issued guidance on PMIAA in June 2018, delayed by research and stakeholder engagement, and agencies haven’t reported skills gaps. OPM is currently developing a training repository and mentorship program, including agency-owned courses and a mentorship strategy. OMB is also expanding existing mentorship programs and focusing on improving recognition efforts for federal program manager excellence. Agencies are required to document skills gaps and implement strategies to address them within their human capital operating plans.",
+      "prompt_tokens": 1039,
+      "output_tokens": 151,
+      "seconds": 0.84,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe release of the PMPC guidelines, initiated in December 2018, was a result of a 3-month delay due to internal review. OPM issued April 5, 2019, and May 2, 2019, key skills and competency guidance for program and project management, and classification guidance for job series 0340 and interpretative guidance for PMIOs. OMB convened the PMPC in Q1, Q3, Q4 of each year to review progress, update standards, and focus on strategic initiatives. Agencies, including the Department of Veterans Affairs and National Science Foundation, shared best practices regarding portfolio tracking. OMB directed agencies to report on implementation plans, requiring agencies to include specific elements like identifying the PMIO and major acquisitions. OMB’s initial assessment indicated a significant portion of agencies only partially incorporated OMB requirements in their plans.",
+      "prompt_tokens": 1052,
+      "output_tokens": 198,
+      "seconds": 1.05,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe draft implementation plans for agencies, as outlined by OMB, met six out of ten requirements, with nearly all agencies fulfilling the PMIO identification. Agencies created task forces and new offices to direct PMIAA implementation, with seven agencies reporting additional leadership roles. OMB utilized three strategies – expanding reviews, continuing trilateral meetings, and ad-hoc meetings – to address high-risk areas. OMB issued Memorandum M-18-15 requiring agencies to provide updates on High-Risk List areas before strategic reviews, and OMB staff suggested a broader approach to address these issues. OMB guidance focused primarily on government-wide high-risk areas, with discussions centered on cybersecurity and IT acquisitions.",
+      "prompt_tokens": 1061,
+      "output_tokens": 152,
+      "seconds": 0.85,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided section, focusing on key facts:\n\nThe Treasury Department, in collaboration with OMB, is reviewing 50 high-risk areas identified on the High-Risk List. OMB staff have held limited trilateral meetings with agencies and us regarding these areas, primarily focused on Census, Real Property, Personnel Security, Cybersecurity, and NASA Acquisition. OMB has addressed these five areas in March 2019, with staff reporting that meetings are challenging due to high-ranking officials and scheduling conflicts. OMB has also reported that they plan to continue meetings but are unlikely to schedule all remaining areas within the 2-year cycle. OMB staff emphasized the importance of leadership commitment for addressing risks and that the prioritization of high-risk areas is crucial for OMB’s progress. OMB has created a dashboard to track cost, schedule, and performance data for major acquisitions programs, aiming to improve transparency and visibility.",
+      "prompt_tokens": 1067,
+      "output_tokens": 187,
+      "seconds": 1.02,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nOMB is planning to request summary information for each portfolio, potentially allowing for dashboard access similar to the IT dashboard. OMB staff suggests agencies will likely focus on collecting data for large construction projects due to their maturity. OMB is working with agencies to retrieve cost, schedule, and performance data to identify potential problems. Agencies are considering various methods to measure implementation of PMIAA, including tracking milestones and conducting surveys. OMB has not identified specific measures to track outcomes, instead focusing on maturity assessment and continuous performance measurement. OMB has developed a program management maturity model survey to assess agency capabilities and is considering integrating these assessments into ongoing performance monitoring.",
+      "prompt_tokens": 1036,
+      "output_tokens": 140,
+      "seconds": 0.83,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section in approximately 49 words:\n\n OMB is expanding PMIAA to additional program areas, prompting a series of recommendations. The agency intends to develop program management standards, a governance structure, and communication protocols to improve the process. These recommendations focus on clarifying program definitions, enhancing collaboration between OMB, agencies, and the PMPC, and ensuring consistent implementation of PMIAA across all program types.",
+      "prompt_tokens": 1062,
+      "output_tokens": 86,
+      "seconds": 0.56,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe report examines the implementation of the Program Management Improvement Accountability Act (PMIAA) by OMB, OPM, and the CFO Act agencies. The analysis involved reviewing agency documents, questionnaires, and interviews with key personnel. The report focused on OMB’s strategic plan, cross-agency priorities, and the implementation of PMIAA’s requirements, specifically examining the steps taken by CFO Act agencies. The report reviewed agency documents, including implementation plans and training materials, and assessed whether agencies met the 10 requirements outlined in OMB’s guidance. Two analysts independently reviewed implementation plans, and these were verified by another analyst. A questionnaire was distributed to 24 CFO Act agencies, with 22 responses collected. The report highlights the review of implementation plans and the evaluation of agency responses to the OMB guidance.",
+      "prompt_tokens": 1063,
+      "output_tokens": 177,
+      "seconds": 0.98,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe report analyzed five agencies’ implementation of PMIAA (Program Management Assessment and Implementation Action Plan) to determine its effectiveness. Agency officials were asked questions about steps taken, challenges faced, and planned outcomes. The agency selected for OMB pilot review, and agency officials reported actions to improve PMIAA. The report assessed whether agencies met the criteria for OMB’s strategic plan, including mission statement, goals, and interagency collaboration.  It reviewed documents on the PMIAA strategic plan, OMB’s evaluation measures, and agency perspectives on best practices.  The analysis compared the agency’s implementation against established PMIAA leading practices, including those from PMI standards, and identified areas where OMB’s standards differed from these practices.  Finally, the report examined data governance standards to assess the agency’s data management processes.",
+      "prompt_tokens": 1059,
+      "output_tokens": 178,
+      "seconds": 0.99,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section in approximately 25 words:\n\nThe GAO conducted a performance audit of OMB’s High-Risk List review process, analyzing documentation and evidence to determine if it adequately addressed risk management and portfolio reviews.",
+      "prompt_tokens": 569,
+      "output_tokens": 50,
+      "seconds": 0.33,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Okay, here’s a summary of the text, focusing on key facts and aiming for approximately 500 words, incorporating the provided information and expanding slightly:\n\nThe Office of Management Administration (PMIAA) established a five-year strategic plan for program and project management, requiring OMB to oversee implementation. OMB developed three key strategies: coordinated governance, regular OMB and agency reviews, and workforce capacity strengthening. OMB followed strategic planning practices, including stakeholder input and interagency collaboration, and published standards for executive agencies, aligning with PMI standards but allowing agencies to use existing policies. OMB staff chose principle-based standards over specific, detailed standards to provide flexibility. OMB’s standards are similar to PMI standards, but OMB standards do not provide a minimum threshold for agency verification.\n\nThe report details that OMB’s standards for program and project management differ significantly from PMI’s detailed standards. OMB’s standards lack clear roles and responsibilities for decision-making and accountability, including stakeholder input. OMB’s governance structure is incomplete, particularly regarding future development and stakeholder involvement. The report highlights a lack of detailed plans for ongoing standards development and the importance of incorporating stakeholder feedback, which could hinder the effectiveness of the standards.\n\nThe pilot program aimed to determine how well agencies manage non-IT major acquisition portfolios. OMB staff directed agencies to assess cost, schedule, and performance. Pilot agencies demonstrated varying levels of data collection capabilities. The pilot focused on major construction projects, demonstrating agencies’ ability to collect data on these acquisitions. OMB officials noted that agencies’ data collection methods were effective for these projects. The pilot program also highlighted the importance of tailoring portfolio reviews to agency and program specifics. OMB learned that agencies needed to improve data quality and develop more robust portfolio management practices. OMB intends to expand portfolio reviews to other program areas, potentially including grants. OMB’s initial focus was solely on non-IT major acquisitions, with a planned strategy to continue this approach in fiscal year 2019.\n\nThe OPM report outlines a new career path for program and project managers, including a job identifier code to streamline identification. The report details that OPM plans to release a program and project management career path by the end of 2019, encompassing training, degree requirements, and job identifier assignments. OMB issued Memorandum M-18-15 requiring agencies to provide updates on High-Risk List areas before strategic reviews, and OMB staff emphasized the importance of leadership commitment for addressing risks and that the prioritization of high-risk areas is crucial for OMB’s progress. OMB has created a dashboard to track cost, schedule, and performance data for major acquisitions programs, aiming to improve transparency and visibility.\n\nThe Treasury Department, in collaboration with OMB, is reviewing 50 high-risk areas identified on the High-Risk List. OMB staff have held limited trilateral meetings with agencies and us regarding these areas, primarily focused on cybersecurity, IT acquisitions, and Census. OMB has addressed these five areas in March 2019, with staff reporting that meetings are challenging due to high-ranking officials and scheduling conflicts. OMB has also reported that they plan to continue meetings but are unlikely to schedule all remaining areas within the 2-year cycle. OMB staff emphasized the importance of leadership commitment for addressing risks and that the prioritization of high-risk areas is crucial for OMB’s progress. OMB has developed a program management maturity model survey to assess agency capabilities and is considering integrating these assessments into ongoing performance monitoring.\n\nThe release of the PMPC guidelines, initiated in December 2018, was a result of a 3-month delay due to internal review. OPM issued April 5, 2019, and May 2, 2019, key skills and competency guidance for program and project management, and classification guidance for job series 0340 and interpretative guidance for PMIOs. OMB convened the PMPC in Q1, Q3, Q4 of each year to review progress, update standards, and focus on strategic initiatives. Agencies, including the Department of Veterans Affairs and National Science Foundation, shared best practices regarding portfolio tracking. OMB utilized three strategies – expanding reviews, continuing trilateral meetings, and ad-hoc meetings – to address high-risk areas. OMB issued Memorandum M-18-15 requiring agencies to provide updates on High-Risk List areas before strategic reviews, and OMB staff emphasized the importance of leadership commitment for addressing risks and that the prioritization of high-risk areas is crucial for OMB’s progress.\n\nThe report examined the implementation of the PMIAA by OMB, OPM, and the CFO Act agencies. The analysis involved reviewing agency documents, questionnaires, and interviews with key personnel. The report focused on OMB’s strategic plan, cross-agency priorities, and the implementation of PMIAA’s requirements, specifically examining the steps taken by CFO Act agencies. The report assessed whether agencies met the",
+    "prompt_tokens": 2595,
+    "output_tokens": 1000,
+    "seconds": 5.0,
+    "cut_off": true
+  },
+  "baseline": {
+    "input_tokens": 2894,
+    "sentences": 100,
+    "text": "Here’s a summary of the provided text, covering the main points in approximately 500 words:\n\nThe Senate Committee on Homeland Security and Governmental Affairs report outlines the government’s initiative to improve program and project management across federal agencies. The core of this initiative is the PMIAA (Program and Project Management Improvement Act) which establishes requirements for OMB, OPM, and the 24 agencies listed in the CFO Act.  A key component of PMIAA is the establishment of five-year strategic plans for program and project management, requiring agencies to conduct portfolio reviews and establish a 5-year strategic plan. OMB, in collaboration with OPM and the PMPC, is tasked with developing and implementing these strategic plans, focusing on coordinated governance, regular agency engagement reviews, and strengthening workforce capabilities.\n\nThe PMIAA process involves defining programs, projects, and portfolios, which are crucial for effective program management. OMB’s role is to establish standards and policies for executive agencies, ensuring transparency and consistency in program management practices.  The report details specific standards for program and project management, including a set of 15 standards developed by PMI (Project Management Institute) and nine out of ten PMI project management standards. These standards cover key areas like risk management, change management, and quality management.  The report also emphasizes the importance of a governance structure with clear roles and responsibilities for decision-making and accountability, a structure that OMB is currently lacking.\n\nThe PMPC (Program Management Policy Council) plays a vital role in overseeing the implementation of PMIAA, advising OMB on the development of these standards and policies.  The report highlights the need for the PMPC to address workforce development needs and major challenges within agencies.  The report also outlines a phased approach for implementing PMIAA, including establishing a five-year strategic plan with three key strategies: coordinated governance, regular agency engagement reviews, and strengthening program management capacity. OMB’s strategic plan includes detailed steps for implementing these strategies, including establishing a governance structure and defining roles and responsibilities.\n\nThe report also addresses the creation of a new job series and updated job descriptions for program and project management roles within agencies.  The report emphasizes the importance of aligning job descriptions with the new standards and policies, ensuring that agencies have the necessary expertise to manage programs and projects effectively.  The report also highlights the importance of establishing a new career path for program and project managers, recognizing the need for specialized skills and expertise.\n\nThe report concludes by noting that OMB has already completed some requirements of the PMIAA law, utilizing existing processes.  The report emphasizes that OMB’s strategic plan, which details three key strategies, is a crucial step in moving forward.  The report also highlights the need for OMB to further develop and maintain these standards, particularly in light of the DATA Act, which requires agencies to establish data standards for federal funds.  The report concludes that OMB’s governance structure is incomplete, and the PMPC’s role in developing and maintaining standards needs further clarification.  The report emphasizes the need for a clear governance structure to ensure consistent application of standards and accountability for future improvements.",
+    "prompt_tokens": 2969,
+    "output_tokens": 633,
+    "seconds": 3.27,
+    "cut_off": false
+  }
+}
