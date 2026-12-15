@@ -1,0 +1,36 @@
+{
+  "run": "project_3_summarization/data/outputs/test_656_size1000_efa128.json",
+  "budget": 800,
+  "rounds": [
+    [
+      {
+        "text": "During the 2018 Supreme Court term, the Court addressed twenty criminal law cases, notably overturning a conviction in *Flowers v. Mississippi* due to prosecutorial misconduct and establishing standards for executing individuals with mental illness in *Ford v. Wainwright* and *Panetti v. Quarterman*. The Court also ruled against vague sentencing clauses like 18 U.S.C. § 924(c) in *United States v. Davis*.",
+        "prompt_tokens": 677,
+        "output_tokens": 95,
+        "seconds": 1.14,
+        "cut_off": false
+      },
+      {
+        "text": "The Supreme Court, in cases like Sims and Quarles, unanimously ruled that burglary qualifies as an ACCA predicate offense, particularly regarding “remaining” unlawfully, and affirmed the *Timbs* ruling on Florida robbery statutes.",
+        "prompt_tokens": 651,
+        "output_tokens": 45,
+        "seconds": 0.67,
+        "cut_off": false
+      },
+      {
+        "text": "The Supreme Court cases *Gundy*, *Gamble*, *Mitchell*, and *McDonough* addressed registration requirements, dual sovereignty, warrantless blood tests, and statute of limitations. *Gundy* upheld SORNA, *Gamble* affirmed the dual sovereignty doctrine, *Mitchell* permitted warrantless tests for unconscious suspects, and *McDonough* ruled state law governs statute of limitations based on McDonough’s awareness of fabricated evidence.",
+        "prompt_tokens": 740,
+        "output_tokens": 90,
+        "seconds": 1.12,
+        "cut_off": false
+      }
+    ]
+  ],
+  "final": {
+    "text": "The 2018 Supreme Court term presented a significant number of criminal law cases, resulting in several landmark decisions that reshaped aspects of federal and state justice systems. The Court’s actions centered around issues of due process, sentencing guidelines, and the application of existing laws to modern crimes. A central theme throughout the term was the Court’s commitment to safeguarding individual rights and ensuring fair legal proceedings.\n\nBeginning with the most impactful rulings, the Court overturned a conviction in *Flowers v. Mississippi*. This decision stemmed from compelling evidence of prosecutorial misconduct during the defendant’s trial, highlighting the Court’s continued vigilance regarding the ethical responsibilities of prosecutors and the potential for wrongful convictions. Simultaneously, the Court established crucial guidelines for the execution of individuals with mental illness in *Ford v. Wainwright* and *Panetti v. Quarterman*. These cases addressed the complex legal and ethical considerations surrounding capital punishment when a defendant suffers from a serious mental health condition, ultimately influencing future sentencing decisions in capital cases. Furthermore, the Court’s decision in *United States v. Davis* dealt with the interpretation of 18 U.S.C. § 924(c), effectively limiting the scope of this sentencing clause and preventing its application in certain circumstances.\n\nMoving into the middle of the term, the Court’s unanimous rulings in *Sims* and *Quarles* significantly clarified the definition of a predicate offense under the Armed Career Criminal Act (ACCA). These cases established that burglary, specifically when an individual “remains” unlawfully within the structure, qualifies as an ACCA predicate offense. This determination had broad implications for sentencing in cases involving prior convictions and the potential for enhanced penalties. The Court also affirmed the precedent set in *Timbs v. Florida*, which addressed the application of Florida robbery statutes, reinforcing the importance of adhering to established legal standards in criminal prosecutions.\n\nThe latter portion of the term focused on more nuanced and complex legal arguments. The cases of *Gundy*, *Gamble*, *Mitchell*, and *McDonough* tackled a range of issues related to registration requirements, jurisdictional disputes, and the interpretation of statutes. *Gundy* upheld the Sex Offender Registration and Notification Act (SORNA), solidifying its legal standing. *Gamble* reaffirmed the dual sovereignty doctrine, clarifying the extent to which both state and federal authorities can prosecute the same crime. *Mitchell* permitted the collection of warrantless blood tests in situations where a suspect is unconscious, addressing concerns about privacy rights in the context of forensic evidence. Finally, *McDonough* delivered a significant ruling regarding statute of limitations, asserting that state law governs based on the defendant’s awareness of fabricated evidence, a decision with potentially far-reaching consequences for criminal investigations and prosecutions. \n\nUltimately, the 2018 Supreme Court term demonstrated the Court’s continued role in shaping the landscape of criminal law. Through a series of carefully considered decisions, the Court addressed critical issues related to fairness, due process, and the application of existing laws, leaving a lasting impact on the American legal system.",
+    "prompt_tokens": 308,
+    "output_tokens": 628,
+    "seconds": 6.2,
+    "cut_off": false
+  }
+}
