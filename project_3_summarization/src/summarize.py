@@ -78,15 +78,20 @@ def summarize_final(text):
     return generate(FINAL_SYSTEM, user, final_num_predict())
 
 
-def reduce_summaries(parts):
-    """Reduce step. If the summaries do not fit together, condense them in groups first."""
+def reduce_summaries(parts, budget=INPUT_BUDGET):
+    """Reduce step. If the summaries do not fit together, condense them in groups first.
+
+    budget is only lowered by reduce_overflow_demo.py to force the extra rounds."""
     rounds = []
-    while sum(part["output_tokens"] for part in parts) > INPUT_BUDGET:
+    while sum(part["output_tokens"] for part in parts) > budget:
+        before = sum(part["output_tokens"] for part in parts)
         # groups get 80% of the budget, because a short last group joins the one before it
         groups = make_chunks([p["text"] for p in parts], [p["output_tokens"] for p in parts],
-                             int(INPUT_BUDGET * 0.8))
+                             int(budget * 0.8))
         parts = [summarize_section(group["text"], group["tokens"]) for group in groups]
         rounds.append(parts)
+        if sum(part["output_tokens"] for part in parts) >= before:
+            raise SystemExit("The summaries do not get shorter, so the extra rounds would never end")
     combined = "\n\n".join(part["text"] for part in parts)  # document order is kept
     return summarize_final(combined), rounds
 
