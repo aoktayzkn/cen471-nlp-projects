@@ -61,7 +61,7 @@ def grouped_bars(axis, values, models):
         positions = [x - 0.4 + width * (index + 0.5) for x in range(len(SYSTEMS))]
         heights = [mean(values[(model, s)]) if (model, s) in values else 0 for s in SYSTEMS]
         bars = axis.bar(positions, heights, width, label=model, color=COLORS[index])
-        axis.bar_label(bars, fmt="%.1f", fontsize=8, padding=2)
+        axis.bar_label(bars, fmt="%.1f", fontsize=6.3, padding=1.5)
     axis.set_xticks(range(len(SYSTEMS)), [s.replace(" ", "\n") for s in SYSTEMS], fontsize=8)
     axis.margins(y=0.15)
     axis.spines[["top", "right"]].set_visible(False)
