@@ -2,7 +2,6 @@
 
 Author: Ali Oktay Özkan, Çukurova University, Department of Computer Engineering
 
-> **Draft.** This file will be finalized when the project is complete.
 
 Long government reports from GovReport do not fit into the context window used here (`num_ctx = 4096`). They are summarized with Map-Reduce by local models via Ollama (main model `gemma3:4b`; `gemma3:1b` and `qwen3.5:9b` for comparison) and compared, with ROUGE, against a baseline that summarizes only the truncated beginning. No cloud API is used.
 
