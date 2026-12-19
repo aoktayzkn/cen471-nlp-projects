@@ -1,0 +1,229 @@
+{
+  "doc_id": 9,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "presence_penalty": 0,
+    "think": false,
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1100,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 987,
+      "sentences": 31
+    },
+    {
+      "tokens": 998,
+      "sentences": 32
+    },
+    {
+      "tokens": 993,
+      "sentences": 39
+    },
+    {
+      "tokens": 979,
+      "sentences": 30
+    },
+    {
+      "tokens": 956,
+      "sentences": 36
+    },
+    {
+      "tokens": 993,
+      "sentences": 34
+    },
+    {
+      "tokens": 989,
+      "sentences": 35
+    },
+    {
+      "tokens": 994,
+      "sentences": 36
+    },
+    {
+      "tokens": 971,
+      "sentences": 38
+    },
+    {
+      "tokens": 982,
+      "sentences": 25
+    },
+    {
+      "tokens": 967,
+      "sentences": 33
+    },
+    {
+      "tokens": 964,
+      "sentences": 28
+    },
+    {
+      "tokens": 991,
+      "sentences": 31
+    },
+    {
+      "tokens": 956,
+      "sentences": 30
+    },
+    {
+      "tokens": 976,
+      "sentences": 27
+    },
+    {
+      "tokens": 984,
+      "sentences": 30
+    },
+    {
+      "tokens": 810,
+      "sentences": 27
+    }
+  ],
+  "map": [
+    {
+      "text": "The PMIAA act improves federal program management for OMB, OPM, and 24 CFO Act agencies. It mandates annual portfolio reviews, a five-year strategic plan, and the Program Management Policy Council chaired by OMB's Deputy Director. OPM must establish new job series and occupational standards. OMB utilizes existing GPRAMA processes, including cross-agency priority goals, to implement these requirements and assess progress on strategic objectives.",
+      "prompt_tokens": 1066,
+      "output_tokens": 89,
+      "seconds": 2.0,
+      "cut_off": false
+    },
+    {
+      "text": "OMB established a five-year strategic plan for Program and Project Management Improvement Act implementation, featuring coordinated governance and engagement reviews. While OMB developed 15 principle-based standards rather than adopting PMI's detailed consensus standards to allow agency flexibility, these OMB standards are less detailed than PMI's, lacking minimum thresholds for compliance verification.",
+      "prompt_tokens": 1081,
+      "output_tokens": 65,
+      "seconds": 1.65,
+      "cut_off": false
+    },
+    {
+      "text": "OMB's program management standards lack the granular detail and lifecycle guidance found in PMI standards. Our review of OMB's governance structure against five key practices found it incomplete in delineating roles, obtaining stakeholder input, developing standards, managing changes, and enforcing application. This deficiency creates risks of confusion and impedes accountability for future improvements to the standards.",
+      "prompt_tokens": 1081,
+      "output_tokens": 71,
+      "seconds": 1.75,
+      "cut_off": false
+    },
+    {
+      "text": "OMB lacks clear processes for developing, updating, and enforcing program management standards, risking inconsistent application. While OMB uses the PMIAA portfolio review process and GPRA Modernization Act components to monitor major acquisitions, specifically those exceeding $50 million, it has not established a formal governance structure. Consequently, without defined oversight, standards may develop ad hoc, fail to reflect new practices, or remain unupdated despite pilot projects aimed at preparing agencies for future reviews.",
+      "prompt_tokens": 1059,
+      "output_tokens": 93,
+      "seconds": 2.09,
+      "cut_off": false
+    },
+    {
+      "text": "OMB's pilot aimed to assess non-IT acquisition portfolios and refine review processes, finding construction data easier to compile than service contracts. While the pilot worked sufficiently for FY 2019, OMB neglected some leading practices, potentially missing improvement opportunities. Due to a partial government shutdown, not all agency portfolio reviews were completed as scheduled.",
+      "prompt_tokens": 1039,
+      "output_tokens": 69,
+      "seconds": 1.7,
+      "cut_off": false
+    },
+    {
+      "text": "In October 2019, OMB completed portfolio reviews with ten agencies and held preparatory meetings with twelve others. While 2020 reviews will expand to include grants, OMB has not yet identified other program areas for inclusion. Despite GPRAMA requirements for a public program inventory, OMB has taken no action on eight prior recommendations to improve program definitions and reporting milestones, hindering efforts to manage federal programs effectively.",
+      "prompt_tokens": 1070,
+      "output_tokens": 89,
+      "seconds": 2.03,
+      "cut_off": false
+    },
+    {
+      "text": "OMB developed three distinct, unreconciled definitions for \"program\" under PMIAA, GPRAMA, and the DATA Act, causing agency confusion. OPM addressed PMIAA by updating the 0340 job series, defining general and technical competencies, and planning a career path by late 2019 to help agencies manage resources and talent effectively.",
+      "prompt_tokens": 1064,
+      "output_tokens": 77,
+      "seconds": 1.84,
+      "cut_off": false
+    },
+    {
+      "text": "Agencies must implement OPM classification guidance by May 1, 2020. OPM plans to release a career path for program and project managers by the end of 2019 and a new job identifier code in 2020 to identify specialized roles outside the 0340 series. While the 0340 series held about 15,000 employees in FY 2018, many managers work elsewhere. Agencies like NASA identified most managers, while others like Commerce and DOE face challenges. OPM's five-step workforce planning model aims to address these staffing and skills gaps.",
+      "prompt_tokens": 1069,
+      "output_tokens": 131,
+      "seconds": 2.71,
+      "cut_off": false
+    },
+    {
+      "text": "OPM and agencies strengthen program management through strategic direction, workforce analysis, action plans, implementation, and monitoring. OPM updated classification standards and created job identifiers. As of April 2019, over 1,000 managers joined the FedPM CoP. OMB missed December 2017 statutory deadlines, issuing guidance in June 2018 after research to build knowledge and increase stakeholder support.",
+      "prompt_tokens": 1048,
+      "output_tokens": 89,
+      "seconds": 2.03,
+      "cut_off": false
+    },
+    {
+      "text": "OMB staff drafted guidance during a transition year, delayed by a 2018-2019 government shutdown and OPM's internal review. OPM released key competencies on April 5, 2019, and classification guidance on May 2, 2019. Although agencies missed the statutory deadline, none cited delays as impactful. The PMPC met twice in 2019, focusing on workforce building, while agencies submitted implementation plans by November 30, 2018, detailing PMIO roles and training strategies.",
+      "prompt_tokens": 1061,
+      "output_tokens": 118,
+      "seconds": 2.5,
+      "cut_off": false
+    },
+    {
+      "text": "OMB reported that in April 2019, most agencies only partially met PMIAA requirements, with agencies averaging six of ten compliance. While some created new offices, many PMIOs held additional leadership roles. OMB used strategic reviews, trilateral meetings, and ad hoc sessions to address high-risk areas, though 2019 guidance removed specific discussion mandates previously set in 2018.",
+      "prompt_tokens": 1050,
+      "output_tokens": 85,
+      "seconds": 1.97,
+      "cut_off": false
+    },
+    {
+      "text": "OMB addressed only five of 35 high-risk areas in trilateral meetings between March 2018 and October 2019, failing to convene sessions for the remaining 30 within the two-year cycle. While leadership commitment drives progress, the Program Management Performance Council did not address the High-Risk List, prioritizing best practice sharing instead, leaving requirements unmet.",
+      "prompt_tokens": 1043,
+      "output_tokens": 80,
+      "seconds": 1.9,
+      "cut_off": false
+    },
+    {
+      "text": "OMB partnered with GSA to create a dashboard tracking cost, schedule, and performance for non-IT major acquisitions, initially restricted to authorized employees. While pilot reviews revealed data collection challenges, agencies like Treasury and VA plan to use existing metrics or new surveys. OMB currently lacks specific outcome measures for PMIAA, noting standards are less detailed than accepted ones, though ongoing measurement remains critical for accountability and capacity building.",
+      "prompt_tokens": 1071,
+      "output_tokens": 84,
+      "seconds": 1.97,
+      "cut_off": false
+    },
+    {
+      "text": "OMB lacks minimum thresholds for standards, an adequate governance structure, and clear pilot plans, failing to follow leading practices or address 2017 recommendations by October 2019. Confusing program definitions, limited trilateral meetings covering only five of 35 high-risk areas, and absent outcome measures hinder progress. Consequently, we issue eight recommendations, including developing synchronized standards with minimum thresholds and creating a governance structure aligned with key practices.",
+      "prompt_tokens": 1034,
+      "output_tokens": 90,
+      "seconds": 2.05,
+      "cut_off": false
+    },
+    {
+      "text": "Recommendations direct the OMB Deputy Director for Management to optimize portfolio reviews, clarify program definitions, convene high-risk meetings, and assess PMIAA outcomes. OMB neither agreed nor disagreed with these recommendations but will consider them for future policy updates. The report examines PMIAA implementation steps, OMB's use of portfolio reviews for high-risk issues, and methods for agencies to assess results.",
+      "prompt_tokens": 1053,
+      "output_tokens": 80,
+      "seconds": 1.89,
+      "cut_off": false
+    },
+    {
+      "text": "CFO Act agencies submitted PMIAA plans to OMB by November 30, 2018, though DHHHS and EPA were excluded. Analysts reviewed 22 plans against ten requirements. A questionnaire sent to all 24 agencies on February 4, 2019, received full responses. Five agencies were selected for case studies based on criteria including High-Risk List status and pilot participation. The assessment also evaluated OMB's strategic plan against GPRA criteria and reviewed pilot program portfolio reviews.",
+      "prompt_tokens": 1059,
+      "output_tokens": 109,
+      "seconds": 2.38,
+      "cut_off": false
+    },
+    {
+      "text": "The audit assessed OMB's program management standards against PMI leading practices and data governance criteria from June 2018 to December 2019. Analysts evaluated OMB's High-Risk-List usage via 24 CFO Act Agency documentation and electronic testing of EHRI data, concluding the evidence supports the report's findings and conclusions.",
+      "prompt_tokens": 885,
+      "output_tokens": 72,
+      "seconds": 1.7,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The Program Management Improvement Act aims to enhance federal program management across the Office of Management and Budget, the Office of Personnel Management, and twenty-four CFO Act agencies by mandating annual portfolio reviews, a five-year strategic plan, and the establishment of a Program Management Policy Council. To support these requirements, OPM was tasked with creating new job series and occupational standards, while OMB was expected to utilize existing GPRAMA processes to assess progress on strategic objectives. OMB developed a five-year strategic plan featuring coordinated governance and engagement reviews, choosing to create fifteen principle-based standards rather than adopting the detailed consensus standards from the Project Management Institute. This decision allowed for greater agency flexibility but resulted in standards that lacked the granular detail and lifecycle guidance found in PMI standards, specifically missing minimum thresholds necessary for compliance verification.\n\nDespite the legislative intent, the review of OMB's governance structure revealed significant deficiencies in delineating roles, obtaining stakeholder input, developing standards, managing changes, and enforcing application. These gaps created risks of confusion and impeded accountability for future improvements. OMB lacked clear processes for developing, updating, and enforcing program management standards, which risked inconsistent application across the federal government. Although OMB used the PMIAA portfolio review process and GPRAMA components to monitor major acquisitions exceeding fifty million dollars, it had not established a formal governance structure to oversee these activities. Consequently, without defined oversight, standards risked developing ad hoc, failing to reflect new practices, or remaining unupdated despite pilot projects designed to prepare agencies for future reviews. A pilot aimed at assessing non-IT acquisition portfolios found that construction data was easier to compile than service contracts, yet OMB neglected some leading practices during this period. Additionally, a partial government shutdown prevented the completion of all scheduled agency portfolio reviews.\n\nImplementation challenges were further compounded by conflicting definitions and missed deadlines. In October 2019, OMB completed portfolio reviews with ten agencies and held preparatory meetings with twelve others, though it had not yet identified other program areas for inclusion beyond grants. OMB developed three distinct, unreconciled definitions for \"program\" under PMIAA, GPRAMA, and the DATA Act, causing confusion among agencies. While OPM addressed PMIAA by updating the 0340 job series and planning a career path, many program managers worked outside this series, creating staffing and skills gaps that OPM's workforce planning model aimed to address. Although OMB missed statutory deadlines, issuing guidance in June 2018 after research, and OPM released key competencies in April 2019, most agencies only partially met PMIAA requirements by April 2019, averaging six of ten compliance metrics. The Program Management Performance Council met twice in 2019 but failed to address the High-Risk List, prioritizing best practice sharing instead of meeting specific requirements. OMB addressed only five of thirty-five high-risk areas in trilateral meetings between March 2018 and October 2019. Furthermore, OMB lacked specific outcome measures for PMIAA, noting that its standards were less detailed than accepted ones, which hindered progress toward accountability and capacity building.\n\nThe report concludes that OMB lacks minimum thresholds for standards, an adequate governance structure, and clear pilot plans, failing to follow leading practices or address 2017 recommendations by October 2019. Confusing program definitions, limited trilateral meetings covering only a fraction of high-risk areas, and the absence of outcome measures collectively hindered progress. Based on these findings, the auditors issued eight recommendations directing the OMB Deputy Director for Management to optimize portfolio reviews, clarify program definitions, convene meetings for high-risk areas, and assess PMIAA outcomes. OMB neither agreed nor disagreed with these recommendations but stated it would consider them for future policy updates. The audit assessed OMB's program management standards against PMI leading practices and data governance criteria from June 2018 to December 2019, evaluating OMB's High-Risk-List usage and electronic testing of EHRI data. The evidence gathered supported the report's findings and conclusions regarding the need for synchronized standards with minimum thresholds and a governance structure aligned with key practices to ensure effective federal program management.",
+    "prompt_tokens": 1570,
+    "output_tokens": 867,
+    "seconds": 14.94,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2853,
+    "sentences": 98,
+    "text": "The Senate Committee on Homeland Security and Governmental Affairs report outlines the purpose and implementation requirements of the Program Management Improvement Act (PMIAA), which aims to enhance program and project management within larger federal agencies. The act mandates that the Office of Management and Budget (OMB) Deputy Director for Management adopt government-wide standards, policies, and guidelines for executive agencies, engage with the private sector to identify best practices, and conduct annual portfolio reviews to assess management quality. These reviews must cover all agency programs as well as those specifically identified on the High-Risk List. The legislation also established the Program Management Policy Council (PMPC), an interagency forum chaired by the OMB Deputy Director, which is responsible for advising on transparency standards and discussing workforce challenges. The act requires the PMPC to meet at least twice per fiscal year and to make recommendations to the Deputy Director regarding high-risk programs. Additionally, the Office of Personnel Management (OPM) is tasked with issuing regulations to define the skills and competencies needed for program and project managers, establishing a new job series or updating existing ones, and creating a career path for these roles. OPM's role involves providing occupational standards to help agencies classify positions and develop a competent workforce capable of solving management challenges.\n\nIn its implementation of PMIAA, OMB utilized existing processes from the Government Performance and Results Modernization Act (GPRAMA) to address certain requirements, such as conducting annual strategic reviews and developing cross-agency priority goals. OMB developed a five-year strategic plan for program and project management that focuses on coordinated governance, regular engagement reviews, and strengthening workforce capacity. The report notes that OMB followed several strategic planning best practices, including incorporating general goals, gathering stakeholder input from congressional staff and external organizations like the Federal Program and Project Management Community of Practice, and establishing a timeline with quarterly milestones. However, the report highlights significant findings regarding the standards OMB published in June 2018. OMB chose to develop its own set of 15 principle-based standards rather than adopting the detailed, consensus-based standards from the Project Management Institute (PMI). While OMB's standards share similar definitions with PMI standards for risk management and change management, they lack the necessary detail. Specifically, OMB's standards do not provide minimum thresholds for compliance, do not distinguish between how standards apply to programs versus projects, and offer minimal guidance on how standards relate to one another or apply across the life cycle of a program or project. This lack of detail makes it difficult to determine if agencies are properly meeting and applying the standards.\n\nThe report concludes by examining the governance structure required to maintain and adjust these standards over time, drawing parallels to the governance models used for the Digital Accountability and Transparency Act. Effective governance structures should include clear delineation of roles and responsibilities, stakeholder involvement in decision-making, formal processes for developing and approving standards, mechanisms for resolving conflicts, and systems for monitoring and enforcing consistent application. The analysis found that OMB's governance structure for program management standards is incomplete in all five of these key practices. OMB has not clearly defined roles and responsibilities for future standard development or accountability, creating a risk of confusion and impeding action during administrative transitions. Furthermore, OMB lacks a complete plan for obtaining and incorporating stakeholder input into decision-making processes. The report indicates that while agencies have taken steps to complete some PMIAA requirements, actions remain necessary to fully implement the law, particularly regarding the establishment of robust governance structures and the refinement of management standards to ensure they are consistent with leading practices and capable of improving federal program outcomes.",
+    "prompt_tokens": 2950,
+    "output_tokens": 722,
+    "seconds": 13.4,
+    "cut_off": false
+  }
+}

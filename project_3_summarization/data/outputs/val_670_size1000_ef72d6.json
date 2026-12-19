@@ -1,0 +1,233 @@
+{
+  "doc_id": 670,
+  "split": "val",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "gemma3:4b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 600,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.11,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 977,
+      "sentences": 20
+    },
+    {
+      "tokens": 952,
+      "sentences": 37
+    },
+    {
+      "tokens": 983,
+      "sentences": 20
+    },
+    {
+      "tokens": 985,
+      "sentences": 22
+    },
+    {
+      "tokens": 980,
+      "sentences": 26
+    },
+    {
+      "tokens": 999,
+      "sentences": 29
+    },
+    {
+      "tokens": 958,
+      "sentences": 36
+    },
+    {
+      "tokens": 992,
+      "sentences": 32
+    },
+    {
+      "tokens": 988,
+      "sentences": 27
+    },
+    {
+      "tokens": 987,
+      "sentences": 23
+    },
+    {
+      "tokens": 945,
+      "sentences": 19
+    },
+    {
+      "tokens": 976,
+      "sentences": 26
+    },
+    {
+      "tokens": 964,
+      "sentences": 30
+    },
+    {
+      "tokens": 968,
+      "sentences": 21
+    },
+    {
+      "tokens": 918,
+      "sentences": 19
+    },
+    {
+      "tokens": 1121,
+      "sentences": 22
+    }
+  ],
+  "map": [
+    {
+      "text": "The Small Business Administration (SBA) was established in 1953 following the dissolution of the Reconstruction Finance Corporation (RFC) due to concerns about political favoritism during the 1930s and World War II. Congress passed the Small Business Act (P.L. 83-163) to promote small businesses and foster competition within the private marketplace. The act mandated government support for small businesses, including purchases and contracts, aiming to preserve free enterprise and stimulate economic activity. The SBA currently manages a diverse range of programs, including loan guaranty, venture capital, contracting opportunities, and disaster assistance. These programs encompass initiatives like Small Business Development Centers, disaster relief loans, and capital access programs. In FY2020, the SBA’s budget justified funding for nine distinct program areas, totaling significant costs. Notably, SBA disaster loans, available to individuals and businesses in declared disaster areas, are repaid loans, not grants. Recent attention has focused on the processing time for disaster loan applications.",
+      "prompt_tokens": 1053,
+      "output_tokens": 206,
+      "seconds": 2.31,
+      "cut_off": false
+    },
+    {
+      "text": "In fiscal years 2016 through 2018, the Small Business Administration (SBA) distributed substantial disaster loans, totaling $401 million in 2016, $889 million in 2017, and $3.59 billion in 2018. The program offers loans to homeowners, renters, and business owners impacted by declared disasters, including floods and other natural events. Eligibility is restricted to those within a declared disaster area and contiguous counties. The Home Disaster Loan Program provides up to $40,000 for personal property and up to $200,000 for real property repairs, covering uninsured losses. Interest rates vary, capped at 8% for those with alternative credit and 4% for those without. Business and nonprofit organizations can access physical disaster loans up to $2 million for property damage, incorporating mitigation measures. Economic Injury Disaster Loans (EIDLs) are available to small businesses, up to $2 million, designed to provide operating funds until recovery. The SBA also offers entrepreneurial development programs, increasingly utilizing third-party providers for management and training services.",
+      "prompt_tokens": 1028,
+      "output_tokens": 237,
+      "seconds": 2.68,
+      "cut_off": false
+    },
+    {
+      "text": "In fiscal year 2019, the Small Business Administration (SBA) received $131 million for Small Business Development Centers (SBDCs), with 63 lead centers across the nation and 900 outreach locations. The Microloan Technical Assistance Program received $31 million, supporting 147 intermediaries serving 49 states. Women Business Centers (WBCs) received $18.5 million, with 121 centers operating nationwide. SCORE, established in 1964, utilizes over 800 volunteer counselors. The Program for Investment in Microentrepreneurs (PRIME) allocated $5 million to microenterprise development organizations. The Veterans Programs, including Veterans Business Outreach Centers, received $12.7 million, supporting entrepreneurial development services for veterans. The Native American Outreach Program received $2 million, and the Entrepreneurial Development Initiative received $5 million. The State Trade Expansion Program (STEP) received $18 million to support export programs. These programs collectively support over 1 million aspiring entrepreneurs annually, offering training and assistance through various resource partners.",
+      "prompt_tokens": 1059,
+      "output_tokens": 226,
+      "seconds": 2.58,
+      "cut_off": false
+    },
+    {
+      "text": "The Small Business Administration (SBA) supports Native American small business development through several initiatives. Since 2009, the SBA’s Entrepreneurial Development Initiative, known as Regional Innovation Clusters, has received congressional appropriations. The SBA also offers the Emerging Leaders initiative, a seven-month executive training program providing over 100 hours of specialized training and resources to create strategic growth plans. Participants develop three-year plans with benchmarks and performance targets. The SBA Learning Center provides free online courses covering business planning, marketing, and government contracting. \n\nThe SBA’s lending authority, excluding disaster and Microloan program loans, ceased in 1998 due to a higher subsidy rate compared to guaranty programs. Instead, the SBA guarantees loans issued by approved lenders to businesses meeting the SBA’s definition of “small,” based on factors like net worth, income, and industry size standards, which vary by sector and are determined using measures like average annual receipts or number of employees. These standards aim to foster competition and encourage federal contracting opportunities for small businesses.",
+      "prompt_tokens": 1061,
+      "output_tokens": 214,
+      "seconds": 2.46,
+      "cut_off": false
+    },
+    {
+      "text": "The Small Business Administration’s (SBA) loan guaranty programs, including 7(a), 504/CDC, and international trade programs, utilize personal guarantees and share default risk with lenders. These programs are ineligible for insurance companies, real estate firms, and businesses involved in illegal activities, as outlined in 13 C.F.R. Section 120.110. Nonprofit and charitable organizations are also generally ineligible. Fees associated with these programs, set by statute, can reach up to 3.5% for loans exceeding $700,000, with an additional 0.25% for amounts over $1 million. In FY2019, the SBA waived annual service fees for loans under $150,000 in rural or HUBZone areas, and reduced the upfront guaranty fee to 0.6667%.  In 2018, the SBA approved 60,353 7(a) loans totaling nearly $25.4 billion, utilizing 1,810 active lending partners. The 7(a) program’s guaranty rate is 85% for loans under $150,000 and 75% for loans exceeding that amount, up to a maximum guaranty of $3.75 million. Despite these incentives, lenders are not obligated to provide loans, and can charge borrowers reasonable interest rates with SBA approval.",
+      "prompt_tokens": 1056,
+      "output_tokens": 304,
+      "seconds": 3.38,
+      "cut_off": false
+    },
+    {
+      "text": "The Small Business Administration (SBA) determines 7(a) loan interest rates through a multistep formula, published monthly in the Federal Register. Variable-rate loans are pegged to the prime rate, LIBOR plus 3%, or the SBA’s optional peg rate, with adjustments based on loan amount and maturity (seven years or more). The SBAExpress program, established on February 27, 1995, and made permanent in 2004, offers a 50% loan guarantee for loans of $350,000 or less, utilizing existing lender documentation. As of September 12, 2018, 113 lenders were approved, with 99 actively servicing loans. The Community Advantage (CA) pilot program, launched on February 15, 2011, supports mission-focused lenders in underserved markets, with 113 lenders approved as of September 30, 2022. CAIP uses federal funds to cover 7(a) and 504/CDC loan fees for NAFTA-affected communities. The SBA also guarantees loans for Employee Stock Ownership Plans (ESOPs) and pollution control facilities, with the pollution control program’s funding transferred in 1976. All specialized programs require SBA approval to participate.",
+      "prompt_tokens": 1075,
+      "output_tokens": 279,
+      "seconds": 3.13,
+      "cut_off": false
+    },
+    {
+      "text": "In Fiscal Year 2018, the Small Business Administration (SBA) approved 5,874 loans through the 504/CDC program, totaling nearly $4.8 billion. This program utilizes Certified Development Companies (CDCs) to provide long-term, fixed-rate loans for assets like land and equipment, with lenders providing up to 50% of the financing secured by a senior lien. The CDC contributes up to 40% with a junior lien, and the SBA guarantees the CDC’s portion. Small businesses meeting net worth and income criteria – no more than $15 million in tangible net worth and $5 million in average net income – are eligible. The SBA also offers three trade and export promotion loan programs: Export Express (guarantee up to 90% for loans under $350,000), Export Working Capital (90% up to $5 million), and International Trade (90% up to $5 million). Additionally, the SBA administers the State Trade Expansion Program (STEP), initially authorized for three years with annual appropriations of $30 million in FY2011 and FY2012, and subsequent appropriations since FY2016. Finally, the Microloan program provides direct loans to nonprofit lenders who then offer small loans up to $50,000 to businesses and child care centers.",
+      "prompt_tokens": 1034,
+      "output_tokens": 288,
+      "seconds": 3.22,
+      "cut_off": false
+    },
+    {
+      "text": "In fiscal year 2018, the Microloan program provided $76.8 million to 5,459 small businesses, with an average loan of $14,071 at a 7.6% interest rate. The Small Business Administration (SBA) offers several programs to aid small businesses in contracting with the federal government. The 8(a) Program, derived from the Small Business Act, supports socially and economically disadvantaged businesses, with firms eligible for up to nine years and a maximum net worth of $250,000 at application and $750,000 thereafter. In 2017, the 8(a) Program awarded $27.2 billion, including $16.4 billion with an 8(a) preference. \n\nAdditionally, the Historically Underutilized Business Zone (HUBZone) Program assists businesses located in designated HUBZones, awarding $7.53 billion in 2017 with $1.90 billion having a HUBZone preference. The Service-Disabled Veteran-Owned Small Business Program provided $18.2 billion in 2017, with $6.8 billion awarded through set-aside awards. These programs utilize set-asides, sole-source awards, and price evaluation preferences to support small businesses competing for government contracts.",
+      "prompt_tokens": 1068,
+      "output_tokens": 282,
+      "seconds": 3.15,
+      "cut_off": false
+    },
+    {
+      "text": "In fiscal year 2017, the federal government awarded $21.3 billion to women-owned small businesses, with $648.9 million awarded with a preference and $7.0 billion in open competition.  Further, $13.7 billion was awarded with small business preferences, including those for HUBZone, 8(a), and service-disabled veteran-owned firms. The Women-Owned Small Business Program allows for set-aside contracts for economically disadvantaged women-owned businesses in underrepresented industries, with sole-source awards capped at $4 million or $6.5 million for manufacturing.  Additionally, agencies can award sole-source contracts to women-owned businesses below $4 million in value.  As of March 25, 2019, the SBA’s database listed 2,338 certified and 122,281 self-certified small disadvantaged businesses (SDBs). The 7(j) Management and Technical Assistance program assisted 6,483 small businesses in FY2018, offering counseling and training. The SBA’s Surety Bond Guarantee program guaranteed 10,800 bonds totaling nearly $6.5 billion in FY2018, and a surety bond is a three-party instrument between a surety, a contractor, and a project owner.",
+      "prompt_tokens": 1064,
+      "output_tokens": 283,
+      "seconds": 3.18,
+      "cut_off": false
+    },
+    {
+      "text": "Since 1978, federal agency heads have been mandated to set contracting goals in consultation with the Small Business Administration (SBA), aiming to encourage small business participation in federal procurement. Congress established minimum participation goals, initially requiring at least 20% of prime contract value for small businesses and 5% for small disadvantaged businesses by fiscal year 1989. The SBA negotiates these goals with each agency, utilizing a “small business eligible” baseline to assess performance. This baseline excludes specific contract types like mandatory or directed sources and those funded by nonappropriated funds. \n\nData from the Federal Procurement Data System—Next Generation, managed by the U.S. General Services Administration, informs this evaluation. Legislation including P.L. 100-656, P.L. 105-135, and P.L. 106-50, has established goals for various small business categories – including those owned by women, HUBZone businesses, and service-disabled veteran-owned businesses – currently aiming for at least 23% of prime contract value overall. The SBA publishes an annual Small Business Goaling Report, widely distributed and generating public awareness of these contracting goals.",
+      "prompt_tokens": 1063,
+      "output_tokens": 253,
+      "seconds": 2.88,
+      "cut_off": false
+    },
+    {
+      "text": "In fiscal year 2017, federal agencies awarded $442.5 billion in small business contracts, representing 23.88% of total contracts. Specifically, 9.10% went to small disadvantaged businesses, 4.71% to women-owned businesses, 1.65% to HUBZone businesses, and 4.05% to service-disabled veteran-owned businesses. The Small Business Administration (SBA) supports these efforts through various programs, including funding for Small Business Development Centers (SBDCs) and operating 68 district offices that conduct over 20,000 outreach events annually. These offices focus on contracting, capital, technical assistance, and exporting services. The SBA also manages the Small Business Investment Company (SBIC) program, guaranteeing debentures for licensed SBICs to provide small businesses with access to private equity capital. The Office of Inspector General (OIG) within the SBA oversees agency management, detects fraud, and provides recommendations to the SBA Administrator and Congress. The OIG’s responsibilities are outlined in the Inspector General Act of 1978, ensuring accountability and promoting efficient operations within the SBA.",
+      "prompt_tokens": 1021,
+      "output_tokens": 246,
+      "seconds": 2.78,
+      "cut_off": false
+    },
+    {
+      "text": "The Small Business Investment Company (SBIC) program provides equity and loan capital to small businesses, having invested or committed approximately $30.1 billion with the SBA contributing $14.3 billion. In 2018, the program facilitated $5.50 billion in financing for 1,151 businesses. Simultaneously, the now-inactive New Market Venture Capital (NMVC) program, operating through public-private partnerships, focused on equity investments in low-income areas, receiving $21.952 million in FY2001. The NMVC program aimed to support local entrepreneurs and create employment opportunities. The Small Business Innovation Research (SBIR) program, mandated for agencies with $100 million+ R&D budgets, uses a three-phase process: Phase I awards up to $163,952 for concept evaluation, Phase II awards up to $1.09 million for R&D performance, and Phase III relies on private sector commercialization. Currently, 11 federal agencies participate in the SBIR program, allocating at least 3.2% of their R&D budgets to small businesses.",
+      "prompt_tokens": 1052,
+      "output_tokens": 241,
+      "seconds": 2.78,
+      "cut_off": false
+    },
+    {
+      "text": "The Small Business Technology Transfer (STTR) program, funded by a set-aside of at least 0.45% of extramural R&D budgets for large federal departments, supports collaborative research between small firms and nonprofit research organizations. Phase I awards, up to $163,952, are for one year to explore scientific and commercial feasibility, while Phase II awards, up to $1.09 million, cover two years for R&D and commercial assessment. Only Phase I winners qualify for Phase II funding. Phase III commercialization is expected through private sector investment. The STTR program involves Departments of Energy, Defense, Health and Human Services, NASA, and NSF. The Small Business Administration (SBA) establishes policy and monitors departmental activities. The SBA also manages the Growth Accelerator Initiative, providing $50,000 matching grants to universities and private accelerators to support startups, particularly in areas with limited access to capital. The SBA’s Office of Advocacy, led by the Chief Counsel, advocates for small businesses through regulatory interventions and research. This office also oversees programs like the National Women’s Business Council, focused on supporting women business owners.",
+      "prompt_tokens": 1040,
+      "output_tokens": 241,
+      "seconds": 2.77,
+      "cut_off": false
+    },
+    {
+      "text": "The National Ombudsman assists small businesses facing unfair federal regulatory enforcement. The Office of Ombudsman receives complaints about actions like audits and fines, referring them to agency inspectors general. An annual report rates agencies based on these complaints, allowing agencies to provide feedback. The Small Business Administration (SBA) utilizes initiatives such as the Business Smart Toolkit, developed with NAGGL, to support entrepreneurs. In 2009, the American Recovery and Reinvestment Act provided the SBA with $730 million, including $375 million for loan guaranty programs. The Small Business Jobs Act of 2010 established a $30 billion Small Business Lending Fund. Continuing Appropriations and Surface Transportation Extensions Act of 2011 extended the SBA’s fee subsidies and loan guaranty percentage until January 3, 2011. The National Defense Authorization Act for Fiscal Year 2013 increased the SBA’s surety bond limit to $6.5 million. The Consolidated Appropriations Act, 2014, increased the SBA’s SBIC program authorization to $4 billion.",
+      "prompt_tokens": 1044,
+      "output_tokens": 220,
+      "seconds": 2.56,
+      "cut_off": false
+    },
+    {
+      "text": "The Veterans Entrepreneurship Act of 2015 (114-38) permanently waived the SBAExpress loan fee for veterans and increased the 7(a) loan authorization to $26.5 billion. The Recovery Improvements for Small Entities After Disaster Act of 2015 (RISE After Disaster Act of 2015) authorized up to two years of additional financial assistance for small businesses impacted by Hurricane Sandy, allowing SBDCs to provide aid beyond state borders. This act also temporarily increased the minimum disaster loan collateral amount to $25,000. The National Defense Authorization Act for Fiscal Year 2016 (P.L. 114-92) expanded HUBZone eligibility to include lands and surrounding areas of closed military bases, extending eligibility to disaster areas and Native Hawaiian Organizations. The Consolidated Appropriations Act, 2016 (P.L. 114-113) increased the SBIC program’s leverage limit to $350 million and authorized $26.5 billion for the 7(a) loan program. Finally, the Trade Facilitation and Trade Enforcement Act of 2015 (P.L. 114-125) reformed the State Trade Expansion Program, authorizing $30 million annually through 2020, prioritizing proposals from smaller exporting states.",
+      "prompt_tokens": 993,
+      "output_tokens": 288,
+      "seconds": 3.22,
+      "cut_off": false
+    },
+    {
+      "text": "The 114-328 National Defense Authorization Act for Fiscal Year 2017 established several key changes for the Small Business Administration (SBA). It authorized the SBA to adjust size standards for agricultural enterprises previously set at $750,000 in annual receipts. The act standardized definitions for service-disabled veteran owned small businesses used by the SBA and the Department of Veterans Affairs. The SBA was mandated to track companies that outgrew or no longer qualified for assistance due to federal contracts or acquisitions. \n\nDuring the 115th Congress, P.L. 115-31, the Consolidated Appropriations Act, 2017, increased the 7(a) program’s authorization limit to $27.5 billion for FY2017 and $26.5 billion for FY2016. Further appropriations included $450 million for disaster assistance via P.L. 115-56, and an additional $1.652 billion and $7.0 million for disaster assistance oversight through P.L. 115-123, the Bipartisan Budget Act of 2018. \n\nThe 115th Congress also saw changes through P.L. 115-141, which raised the 7(a) program’s authorization limit to $29.0 billion for FY2018, and relaxed Microloan intermediary restrictions. P.L. 115-189, the Small Business 7(a) Lending Oversight Reform Act of 2018, codified the SBA’s Office of Credit Risk Management and established a lender oversight committee. Finally, P.L. 115-232, the John S. McCain National Defense Authorization Act for Fiscal Year 2019, included provisions to improve 7(a) loan accessibility for employee-owned small businesses (ESOPs) and cooperatives.",
+      "prompt_tokens": 1196,
+      "output_tokens": 419,
+      "seconds": 4.6,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [
+    [
+      {
+        "text": "The Small Business Administration (SBA), established in 1953, was created to support small businesses and foster competition within the private marketplace following concerns about political favoritism. The SBA’s core functions include loan guaranty, venture capital, contracting opportunities, and disaster assistance, operating through programs like Small Business Development Centers and disaster relief loans. In fiscal year 2020, the SBA’s budget allocated significant funds to these areas. Disaster loans, repaid rather than granted, totaled $401 million in 2016, $889 million in 2017, and $3.59 billion in 2018, assisting homeowners, renters, and business owners impacted by declared disasters. These loans are available to those within declared disaster areas and contiguous counties. \n\nThe SBA offers a range of entrepreneurial development programs, including the Microloan Technical Assistance Program, which supported 147 intermediaries serving 49 states, and the Veterans Business Outreach Centers, receiving $12.7 million. The Native American Outreach Program and the Entrepreneurial Development Initiative received $2 million and $5 million respectively. The State Trade Expansion Program (STEP) received $18 million to support export programs. Lending authority, excluding disaster and Microloan programs, ceased in 1998. The SBA guarantees loans issued by approved lenders, with a guaranty rate of 85% for loans under $150,000 and 75% for loans exceeding that amount, up to a maximum guaranty of $3.75 million. \n\nThe SBAExpress program, established in 1995, guarantees 50% of loans up to $350,000, and the Community Advantage (CA) pilot program supports lenders in underserved markets. In 2018, the SBA approved 60,353 7(a) loans totaling nearly $25.4 billion. The 504/CDC program, utilizing Certified Development Companies, provided $4.8 billion in 2018, with loans up to $15 million. Small businesses meeting net worth and income criteria are eligible. Trade and export promotion loan programs, including Export Express and Export Working Capital, offer guarantees up to $5 million. The Microloan program, providing direct loans to nonprofit lenders, distributed $76.8 million to 5,459 small businesses in 2018. \n\nFurthermore, the SBA supports small businesses through specialized programs like the 8(a) Program, which awarded $27.2 billion in 2017, and the HUBZone Program, awarding $7.53 billion in 2017 with a preference. These programs utilize set-asides, sole-source awards, and price evaluation preferences to support small businesses competing for government contracts.",
+        "prompt_tokens": 2104,
+        "output_tokens": 593,
+        "seconds": 6.66,
+        "cut_off": false
+      },
+      {
+        "text": "In fiscal year 2017, the federal government allocated $21.3 billion to women-owned small businesses, comprising $648.9 million in preference contracts and $7 billion in open competition. The Women-Owned Small Business Program facilitated set-aside contracts for economically disadvantaged women in underrepresented industries, with sole-source awards capped at $4 million or $6.5 million for manufacturing. As of March 25, 2019, the SBA’s database recorded 2,338 certified and 122,281 self-certified small disadvantaged businesses (SDBs). The 7(j) Management and Technical Assistance program supported 6,483 small businesses in FY2018 through counseling and training. The SBA’s Surety Bond Guarantee program insured nearly $6.5 billion in FY2018, utilizing a three-party instrument between a surety, a contractor, and a project owner. \n\nSince 1978, federal agency heads have been mandated to set contracting goals in consultation with the SBA, aiming for at least 23% of prime contract value for small businesses overall, including 9.10% for small disadvantaged businesses, 4.71% for women-owned businesses, 1.65% for HUBZone businesses, and 4.05% for service-disabled veteran-owned businesses. The SBA publishes an annual Small Business Goaling Report. In 2017, federal agencies awarded $442.5 billion in small business contracts, representing 23.88% of total contracts. The SBA supports these efforts through Small Business Development Centers (SBDCs) operating 68 district offices conducting over 20,000 outreach events annually, and the Small Business Investment Company (SBIC) program, which had invested or committed approximately $30.1 billion with the SBA contributing $14.3 billion. \n\nThe Office of Inspector General (OIG) within the SBA oversees agency management, detects fraud, and provides recommendations. The SBIR program, mandated for agencies with $100 million+ R&D budgets, uses a three-phase process: Phase I awards up to $163,952 for concept evaluation, Phase II awards up to $1.09 million for R&D performance, and Phase III relies on private sector commercialization. The STTR program, funded by a set-aside of at least 0.45% of extramural R&D budgets, supports collaborative research between small firms and nonprofit research organizations. The Growth Accelerator Initiative provides $50,000 matching grants to universities and private accelerators. The Office of Advocacy, led by the Chief Counsel, advocates for small businesses. The National Ombudsman assists small businesses facing unfair regulatory enforcement. \n\nKey legislative changes included increases to the 7(a) program authorization limits throughout the 115th Congress, reaching $29.0 billion for FY2018, and modifications to Microloan intermediary restrictions. The John S. McCain National Defense Authorization Act for Fiscal Year 2019 included provisions to improve 7(a) loan accessibility for employee-owned small businesses (ESOPs) and cooperatives. Appropriations included $450 million for disaster assistance via P.L. 115-56, and an additional $1.652 billion and $7.0 million for disaster assistance oversight through P.L. 115-123, the Bipartisan Budget Act of 2018.",
+        "prompt_tokens": 2259,
+        "output_tokens": 753,
+        "seconds": 8.38,
+        "cut_off": false
+      }
+    ]
+  ],
+  "final": {
+    "text": "The Small Business Administration (SBA), established in 1953, plays a significant role in supporting small businesses and promoting competition within the private sector. Its core functions are centered around providing financial assistance, contracting opportunities, and entrepreneurial development programs. In fiscal year 2020, the SBA’s budget focused heavily on disaster loans, totaling $3.59 billion, which were provided to homeowners, renters, and business owners impacted by declared disasters within designated areas. These loans are repaid rather than granted, demonstrating a key aspect of the SBA’s operational model. \n\nBeyond disaster relief, the SBA actively fosters small business growth through a variety of programs. These include technical assistance programs like the Microloan Technical Assistance Program, which supported 147 intermediaries across 49 states, and outreach initiatives such as the Veterans Business Outreach Centers and the Native American Outreach Program. The State Trade Expansion Program (STEP), receiving $18 million, aimed to bolster export programs for small businesses. Lending authority, excluding disaster and Microloan programs, ceased in 1998, shifting the SBA’s focus to guarantees on loans issued by approved lenders. \n\nThe SBAExpress program, established in 1995, guarantees 50% of loans up to $350,000, while the Community Advantage (CA) pilot program supports lenders in underserved markets. In 2018, the SBA approved a substantial 60,353 7(a) loans, totaling nearly $25.4 billion, highlighting the program’s continued importance. The 504/CDC program, utilizing Certified Development Companies, provided $4.8 billion in 2018, with loans up to $15 million, primarily for small businesses meeting specific net worth and income criteria. Trade and export promotion loan programs, including Export Express and Export Working Capital, offered guarantees up to $5 million. The Microloan program, distributing $76.8 million to 5,459 small businesses in 2018, provided direct loans to nonprofit lenders. \n\nFurthermore, the SBA champions specific small business categories through specialized programs. The 8(a) Program awarded $27.2 billion in 2017, and the HUBZone Program awarded $7.53 billion in 2017, incorporating a preference for eligible businesses. These programs utilize set-asides, sole-source awards, and price evaluation preferences to facilitate competition for government contracts. \n\nIn 2017, the federal government allocated $21.3 billion to women-owned small businesses, encompassing $648.9 million in preference contracts and $7 billion in open competition. The Women-Owned Small Business Program facilitated set-aside contracts for economically disadvantaged women in underrepresented industries. As of March 25, 2019, the SBA’s database recorded a significant number of certified and self-certified small disadvantaged businesses. The 7(j) Management and Technical Assistance program supported 6,483 small businesses in FY2018 through counseling and training. The Surety Bond Guarantee program insured nearly $6.5 billion in FY2018, utilizing a three-party instrument. \n\nThe SBA’s operations are governed by mandated contracting goals, aiming for at least 23% of prime contract value for small businesses overall, with specific percentages for small disadvantaged businesses, women-owned businesses, HUBZone businesses, and service-disabled veteran-owned businesses. The SBA publishes an annual Small Business Goaling Report to track these efforts, and in 2017, federal agencies awarded $442.5 billion in small business contracts, representing 23.88% of total contracts. The SBA supports these efforts through Small Business Development Centers (SBDCs) and the Small Business Investment Company (SBIC) program. \n\nFinally, the SBA utilizes an Office of Inspector General (OIG) to oversee agency management and detect fraud, and supports research and development through programs like the SBIR and STTR, alongside initiatives like the Growth Accelerator Initiative. The Office of Advocacy and the National Ombudsman also play crucial roles in advocating for small businesses and addressing regulatory concerns.",
+    "prompt_tokens": 1424,
+    "output_tokens": 877,
+    "seconds": 9.53,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2831,
+    "sentences": 76,
+    "text": "This report provides a comprehensive overview of the Small Business Administration’s (SBA) operations and funding, highlighting its evolution and current programs. The report’s structure reflects a progression from the SBA’s origins to its present-day activities and future outlook.\n\nInitially, the report traces the SBA’s roots back to the Great Depression and World War II, explaining its formation as a successor to the Reconstruction Finance Corporation (RFC). The RFC’s dissolution following accusations of corruption paved the way for the SBA’s establishment in 1953 through the Small Business Act (P.L. 83-163). This act established the SBA’s core mission: to promote small businesses, enhance competition, and ensure government contracts and sales are allocated fairly to these enterprises. The report emphasizes the SBA’s role in stimulating economic activity and creating jobs, a key driver behind recent congressional interest in its programs.\n\nThe middle section of the report details the SBA’s diverse range of programs and funding allocations. It outlines nine key program areas, including entrepreneurial development (SBDCs, Women’s Business Centers, SCORE, etc.), disaster assistance, capital access programs (7(a) loans, 504 programs, Microloans), contracting programs (7(j), 8(a), HUBZones), regional and district offices, the Office of Inspector General, capital investment programs (SBIC, New Market Venture Capital), the Office of Advocacy, and executive direction programs. Notably, the report highlights the SBA’s disaster loan program, which provides loans to individuals and businesses affected by declared disasters, emphasizing that these are repaid loans, not grants. The program’s processing times have been a subject of congressional and media scrutiny, with disbursements totaling $401 million in FY2016, $889 million in FY2017, and $3.59 billion in FY2018. The report also details the various loan categories within disaster assistance, including home disaster loans, business physical disaster loans, and economic injury disaster loans. Furthermore, it describes the SBA’s entrepreneurial development programs, detailing the various programs and their funding.\n\nThe final section of the report focuses on funding and program costs. It clarifies that program costs often differ from annual appropriations due to the SBA’s ability to carry over funds. The SBA’s FY2020 budget included $131 million for SBDCs, $31 million for the Microloan Technical Assistance Program, $18.5 million for WBCs, $11.7 million for SCORE, $5 million for PRIME, $12.7 million for Veterans Programs, $2 million for NAO, $5 million for the Entrepreneurial Development Initiative (Regional Innovation Clusters), and $3.5 million for the Entrepreneurship Education Initiative. The report also emphasizes the significant role of the SBA’s resource partners, particularly the SBDCs, which provide free or low-cost training to over a million aspiring entrepreneurs annually. It concludes by reiterating the SBA’s commitment to supporting small businesses and its ongoing efforts to adapt to evolving economic conditions.",
+    "prompt_tokens": 2910,
+    "output_tokens": 642,
+    "seconds": 7.52,
+    "cut_off": false
+  }
+}

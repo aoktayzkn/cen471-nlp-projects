@@ -1,0 +1,194 @@
+{
+  "doc_id": 106,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "gemma3:1b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 760,
+      "sentences": 24
+    },
+    {
+      "tokens": 971,
+      "sentences": 20
+    },
+    {
+      "tokens": 987,
+      "sentences": 22
+    },
+    {
+      "tokens": 999,
+      "sentences": 26
+    },
+    {
+      "tokens": 1000,
+      "sentences": 30
+    },
+    {
+      "tokens": 968,
+      "sentences": 27
+    },
+    {
+      "tokens": 997,
+      "sentences": 27
+    },
+    {
+      "tokens": 972,
+      "sentences": 26
+    },
+    {
+      "tokens": 963,
+      "sentences": 33
+    },
+    {
+      "tokens": 995,
+      "sentences": 27
+    },
+    {
+      "tokens": 976,
+      "sentences": 24
+    },
+    {
+      "tokens": 902,
+      "sentences": 19
+    },
+    {
+      "tokens": 968,
+      "sentences": 21
+    },
+    {
+      "tokens": 593,
+      "sentences": 13
+    }
+  ],
+  "map": [
+    {
+      "text": "CBP, the nation’s largest law enforcement agency, secures U.S. borders between ports of entry through Border Patrol and AMO. Border Patrol, divided among eight sectors, focuses on land border protection, utilizing patrolling and surveillance activities to detect illegal trafficking. AMO secures air, marine, and land borders, employing aircraft and vessels to intercept smuggled goods.  The Office of Facilities and Asset Management oversees CBP’s property and IT infrastructure, while the Office of Intelligence develops intelligence to support border security and trade facilitation.  The Office of Intelligence’s Field Intelligence Divisions provide intelligence to Border Patrol and AMO, utilizing geospatial intelligence products.",
+      "prompt_tokens": 832,
+      "output_tokens": 127,
+      "seconds": 0.74,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nBorder Patrol and AMO utilize surveillance technology, including remote video and ground sensors, to detect and track illicit activity along the northern border. CBP collaborates with federal, state, and local agencies through task forces and joint operations, sharing intelligence and coordinating enforcement activities. Specifically, Border Patrol and AMO agents work with the U.S. Coast Guard in Washington, Michigan, and New York to identify and disrupt transnational criminal networks. The agency also partners with other DHS components, including the Puget Sound Regional Coordinating Mechanism, to enhance border security and technology development.  CBP also collaborates with Canadian law enforcement through the Cross-Border Law Enforcement Advisory Committee.",
+      "prompt_tokens": 1039,
+      "output_tokens": 143,
+      "seconds": 0.83,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe CBP and Canadian officials identified real-time tactical intelligence sharing and periodic meetings as key activities to facilitate timely information exchange regarding border criminal activity, particularly contraband smuggling. The program targets drug smuggling, specifically the bidirectional flow of illicit drugs between the U.S. and Canada, and aims to address threats to public safety along the northern border.\n\nAccording to DHS’s 2017 report, contraband smuggling, particularly drugs, was the most common threat. Border Patrol data reveals that in 2017, 2% of Border Patrol seizures occurred along the northern border, with significant smuggling activity involving tobacco, agricultural products, and medicinal drugs.  A significant number of individuals, including those suspected of illegally entering the United States from Mexico and Canada, were apprehended.\n\nThe report also highlighted the importance of terrain, weather, and distance in hindering migrant travel, and identified that the majority of individuals apprehended were suspected of illegally entering the U.S. from Mexico, with a notable concentration of individuals from Canada.  CBP acknowledges staffing challenges and is implementing actions to address these issues.",
+      "prompt_tokens": 1059,
+      "output_tokens": 236,
+      "seconds": 1.27,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe Border Patrol and AMO agencies faced staffing and resource challenges along the northern border, impacting enforcement activities. Border Patrol officials reported insufficient agent authorization and onboard personnel at sectors, hindering patrol missions and limiting detainee supervision. AMO officials noted a shortage of agents for air and maritime missions, limiting daily and weekly patrols.  Recruitment and retention challenges were identified, particularly due to competition with commercial airlines for qualified personnel.  The report also highlighted the impact of temporary duty assignments for national missions, limiting local operations.  CBP’s efforts to secure the border, including a Northern Border Strategy, are underway, with actions to address staffing gaps and resource limitations.",
+      "prompt_tokens": 1070,
+      "output_tokens": 147,
+      "seconds": 0.83,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nIn 2018, Air Interdiction Agents supported security operations along the Super Bowl in Minneapolis, Minnesota. CBP initiated recruitment and retention efforts for newly hired Border Patrol and AMO agents, including relocation opportunities. Border Patrol officials expected increased staffing across all sectors, including the northern border. AMO addressed staffing challenges through voluntary relocation and salary adjustments.\n\nThe agency conducted a Personnel Requirements Determination Initiative to analyze agent allocations and develop a staffing model. In June 2018, Border Patrol officials completed a 10% group retention incentive for Northern Border agents, while AMO partnered with the Department of Defense to test technology.\n\nCBP also conducted an AMO-led assessment of air radar coverage and began a pilot project with the government of Canada to share radar data. Border Patrol deployed additional maritime radar technology in Detroit and Buffalo, and conducted a 1-year DHS pilot project with Canada to detect vessel incursions.  The agency also addressed legacy remote video surveillance system issues.",
+      "prompt_tokens": 1070,
+      "output_tokens": 212,
+      "seconds": 1.14,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nOfficials from Border Patrol and AMO branches met with identified challenges across the northern border, including inadequate network infrastructure, bandwidth limitations, and communication gaps. Border Patrol officials highlighted delayed detainment processing due to network issues, while AMO officials noted limitations in BigPipe coordination. Tactical communications were a significant concern, with gaps in land mobile radio coverage and difficulties accessing border areas.  The report also addressed challenges with vehicle barriers hindering illegal entries, lack of facility space for detainees, and aging vehicles beyond their service life.  The Office of Facilities and Asset Management identified planned construction projects, but funding constraints delayed these efforts.  The document also noted the need for updated equipment and technology to improve surveillance and vehicle utilization reporting.",
+      "prompt_tokens": 1039,
+      "output_tokens": 156,
+      "seconds": 0.86,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nIn August 2018, Border Patrol officials reported CBP is developing an implementation plan for Northern Border Strategy, prioritizing resource allocation to the southwest border. DHS intends to enhance border security operations, including a goal to secure the northern border between ports of entry. The plan, expected to be completed in 2019, includes measures like assessing capabilities and addressing gaps in domain awareness. Border Patrol’s resource allocation is prioritized to the southwest border, with data from the northern border covering surveillance, apprehensions, and training. Border Patrol’s two strategic measures – joint operations and equipment assessment – include data from the northern border, but do not specifically assess effectiveness.",
+      "prompt_tokens": 1068,
+      "output_tokens": 153,
+      "seconds": 0.86,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nBorder Patrol officials are developing performance measures to assess the effectiveness of border security efforts, particularly focusing on securing the southwest border. These measures are intended to be implemented by the end of fiscal year 2019, with a plan to expand to the northern border in fiscal year 2020. The measures will assess operational control, situational awareness, and law enforcement response.  The initial recommendations were closed in 2017 due to uncertainty about the northern border’s specific implementation. AMO officials are currently developing performance measures for the northern border, but face difficulties in setting targets due to the constantly changing threat environment. Border Patrol and AMO are working on metrics to assess effectiveness across all border regions, including the U.S.-Mexico border, and these metrics will be used to inform operational decisions and address challenges related to staffing and resources.",
+      "prompt_tokens": 1044,
+      "output_tokens": 187,
+      "seconds": 1.03,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nThe report recommends that the Chief of Border Patrol and Executive Assistant Commissioner of AMO develop performance measures to assess the effectiveness of securing the northern border between ports of entry. Border Patrol will implement operational control measures, while AMO will develop a performance measure to assess staffing and resource utilization. DHS provided comments and technical feedback, which were incorporated.\n\nThe report interviewed DHS, CBP, and Canadian officials to understand threats, staffing challenges, and performance measures. Specifically, it reviewed DHS’s 2017 Northern Border Threat Analysis Report, Border Patrol’s intelligence estimates, and data from the Enforcement Integrated Database.\n\nThe report also highlights site visits in Michigan, New York, Vermont, Virginia, and Washington, focusing on surveillance technology and illicit cross-border activity.",
+      "prompt_tokens": 1035,
+      "output_tokens": 168,
+      "seconds": 0.91,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe report assessed the reliability of Border Patrol’s data for reporting on northern border apprehensions and seizures. It reviewed data from multiple sources, including Agency reports, budget justifications, and performance measures documentation. Specifically, the report analyzed data from Fiscal Year 2017 through 2019, including CBP’s Congressional Budget Justification, Border Patrol’s capability gap assessment, and DHS Office of Inspector General reports.\n\nThe analysis focused on staffing levels across eight sectors, including data from Border Patrol, AMO, and the Office of Inspector General. The report identified staffing challenges and analyzed data on authorized, onboard, and vacant positions as of September 1, 2018. It also examined performance measures and data from the National Border Geospatial Intelligence Strategy. The report categorized apprehensions by citizenship origin, including data from the Enforcement Integrated Database, and presented this data by the top four countries of origin.",
+      "prompt_tokens": 1068,
+      "output_tokens": 203,
+      "seconds": 1.1,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nBorder Patrol’s data reliability assessment determined that their apprehension and seizure data were sufficient for reporting purposes. The analysis reviewed data from fiscal years 2013 through 2017, including data on flight and float hours, narcotics seizures, apprehensions, and arrests across all AMO branches.  Data on irregular northbound migration was reviewed through interviews with DHS and Border Patrol officials, and information on asylum claimants was gathered from Canada.  The report also details the methodology used to collect and validate this data, including agent reporting and land surveillance technology.  The report’s performance audit, conducted from 2017 to 2019, was based on generally accepted government auditing standards and provides a basis for the findings.",
+      "prompt_tokens": 1049,
+      "output_tokens": 167,
+      "seconds": 0.91,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, adhering to your requirements:\n\nWithin U.S. Customs and Border Protection (CBP), Air and Marine Operations (AMO) conducted investigations and missions along the U.S.-Canada border, focusing on immigration enforcement. AMO’s Northern Region, encompassing three branches (Bellingham, Michigan, and Virginia), oversaw 14% and 22% of total AMO flight hours, as detailed in table 10. AMO implemented a requirements determination process, prioritizing flight hours based on mission needs and CBP’s strategic objectives.  Flights were allocated through the Flight and Float Hour Executive Oversight Council, with annual allocations tied to CBP’s priorities.\n\nIn February 2018, CBP created the Flight and Float Hour Executive Steering Committee to review operations and ensure alignment with border security goals. AMO’s Bellingham Air and Marine Branch, comprised of Spokane and Montana units, had 38 authorized positions and 20 authorized marine positions as of September 2018, resulting in 51 apprehensions of potentially removable aliens, 963 arrests, and 536 drug seizures, including 204 methamphetamine, 93 cocaine, 155 heroin, 65 marijuana, and 19 other drugs. The Great Lakes Air and Marine Branch, located in Michigan, had 27 authorized positions and 49 authorized marine positions, resulting in 157 apprehensions, 2,571 arrests, and 1,475 drug seizures, including 553 marijuana, 474 cocaine, 296 heroin, 87 methamphetamine, and 65 other drugs.",
+      "prompt_tokens": 975,
+      "output_tokens": 353,
+      "seconds": 1.75,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the provided text, focusing on key facts:\n\nFrom 2013 to 2017, the Manassas Air Branch conducted 57 apprehensions, 1,347 arrests, and 472 seizures of individuals crossing the northern border into Canada.  The number of irregular northbound migrants increased significantly in 2017, with approximately 20,000 migrants intercepted in Quebec, Manitoba, and British Columbia, exceeding 50,000 claimants for Canada as a whole.  Border Patrol officials noted a rise in crossings between official ports of entry, particularly in Blaine, Washington, Grand Forks, North Dakota, and Swanton, Vermont, with an increase in 2017.  The majority of these crossings occurred along Roxham Road in New York.  The government’s Bi-National Agreement, established in 2002, governs asylum claims, and individuals entering Canada by land are not subject to it.",
+      "prompt_tokens": 1040,
+      "output_tokens": 210,
+      "seconds": 1.09,
+      "cut_off": false
+    },
+    {
+      "text": "Here’s a summary of the section, focusing on key facts:\n\nThe report details how individuals seeking asylum in Canada are influenced by information shared through social media and press reports. DHS officials identified a significant number of individuals obtaining visas to the United States, primarily B1/B2 visas, to claim asylum. Border Patrol intelligence highlighted concerns about visa fraud, suggesting migrants were primarily intending to enter Canada rather than through official ports of entry. This trend is linked to perceptions of Canada’s asylum policies being more welcoming, contributing to increased northbound migration. The report also notes that the northbound asylum flows from the United States to Canada could lead to future illegal entries into the United States.  Border Patrol officials reported incidents where individuals attempting to re-enter the United States after asylum rejection, further illustrating the challenges faced by those seeking protection.",
+      "prompt_tokens": 665,
+      "output_tokens": 168,
+      "seconds": 0.9,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "Okay, here’s a summary of the provided text, focusing on key facts, aiming for approximately 500 words, and adhering to your requirements:\n\nThe report examines border security efforts, particularly focusing on the northern border between the United States and Canada, from 2013 to 2017. CBP, the nation’s largest law enforcement agency, secured U.S. borders through Border Patrol and AMO, utilizing surveillance and patrols to detect illegal trafficking. Border Patrol and AMO agents worked collaboratively, sharing intelligence and coordinating enforcement activities. The Office of Facilities and Asset Management oversaw CBP’s property and IT infrastructure, while the Office of Intelligence developed intelligence to support border security and trade facilitation. The Office of Intelligence’s Field Intelligence Divisions provided intelligence to Border Patrol and AMO, utilizing geospatial intelligence products.\n\nA central focus of the report is the increasing number of individuals crossing the northern border, particularly in 2017. Data revealed a significant surge in northbound migrants, exceeding 20,000 individuals, primarily from Mexico and Canada. This influx was driven by perceptions of Canada’s asylum policies, leading to increased crossings along roads and railways. The report highlights the importance of terrain, weather, and distance in hindering migrant travel, and that the majority of individuals apprehended were suspected of illegally entering the United States from Mexico.\n\nThe report details CBP’s efforts to address staffing challenges, particularly concerning agent authorization and onboard personnel at border sectors.  Specifically, Border Patrol officials reported insufficient agent presence, hindering patrol missions and limiting detainee supervision. AMO officials noted a shortage of agents for air and maritime missions, impacting daily and weekly patrols. Recruitment and retention challenges were identified, with competition from commercial airlines for qualified personnel.  The report also addressed legacy remote video surveillance system issues, recognizing the need for updated technology.\n\nThe report examines several key initiatives and data points.  The agency initiated a Northern Border Strategy, prioritizing resource allocation to the southwest border.  A key element was the Flight and Float Hour Executive Steering Committee, established to review operations and ensure alignment with CBP’s strategic objectives.  The report reviewed data from fiscal years 2013 through 2017, including Congressional Budget Justification, Border Patrol’s capability gap assessment, and DHS Office of Inspector General reports.  Data on apprehensions by citizenship origin was analyzed, with a notable increase in 2017, particularly concerning individuals from Canada.\n\nThe report also details the implementation of performance measures to assess the effectiveness of border security efforts, particularly focusing on securing the southwest border.  These measures were intended to be implemented by the end of fiscal year 2019, with a plan to expand to the northern border in fiscal year 2020.  The report highlighted the need for updated equipment and technology to improve surveillance and vehicle utilization reporting.\n\nThe report also addressed the impact of temporary duty assignments for national missions, limiting local operations.  The report also noted the need for updated equipment and technology to improve surveillance and vehicle utilization reporting.\n\nThe report’s analysis included a review of data from multiple sources, including Agency reports, budget justifications, and performance measures documentation.  The report examined data from the National Border Geospatial Intelligence Strategy, and data from the Enforcement Integrated Database.  The report also detailed site visits in Michigan, New York, Vermont, Virginia, and Washington, focusing on surveillance technology and illicit cross-border activity.\n\nThe report’s findings emphasized the importance of data reliability assessment for reporting on northern border apprehensions, with a focus on the accuracy of data collected from various sources.  The report also highlighted the need for improved data collection and analysis to understand the complexities of border security.  The report’s performance audit, conducted from 2017 to 2019, was based on generally accepted government auditing standards.\n\nIn conclusion, the report provides a comprehensive overview of CBP’s efforts to secure the northern border, highlighting challenges related to staffing, resource allocation, and data collection, while also emphasizing the increasing number of individuals crossing the border and the need for continued vigilance.",
+    "prompt_tokens": 2703,
+    "output_tokens": 842,
+    "seconds": 4.22,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2866,
+    "sentences": 68,
+    "text": "Here’s a summary of the provided text, focusing on the main points:\n\nThe text details the operations of Border Patrol and AMO, the two primary federal agencies responsible for securing U.S. borders. Border Patrol focuses on securing land borders between ports of entry, with eight sectors divided among geographically distinct areas. AMO, in turn, secures borders in the air, marine, and land domains, utilizing three branches – Bellingham, Great Lakes, and Manassas – and a network of units.\n\nThe text highlights the agencies’ collaborative efforts to combat transnational criminal activity, including task forces and partnerships with law enforcement agencies. Border Patrol and AMO utilize a range of technologies and resources, including surveillance, data analysis, and geospatial intelligence, to detect and intercept illicit activities like contraband smuggling, illegal crossings, and human trafficking.  The text also details the threat of contraband smuggling, particularly drug trafficking, and the challenges faced by these agencies, including staffing shortages and resource limitations across the northern border.  The report emphasizes the importance of coordinated efforts to address these challenges and maintain border security.",
+    "prompt_tokens": 2936,
+    "output_tokens": 217,
+    "seconds": 1.32,
+    "cut_off": false
+  }
+}

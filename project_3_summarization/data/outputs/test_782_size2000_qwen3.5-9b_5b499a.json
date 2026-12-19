@@ -1,0 +1,130 @@
+{
+  "doc_id": 782,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "presence_penalty": 0,
+    "think": false,
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1100,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1988,
+      "sentences": 50
+    },
+    {
+      "tokens": 1982,
+      "sentences": 54
+    },
+    {
+      "tokens": 1969,
+      "sentences": 53
+    },
+    {
+      "tokens": 1983,
+      "sentences": 53
+    },
+    {
+      "tokens": 1989,
+      "sentences": 55
+    },
+    {
+      "tokens": 1988,
+      "sentences": 61
+    },
+    {
+      "tokens": 1813,
+      "sentences": 53
+    },
+    {
+      "tokens": 799,
+      "sentences": 1
+    }
+  ],
+  "map": [
+    {
+      "text": "Automation complexity and pilot confusion have contributed to accidents, notably the 2018 and 2019 Boeing 737 Max crashes that grounded the worldwide fleet. Investigations focused on cockpit interface standards, system fault tolerance, and FAA certification roles. Despite these incidents, commercial airline safety remains high, with a 2008–2017 accident rate of 0.44 per 100,000 departures and a fatal rate of 0.16 per 100,000. The 1996 Valujet and TWA 800 crashes led to the Federal Aviation Reauthorization Act and the Gore Commission, which aimed to reduce accidents by fivefold. Following the 2009 Buffalo crash killing 45 people, the 2010 Act mandated 1,500 hours for first officers and 1,000 additional hours for captains. While U.S. safety improved after the late 1990s, regional airline accidents in the 2000s caused 149 deaths. Globally, fatal accident rates dropped from 4.2 per million flights in 1977 to under 0.4 in 2017, though Africa and Asia-Pacific regions showed significantly higher rates between 2014 and 2018.",
+      "prompt_tokens": 2064,
+      "output_tokens": 288,
+      "seconds": 5.7,
+      "cut_off": false
+    },
+    {
+      "text": "The Asia-Pacific and African regions face higher aviation accident rates due to lax oversight and poor crew performance, while global scrutiny intensified after 2018 and 2019 Boeing 737 Max crashes led to a worldwide fleet grounding. Modern aircraft rely on complex fly-by-wire systems and flight data computers that enhance safety through redundancy and flight envelope protections, yet these technologies can cause confusion during high-workload situations. Common accident causes include loss of control, controlled flight into terrain, and runway excursions, often stemming from human error. Airbus pioneered fly-by-wire technology with the 1988 A320, utilizing triple redundancy and logic to prevent unsafe maneuvers. However, the 1994 China Airlines Airbus A300-600 crash in Nagoya, Japan, which killed 264 people, highlighted critical issues where pilots lacked understanding of autothrottle behaviors, prompting an FAA study on flight crew interfaces with automated systems.",
+      "prompt_tokens": 2052,
+      "output_tokens": 199,
+      "seconds": 4.31,
+      "cut_off": false
+    },
+    {
+      "text": "Flight crew situation awareness suffered from incomplete understanding of automated system states, prompting FAA certification revisions in 2006 requiring quick disengagement controls and clear labeling. The Air France 447 crash on June 1, 2009, resulted from icing-induced airspeed errors causing autopilot disengagement and a stall, highlighting cockpit display limitations. The Asiana Airlines 777 accident on July 6, 2013, involved mode confusion where inadequate training led to an approach below the visual path. Subsequent Boeing 737 Max crashes, Lion Air 610 on October 29, 2018, and Ethiopian Airlines 302 on March 10, 2019, involved erroneous angle-of-attack sensor data triggering the MCAS system to command nose-down trim. These incidents led to global grounding orders, emergency FAA directives, and investigations into the federated architecture of MCAS, which relied on a single sensor and operated separately from other flight control laws to counteract high angle-of-attack conditions.",
+      "prompt_tokens": 2043,
+      "output_tokens": 221,
+      "seconds": 4.65,
+      "cut_off": false
+    },
+    {
+      "text": "The original MCAS system on Boeing 737 Max aircraft relied on a single angle-of-attack sensor, activating nose-down trim commands based on faulty data during Lion Air flight 610 and Ethiopian Airlines flight 302. The redesigned system now uses two sensors with triple-validity checks and will not repeat commands if pilots counteract them. Following the grounding, the FAA convened a multinational Joint Authorities Technical Review involving experts from various nations to assess certification compliance. Concurrently, the Department of Justice launched a criminal probe expanding from the 737 Max to the Boeing 787, while the NTSB issued safety recommendations regarding pilot training, cockpit design, and certification standards for automated systems. An Office of Inspector General audit also examined FAA oversight processes, highlighting concerns about pilot monitoring capabilities and the risks associated with faulty sensor data in highly automated aircraft.",
+      "prompt_tokens": 2056,
+      "output_tokens": 176,
+      "seconds": 3.99,
+      "cut_off": false
+    },
+    {
+      "text": "Section 2102 of the FAA Extension, Safety, and Security Act of 2016 directed the FAA to verify crew training regarding automated systems and manual flying skills, establish proficiency metrics, and issue guidance. Following the Asiana Airlines flight 214 crash, the Air Carrier Training Aviation Rulemaking Committee recommended enhancements for pilot monitoring and mode awareness. Aircraft type certification involves reviewing engineering data and testing to ensure compliance, a process managed by the FAA Aircraft Certification Service with a staff of about 1,330. Once certified, aircraft undergo airworthiness certification before operations, with ongoing oversight for safety deficiencies via airworthiness directives. The Flight Standards Service sets operational standards, while flight standardization boards determine training requirements. On April 16, 2019, the Boeing 737 flight standardization board issued a draft report mandating ground training on the MCAS system but excluding simulator or in-flight instruction. This sparked debate, particularly after Canadian Transport Minister Marc Garneau favored simulator training, highlighting potential rifts between the U.S. and Canada. Additionally, a U.S. Office of Special Counsel found that numerous FAA safety inspectors lacked sufficient qualifications and that the agency provided misleading information regarding their training.",
+      "prompt_tokens": 2059,
+      "output_tokens": 251,
+      "seconds": 5.2,
+      "cut_off": false
+    },
+    {
+      "text": "The FAA maintains that all Boeing 737 Max flight standardization board inspectors were fully qualified, emphasizing the roles of industry groups like ISO, SAE, and the RTCA/EUROCAE Forum in setting consensus standards such as DO-178C for software certification. While the FAA relies on delegated functions under 49 U.S.C. §44702(d) to manage expanding industry demands, it utilizes Organization Designation Authorization (ODA) programs established in 2005 to authorize entities like Boeing, Pratt and Whitney, and Honeywell for certification tasks. Although the GAO noted initial union concerns regarding oversight resources, subsequent audits and scorecards confirmed program expansion by 2017. Following the Boeing 737 Max crashes, the FAA Reauthorization Act of 2018 directed further improvements to the ODA program's efficiency and effectiveness, bringing certification oversight into public scrutiny.",
+      "prompt_tokens": 2057,
+      "output_tokens": 189,
+      "seconds": 4.18,
+      "cut_off": false
+    },
+    {
+      "text": "Journalists sometimes view the ODA process as manufacturer self-certification, a claim FAA officials reject. Legislation in 2012 and 2018 mandated FAA committees to reform certification, expand delegation, and improve transparency. Following the Boeing 737 Max grounding, scrutiny increased regarding delegation authorities and marketing safety features. The Safety is Not for Sale Act of 2019 would require free inclusion of specific safety equipment. International reciprocity exists between FAA and EASA, though differing views on safety design and the 737 Max review persist. Pilot experience standards vary globally, with the U.S. requiring 1,500 hours versus international minimums of 240. FAA urges ICAO to address pilot dependence on automation and update training standards for manual operation during system failures.",
+      "prompt_tokens": 1886,
+      "output_tokens": 167,
+      "seconds": 3.75,
+      "cut_off": false
+    },
+    {
+      "text": "The 1990s saw numerous fatal U.S. air carrier accidents, including USAir Flight 1493 in 1991, ValuJet Flight 592 in 1996, and TWA Flight 800. These incidents involved various aircraft types like Boeing 737s and DC-9s, occurring across locations from Los Angeles to Colombia, highlighting a period of significant aviation safety challenges.",
+      "prompt_tokens": 876,
+      "output_tokens": 94,
+      "seconds": 2.05,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The aviation industry has historically maintained high safety standards, yet specific incidents involving automation complexity and pilot confusion have significantly impacted global operations. Notable examples include the 2018 and 2019 crashes of Boeing 737 Max aircraft, which led to the worldwide grounding of the fleet and intense scrutiny of cockpit interface standards, system fault tolerance, and Federal Aviation Administration certification roles. Despite these high-profile tragedies, commercial airline safety remains robust, with accident rates between 2008 and 2017 recorded at 0.44 per 100,000 departures and a fatal rate of 0.16 per 100,000. Historical context shows that following the 1996 Valujet and TWA 800 crashes, legislation such as the Federal Aviation Reauthorization Act and the Gore Commission were established to reduce accidents by fivefold. Similarly, the 2009 Buffalo crash resulted in the 2010 Act, which mandated minimum flight hours for first officers and captains. While U.S. safety improved after the late 1990s, regional airline accidents in the 2000s still caused 149 deaths, and global fatal accident rates, though dropping from 4.2 per million flights in 1977 to under 0.4 in 2017, remained significantly higher in Africa and the Asia-Pacific regions between 2014 and 2018 due to lax oversight and poor crew performance.\n\nModern aircraft rely heavily on complex fly-by-wire systems and flight data computers designed to enhance safety through redundancy and flight envelope protections, pioneered by Airbus with the 1988 A320. However, these technologies can induce confusion during high-workload situations, leading to common accident causes such as loss of control, controlled flight into terrain, and runway excursions often stemming from human error. The Air France 447 crash in 2009 highlighted cockpit display limitations regarding autopilot disengagement, while the Asiana Airlines 777 accident in 2013 demonstrated how inadequate training led to mode confusion. The Boeing 737 Max crashes involving Lion Air and Ethiopian Airlines were specifically caused by erroneous angle-of-attack sensor data triggering the MCAS system to command nose-down trim. Investigations revealed that the original MCAS relied on a single sensor and operated separately from other flight control laws. In response, the redesigned system now utilizes two sensors with triple-validity checks and will not repeat commands if pilots counteract them. Following the grounding, the FAA convened a multinational review, launched criminal probes, and issued safety recommendations regarding pilot training and cockpit design.\n\nThe regulatory response to these incidents involved significant legislative and procedural changes. Section 2102 of the FAA Extension, Safety, and Security Act of 2016 directed the FAA to verify crew training regarding automated systems and establish proficiency metrics. The certification process involves reviewing engineering data and testing managed by the FAA Aircraft Certification Service, with ongoing oversight via airworthiness directives. Following the 737 Max crashes, the FAA Reauthorization Act of 2018 directed improvements to the Organization Designation Authorization program to enhance efficiency and transparency. While the FAA maintains that all inspectors were fully qualified and relies on delegated functions to manage industry demands, critics and journalists sometimes view the ODA process as manufacturer self-certification. Legislation in 2012 and 2018 mandated reforms to expand delegation and improve transparency, while the proposed Safety is Not for Sale Act of 2019 would require free inclusion of specific safety equipment. International reciprocity exists between the FAA and EASA, though differing views on safety design persist. Pilot experience standards vary globally, with the U.S. requiring 1,500 hours compared to international minimums of 240, prompting the FAA to urge ICAO to address pilot dependence on automation. The historical record of the 1990s, including fatal accidents like USAir Flight 1493 and ValuJet Flight 592, underscores the period of significant aviation safety challenges that shaped subsequent regulatory frameworks.",
+    "prompt_tokens": 1664,
+    "output_tokens": 864,
+    "seconds": 14.99,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2860,
+    "sentences": 75,
+    "text": "The increasing complexity and automation of flight control systems present significant challenges to federal policies regarding aircraft certification and pilot training. Over the last three decades, pilot confusion regarding unintended behaviors of cockpit automation has contributed to numerous accidents and safety incidents. High-profile crashes involving the Boeing 737 Max in 2018 and 2019 led to the grounding of the worldwide fleet and prompted extensive investigations into three key policy areas: the adequacy of standards for cockpit interfaces and pilot training, the safety design of aircraft systems to ensure fault detection and redundancy, and the certification process for new technologies involving the roles of the Federal Aviation Administration and other regulators. While these incidents highlighted long-standing issues in systems design, failure analysis, and human-interface design, the overall safety record of commercial airlines remains unsurpassed among modern transportation systems. Statistics from 2008 to 2017 show an accident rate of roughly one per 227,272 departures and a fatal accident rate of one per 625,000 departures, with even lower rates in North America, Europe, and Canada.\n\nHistorical context reveals that aviation safety has improved significantly since the 1990s, a period marked by several fatal crashes that spurred legislative and regulatory changes. The crash of Valujet flight 592 in 1996 led to the Federal Aviation Reauthorization Act, which mandated safety as the FAA's top priority and established protections for voluntary safety reporting. Similarly, the Gore Commission, established after the TWA 800 crash, advocated for re-engineering regulatory programs to reduce accident rates by a factor of five within a decade. Their recommendations included establishing performance-based regulations, emphasizing human factors and training, and streamlining certification processes to accelerate the adoption of new technologies. Despite some accidents in the late 1990s and early 2000s, such as the American Airlines crash at Little Rock and the Alaska Airlines crash off California, safety data since 2002 demonstrates marked improvement. Attention subsequently shifted to regional airlines, where accidents in the 2000s were often attributed to human factors like fatigue and training deficiencies. The crash of a regional turboprop near Buffalo in 2009 resulted in the Airline Safety and Federal Aviation Administration Extension Act of 2010, which mandated 1,500 hours of total flight time for first officers and 1,000 additional hours in commercial operations for captains, alongside reforms to training programs and rest rules. Following this legislation, more than nine years passed before another U.S. passenger fatality occurred.\n\nRecent years have seen a shift in focus toward global safety metrics and regional disparities. While worldwide fatal accident rates have dropped from 4.2 per million flights in 1977 to less than 0.4 per million in 2017, certain regions remain concerning. The International Civil Aviation Organization and the International Air Transport Association have expressed worry about safety in Africa and the Asia-Pacific region, where accident rates are significantly higher than the global average due to lax regulatory oversight and poor flight crew performance. Modern aircraft rely heavily on automated features, including fly-by-wire technology introduced by Airbus in 1988, which uses sensors and computers to optimize flight control and reduce mechanical weight. These systems enhance safety by improving situation awareness and reducing workload, but their complexity can lead to pilot confusion and errors, particularly in high-workload situations. The most common causes of commercial jet accidents globally remain loss of control in flight and controlled flight into terrain, often stemming from incomplete situation awareness and human error in interacting with complex systems. Consequently, the industry continues to debate how best to certify new technologies and train pilots to manage the intricate relationship between advanced automation and human performance.",
+    "prompt_tokens": 2936,
+    "output_tokens": 777,
+    "seconds": 14.34,
+    "cut_off": false
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "doc_id": 656,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "presence_penalty": 0,
+    "think": false,
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1100,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1951,
+      "sentences": 61
+    },
+    {
+      "tokens": 1995,
+      "sentences": 56
+    },
+    {
+      "tokens": 1986,
+      "sentences": 55
+    },
+    {
+      "tokens": 1997,
+      "sentences": 58
+    },
+    {
+      "tokens": 1990,
+      "sentences": 52
+    },
+    {
+      "tokens": 1957,
+      "sentences": 77
+    },
+    {
+      "tokens": 1957,
+      "sentences": 59
+    },
+    {
+      "tokens": 1086,
+      "sentences": 30
+    }
+  ],
+  "map": [
+    {
+      "text": "The U.S. Supreme Court decided twenty criminal law cases in its 2018 term, with twelve addressing sentencing issues. In Flowers v. Mississippi, the Court reversed a conviction where racially motivated misconduct during six trials precluded a valid Batson finding regarding the dismissal of an African-American juror. In Madison v. Alabama, the Court held that the Eighth Amendment prohibits executing an inmate who cannot rationally understand the reason for execution, regardless of whether the condition is dementia or memory loss. Moore v. Texas reversed a lower court's denial of intellectual disability claims, emphasizing that Texas courts must use proper standards rather than unadjusted IQ scores or lay assessments. Other decisions included Shoop v. Hill regarding habeas relief exceptions, Bucklew v. Precythe applying execution standards to individual circumstances, and a ruling on congressional intent involving firearms and sex offenders.",
+      "prompt_tokens": 2018,
+      "output_tokens": 172,
+      "seconds": 3.79,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court clarified that designating a death row inmate as ineligible for execution requires evidence of intellectual and adaptive deficits present during minority, criticizing lower courts for misapplying this standard in cases like Moore. The Court held that federal courts cannot grant habeas relief based on Supreme Court precedent established after state proceedings concluded, vacating the Sixth Circuit's decision in Hill. Regarding execution methods, the Court ruled in Bucklew that inmates must prove a state method involves severe pain and that a feasible alternative significantly reduces that risk, rejecting Bucklew's unique medical condition as grounds for an exception. Finally, the Court addressed violent crime statutes, noting that under Taylor, burglary requires entry into a building or structure, and previously declared the ACCA residual clause unconstitutional in Johnson and Sessions v. Dimaya for being unconstitutionally vague.",
+      "prompt_tokens": 2065,
+      "output_tokens": 163,
+      "seconds": 3.71,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court ruled that Section 924(c)'s residual clause is unconstitutionally vague, rejecting a case-specific approach in favor of the categorical standard as required by the text and history of the federal criminal code. In United States v. Davis, the Court affirmed that the clause refers to offenses by their nature, not specific incidents, and noted Congress copied the vague language from Section 16(b) in 1986. Regarding burglary definitions under the Armed Career Criminal Act, the Court clarified in Stokeling v. United States and United States v. Stitt that breaking into vehicles designed for overnight accommodation counts as burglary, while in Quarles v. United States, it confirmed that intent to commit a crime can form at any time while unlawfully remaining in a structure. Additionally, the Court held in Stokeling v. United States that Florida robbery qualifies as a crime of violence under the ACCA elements clause.",
+      "prompt_tokens": 2052,
+      "output_tokens": 190,
+      "seconds": 4.14,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court affirmed the Eleventh Circuit's decision that Florida robbery qualifies as a crime of violence under the Armed Career Criminal Act because it requires overcoming victim resistance, mirroring common-law robbery. Justice Thomas wrote for the Court, while Justice Sotomayor dissented. In *Timbs v. Indiana*, the Court held that the Eighth Amendment's Excessive Fines Clause is incorporated against the states via the Fourteenth Amendment's Due Process Clause, rejecting the state's forfeiture of a Land Rover. Justice Ginsburg traced this protection to historical roots, though Justices Thomas and Gorsuch argued for incorporation via the Privileges and Immunities Clause. In *United States v. Haymond*, the Court ruled that revoking supervised release based on a preponderance of the evidence to impose a mandatory minimum prison term violated the Sixth Amendment jury trial guarantee and Fifth Amendment due process. Justice Gorsuch led the plurality opinion, with Justice Breyer concurring separately. Finally, the Court held that time spent in state pretrial detention tolls the federal supervised release term if that time counts toward a state conviction.",
+      "prompt_tokens": 2068,
+      "output_tokens": 223,
+      "seconds": 4.7,
+      "cut_off": false
+    },
+    {
+      "text": "In *Mont v. United States*, the Supreme Court held that pretrial detention counts as imprisonment \"in connection with a conviction\" under 18 U.S.C. § 3624, even if the conviction occurs after the detention ends, thereby tolling supervised release. Justice Thomas wrote for the majority, rejecting the argument that a defendant gains an unfair windfall by serving both sentences simultaneously. Justice Sotomayor dissented, arguing that one cannot be imprisoned in connection with a conviction before it happens. The Court also ruled in *Rehaif v. United States* that the government must prove a defendant knew they were unlawfully present in the U.S. to convict them of firearm possession, reversing a conviction where this knowledge was not required. Finally, in *Gundy v. United States*, the Court upheld the Attorney General's authority to regulate Sex Offender Registration and Notification Act requirements for pre-Act offenders, though the split vote suggests the nondelegation doctrine issue may be revisited.",
+      "prompt_tokens": 2065,
+      "output_tokens": 206,
+      "seconds": 4.43,
+      "cut_off": false
+    },
+    {
+      "text": "Congress passed SORNA in 2006 to create an online registration system, authorizing the Attorney General to issue regulations. Failure to register while traveling interstate or with federal convictions constitutes a federal crime. In Gundy, the Second Circuit reversed a dismissal, holding Gundy violated SORNA after traveling from a Maryland state prison to a federal halfway house. The Supreme Court addressed only the nondelegation question, with a majority affirming the lower court despite divided opinions on the rationale. Justice Kagan argued the delegation had an intelligible principle, while Justice Gorsuch dissented, calling the delegation \"running riot.\" The Court also upheld the dual sovereignty doctrine in Gamble, allowing successive state and federal prosecutions for the same offense. Additionally, in Mitchell, a plurality held that a suspect's unconsciousness after arrest justifies warrantless blood tests under the exigent circumstances exception to the Fourth Amendment.",
+      "prompt_tokens": 2026,
+      "output_tokens": 182,
+      "seconds": 4.03,
+      "cut_off": false
+    },
+    {
+      "text": "Justice Alito, writing for four justices, ruled that warrantless blood tests are permissible under the exigency doctrine when a driver's unconsciousness prevents timely breath testing, citing highway safety and rapid alcohol dissipation as compelling interests. Justice Thomas concurred based on a per se rule regarding alcohol dissipation, while Justices Sotomayor and Kagan dissented, arguing warrants are required if time permits. Justice Gorsuch dissented due to insufficient lower court development of exigent circumstances. In a separate Section 1983 case, the Supreme Court held that probable cause precludes a retaliatory arrest claim unless objective evidence shows similarly situated individuals were not arrested. Chief Justice Roberts wrote for the Court, noting the arrest occurred at a festival where Bartlett disputed his intoxication and behavior. The Court reversed the Ninth Circuit, affirming that probable cause defeats such claims. Another Section 1983 case established that the statute of limitations for fabrication claims begins when criminal proceedings terminate favorably, not when the plaintiff learns of the fabrication. Finally, in a case involving Officer Craig throwing Marty Emmons to the ground during a welfare check, the Court emphasized that appellate courts must assess whether clearly established law prohibited the specific conduct rather than defining rights at a high level of generality.",
+      "prompt_tokens": 2024,
+      "output_tokens": 258,
+      "seconds": 5.26,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court reversed the Ninth Circuit, ruling that qualified immunity requires circumstances closely analogous to prior cases rather than general principles. In Garza, the Court held that filing a notice of appeal is a ministerial act. Consequently, a defense attorney's failure to appeal despite client instructions is presumptively prejudicial ineffective assistance, even with a signed waiver, as denying an appeal deprives the defendant of a fair trial.",
+      "prompt_tokens": 1160,
+      "output_tokens": 84,
+      "seconds": 2.03,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The U.S. Supreme Court addressed twenty criminal law cases during its 2018 term, with a significant portion focusing on sentencing and execution issues. In *Flowers v. Mississippi*, the Court reversed a conviction because racially motivated misconduct during six trials prevented a valid *Batson* finding regarding the dismissal of an African-American juror. Regarding capital punishment, *Madison v. Alabama* established that the Eighth Amendment prohibits executing an inmate who cannot rationally understand the reason for execution, regardless of whether the condition stems from dementia or memory loss. The Court also reversed a lower court's denial of intellectual disability claims in *Moore v. Texas*, emphasizing that courts must use proper standards rather than unadjusted IQ scores or lay assessments. Other notable decisions included *Shoop v. Hill*, which held that federal courts cannot grant habeas relief based on Supreme Court precedent established after state proceedings concluded, and *Bucklew v. Precythe*, which ruled that inmates must prove a state execution method involves severe pain and that a feasible alternative significantly reduces that risk before an exception can be made.\n\nThe Court further clarified statutory interpretations regarding violent crime and firearms. In *United States v. Davis*, the Court affirmed that the residual clause of Section 924(c) is unconstitutionally vague and refers to offenses by their nature rather than specific incidents. Regarding the Armed Career Criminal Act, the Court clarified in *Stokeling v. United States* and *United States v. Stitt* that breaking into vehicles designed for overnight accommodation counts as burglary, while *Quarles v. United States* confirmed that intent to commit a crime can form at any time while unlawfully remaining in a structure. The Court also held in *Stokeling* that Florida robbery qualifies as a crime of violence under the ACCA elements clause because it requires overcoming victim resistance. In *Timbs v. Indiana*, the Court ruled that the Eighth Amendment's Excessive Fines Clause is incorporated against the states via the Fourteenth Amendment's Due Process Clause, rejecting the forfeiture of a Land Rover. In *United States v. Haymond*, the Court ruled that revoking supervised release based on a preponderance of the evidence to impose a mandatory minimum prison term violated the Sixth Amendment jury trial guarantee and Fifth Amendment due process. Additionally, in *Mont v. United States*, the Court held that pretrial detention counts as imprisonment \"in connection with a conviction\" under 18 U.S.C. § 3624, thereby tolling supervised release even if the conviction occurs after the detention ends.\n\nThe Court also addressed issues related to the Sex Offender Registration and Notification Act (SORNA) and Fourth Amendment protections. In *Gundy v. United States*, the Court upheld the Attorney General's authority to regulate SORNA requirements for pre-Act offenders, though the split vote suggested the nondelegation doctrine issue might be revisited. The Court upheld the dual sovereignty doctrine in *Gamble*, allowing successive state and federal prosecutions for the same offense. In *Mitchell*, a plurality held that a suspect's unconsciousness after arrest justifies warrantless blood tests under the exigent circumstances exception to the Fourth Amendment. In a separate Section 1983 case, the Court held that probable cause precludes a retaliatory arrest claim unless objective evidence shows similarly situated individuals were not arrested. Another Section 1983 case established that the statute of limitations for fabrication claims begins when criminal proceedings terminate favorably, not when the plaintiff learns of the fabrication. Finally, in a case involving Officer Craig throwing Marty Emmons to the ground, the Court emphasized that appellate courts must assess whether clearly established law prohibited the specific conduct rather than defining rights at a high level of generality. In *Garza*, the Court held that filing a notice of appeal is a ministerial act and that a defense attorney's failure to appeal despite client instructions is presumptively prejudicial ineffective assistance, even with a signed waiver, as denying an appeal deprives the defendant of a fair trial.",
+    "prompt_tokens": 1557,
+    "output_tokens": 822,
+    "seconds": 14.2,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2873,
+    "sentences": 88,
+    "text": "The United States Supreme Court's 2018 term addressed twenty criminal law cases, with a significant focus on sentencing issues including capital punishment, violent crime enhancements, supervised release, and excessive fines. Five cases involved pretrial questions regarding drunk driving, double jeopardy, and suits against law enforcement, while two decisions examined congressional intent in cases involving firearms and sex offenders. The term concluded with a decision on ineffective assistance of counsel. In the realm of capital punishment, the Court largely relied on existing case law to resolve several key disputes. In Flowers v. Mississippi, the Court held that repeated, racially motivated misconduct by the prosecution during six trials for the same murders precluded a credible finding that the prosecutor's challenge of an African-American prospective juror was based on race-neutral factors. The Court found clear error in the trial court's conclusion that the state's peremptory strike was not motivated by discriminatory intent, noting that the state struck nearly all available black prospective jurors across the six trials and engaged in disparate questioning.\n\nRegarding the competency of death row inmates, the Court issued a ruling in Madison v. Alabama that clarified the standards under Ford and Panetti. The decision established that the Eighth Amendment may permit executing an inmate who cannot remember committing the crime but still possesses the mental capacity to understand that he is being punished for his misconduct. Conversely, the Court held that an inmate suffering from dementia that prevents a rational understanding of why the state wants to execute him cannot be executed, regardless of whether the condition stems from memory loss or delusion. The sole question remains whether the inmate can reach a rational understanding of the state's intent. In Moore v. Texas, the Court reversed a lower court's decision to deny a death-row inmate's claim of intellectual disability. The Court criticized the Texas Court of Criminal Appeals for overemphasizing adaptive strengths, relying on unadjusted IQ scores, and using lay assessments rather than clinical evaluations. The Court reiterated that to designate an inmate ineligible for execution, a court must identify deficits in intellectual functioning, adaptive deficits assessed through clinical evaluation, and the onset of these deficits while the defendant was still a minor.\n\nThe Court also addressed the scope of federal habeas relief in Shoop v. Hill, ruling that the \"clearly established Supreme Court precedent\" exception to the bar on federal habeas relief applies only to precedents existing at the time of state proceedings. This meant that precedents established after state proceedings concluded, such as the analysis in Moore I, could not be used to grant relief to a state prisoner. Finally, in Bucklew v. Precythe, the Court held that a death-row inmate challenging a state's method of execution must demonstrate that the method involves a risk of severe pain and that a feasible, readily available alternative would significantly reduce that risk. The Court reasoned that even if nitrogen hypoxia were a feasible alternative, the inmate had failed to provide evidence that it would significantly reduce his risk of pain. These decisions collectively reinforced existing legal frameworks while providing specific guidance on the application of constitutional protections in capital cases.",
+    "prompt_tokens": 2937,
+    "output_tokens": 613,
+    "seconds": 11.56,
+    "cut_off": false
+  }
+}

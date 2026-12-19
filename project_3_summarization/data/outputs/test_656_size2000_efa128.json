@@ -1,0 +1,128 @@
+{
+  "doc_id": 656,
+  "split": "test",
+  "chunk_size": 2000,
+  "settings": {
+    "model": "gemma3:4b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1000,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 1981,
+      "sentences": 62
+    },
+    {
+      "tokens": 1974,
+      "sentences": 56
+    },
+    {
+      "tokens": 1999,
+      "sentences": 56
+    },
+    {
+      "tokens": 2000,
+      "sentences": 58
+    },
+    {
+      "tokens": 1990,
+      "sentences": 54
+    },
+    {
+      "tokens": 1964,
+      "sentences": 74
+    },
+    {
+      "tokens": 1992,
+      "sentences": 63
+    },
+    {
+      "tokens": 872,
+      "sentences": 25
+    }
+  ],
+  "map": [
+    {
+      "text": "During the 2018 Supreme Court term, twenty criminal law cases were decided, primarily focusing on sentencing issues. Twelve cases centered on capital punishment, violent crime enhancements, supervised release, and excessive fines. The Court largely relied on existing case law, notably *Flowers v. Mississippi* (2018), which overturned a conviction where the prosecutor’s peremptory challenges to African-American jurors were found racially motivated. *Ford v. Wainwright* and *Panetti v. Quarterman* addressed the Eighth Amendment’s application to individuals with deteriorating mental conditions, allowing for execution if the inmate understands they are being punished, even if memory fades. *Madison v. Alabama* similarly considered a death row inmate’s mental state, permitting execution if he lacks a “rational understanding” of why he’s being executed. \n\nThe Court also examined congressional intent in firearms and sex offender cases (*Moore v. Texas*), establishing that a state’s resubmission of a previously rejected intellectual-disability analysis did not change the outcome. *Shoop v. Hill* clarified that the “clearly established Supreme Court precedent” exception to habeas relief applies only to precedents in place at the time of state proceedings. Finally, the *Bucklew v. Precythe* decision affirmed the application of the Baze-Glossip standards for lethal injection challenges, both general and “as-applied.”",
+      "prompt_tokens": 2056,
+      "output_tokens": 283,
+      "seconds": 3.34,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court vacated the Sixth Circuit’s ruling in the case of *Hill v. United States*, a death penalty case stemming from an 1986 Ohio conviction. The Court found the Sixth Circuit misapplied established precedent, specifically *Atkins* and *Moore v. United States*. The Court noted the Sixth Circuit heavily relied on *Moore v. United States*, a case decided after the state court proceedings concluded. The Court criticized the appeals court for overemphasizing Moore’s adaptive strengths, focusing on prison behavior, and requiring Moore to demonstrate a lack of a personality disorder. The Court also rejected the appeals court’s reliance on the Texas case, *Ex parte Briseno*, arguing it introduced “lay stereotypes.”  The Court affirmed the lower court’s decision that Mr. Bucklew, convicted of multiple violent crimes in 1996, did not meet the Eighth Amendment standard for challenging his execution method. The standard requires a risk of severe pain and a feasible alternative method significantly reducing that risk. Justice Gorsuch, writing for the Court, reiterated the *Baze v. Rees* and *Glossip v. Gross* precedents, emphasizing the comparison of suffering levels. The Court rejected Bucklew’s argument, citing the precedents and noting that he failed to present evidence of a readily available alternative. The Court also referenced the Supreme Court’s ongoing examination of the elements of 18 U.S.C. § 924(e), 924(c), and 16, particularly regarding “crime of violence” definitions, referencing the *Taylor v. United States* case.",
+      "prompt_tokens": 2049,
+      "output_tokens": 333,
+      "seconds": 3.9,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court addressed ambiguities in Section 924(c) of the Armed Career Criminal Act (ACCA) and the definition of “burglary” under state law, particularly in cases involving *United States v. Davis*, *Stokeling v. United States*, *Quarles v. United States*, *Stitt* and *Sims*. The Court ruled that Section 924(c)’s residual clause is constitutionally vague, rejecting a “case-specific” approach favored by the government. This stemmed from the fact that the clause refers to an “offense” involving a “substantial risk of physical force,” a definition that’s inherently broad. \n\nThe Court referenced *Stokeling*, where it affirmed that a burglary involving “remaining” unlawfully in a structure – like a vehicle designed for overnight accommodation – qualifies as an ACCA predicate offense. Similarly, in *Quarles*, the Court unanimously held that remaining unlawfully in a dwelling constitutes burglary under Michigan’s law, emphasizing the continuous nature of “remaining.”  *Stitt* expanded on this, clarifying that breaking into a plane, boat, or truck designed for overnight accommodation *is* burglary. \n\nFurthermore, the Court addressed the *Sims* case, overturning a lower court’s decision that an Arkansas residential burglary statute did not qualify as an ACCA predicate. The Court affirmed that the ACCA’s generic burglary definition includes entry or remaining in a structure with the intent to commit a crime, aligning with the understanding of burglary as of 1986, when the ACCA was enacted.",
+      "prompt_tokens": 2075,
+      "output_tokens": 329,
+      "seconds": 3.87,
+      "cut_off": false
+    },
+    {
+      "text": "This report addresses several key legal issues concerning constitutional rights and criminal sentencing. The Supreme Court affirmed the Eleventh Circuit’s ruling that the Florida robbery statute, utilizing the federal’s Accumulated Criminal Career (ACC)A, qualifies as a crime of violence, despite initial disagreement from the district court. Justice Thomas argued that the statute’s elements clause encompassed robbery offenses requiring force to overcome resistance, mirroring common-law robbery definitions. The Court also addressed the incorporation of the Eighth Amendment’s Excessive Fines Clause, holding it binds state courts through the Fourteenth Amendment. \n\nFurthermore, the Court examined the case of *Timbs v. Indiana*, where the use of forfeiture proceeds from an illegal drug operation to purchase a luxury vehicle was deemed an Excessive Fine violating the Eighth Amendment. Finally, the Court addressed the case of *Haymond*, finding that a federal court’s imposition of a mandatory minimum term of imprisonment for revoking supervised release based on a preponderance of evidence violated the Sixth and Fifth Amendments. Justice Gorsuch, joined by others, argued that this approach bypassed the jury trial and proof beyond a reasonable doubt standards. \n\nLastly, the Court ruled that time served in state pretrial detention tolls the running of federal supervised release terms, aligning with existing precedent established in *Mont v. United States*.",
+      "prompt_tokens": 2076,
+      "output_tokens": 261,
+      "seconds": 3.2,
+      "cut_off": false
+    },
+    {
+      "text": "On March 21, 2017, Mont was sentenced to six years in federal prison by the U.S. District Court after a state trial court sentence, following revocation of his supervised release. This occurred 15 days after his supervised release term expired. The Sixth Circuit affirmed this decision, citing precedent regarding imprisonment during a conviction for a federal, state, or local crime. The key legal point was that a term of supervised release did not run while a person was imprisoned, unless the imprisonment was less than 30 days.\n\nThe Supreme Court intervened, ruling that Mont was “imprisoned” even after his conviction, and that his pretrial detention “tolled” his supervised release. Justice Thomas argued against a windfall, stating that satisfying a prison sentence and supervised release with the same pretrial detention was an “exceedingly odd” construction of the statute. The Court also examined two cases: *Rehaif v. United States*, which established that a foreign national unlawfully present in the U.S. must know both that they possess a firearm and that they are unlawfully present, and *Gundy v. United States*, which upheld the Attorney General’s authority to apply SORNA to pre-Act offenders. \n\nIn *Rehaif*, the Court reversed the conviction due to an erroneous jury instruction, requiring proof of both knowledge of status and firearm possession. The Court addressed concerns about potential consequences for unlawful firearm possession convictions, particularly those involving foreign nationals and minor penalties. Finally, the Court upheld the Attorney General’s authority to issue SORNA regulations.",
+      "prompt_tokens": 2066,
+      "output_tokens": 321,
+      "seconds": 3.81,
+      "cut_off": false
+    },
+    {
+      "text": "The Supreme Court affirmed the Second Circuit’s ruling that Gundy violated SORNA by failing to register as a sex offender after being convicted of a state sex offense while on federal supervised release. Gundy, a convicted sex offender, was initially sentenced to two years in a Maryland prison following a state conviction, then transferred to a federal correctional facility for service of his sentence. He failed to register under SORNA while in either facility. Subsequently, he was charged with interstate travel without registration. The Court rejected Gundy’s arguments, citing the Attorney General’s authority to require pre-Act offenders to register as soon as feasible. Justice Kagan, joined by Justices Ginsburg, Breyer, and Sotomayor, argued that the delegation to the Attorney General was a reasonable and confining policy statement. Justice Alito, joined by Justices Thomas and Gorsuch, affirmed the ruling, emphasizing the importance of adhering to established precedent and cautioning against expansive interpretations of executive authority. \n\nIn a separate case, the Court upheld the dual sovereignty doctrine, allowing both state and federal prosecutions for the same offense, citing precedent dating back to the 19th century.  Furthermore, the Court ruled that a suspect’s loss of consciousness following a probable cause arrest for drunk driving almost always qualifies for the exigent circumstances exception to the Fourth Amendment’s warrant requirement, citing concerns about highway safety and the rapid dissipation of alcohol in the blood.",
+      "prompt_tokens": 2039,
+      "output_tokens": 289,
+      "seconds": 3.5,
+      "cut_off": false
+    },
+    {
+      "text": "This collection of Supreme Court cases addresses Fourth Amendment protections against unreasonable searches and seizures, and the statute of limitations for Section 1983 claims alleging constitutional violations. In the *Bartlett* case, the Court ruled that police could conduct a warrantless blood test based on probable cause a driver is drunk, even if there’s no time to secure a warrant, finding this justified under the exigency doctrine. Justices Alito, Thomas, Ginsburg, and Kagan agreed, while Justice Gorsuch dissented, arguing for a more thorough lower court review. The case hinged on whether the officers could reasonably judge a warrant application wouldn’t interfere with the immediate need to address the driver’s condition. The Court also addressed a Section 1983 claim, stating that a plaintiff must demonstrate a deprivation of constitutional rights, procedural compliance, and overcome qualified immunity. \n\nThe *McDonough* case centered on a former election commissioner’s claim of malicious prosecution and fabrication of evidence. The Supreme Court clarified that the statute of limitations for due process fabrication claims begins when the claimant becomes aware of the fabrication, aligning it with common-law principles governing analogous torts. The Court emphasized the need to avoid parallel criminal and civil proceedings and the risk of inconsistent results. Finally, in *Douglas v. Emmons*, the Court reversed the Ninth Circuit’s ruling that Officer Craig was entitled to qualified immunity, emphasizing the need for closely analogous circumstances when establishing a “clearly established” constitutional right.",
+      "prompt_tokens": 2068,
+      "output_tokens": 300,
+      "seconds": 3.67,
+      "cut_off": false
+    },
+    {
+      "text": "The U.S. Supreme Court reversed the Idaho Court of Appeals and Supreme Court’s decision regarding Garza, finding that his plea agreements did not automatically preclude ineffective assistance of counsel. Justice Sotomayor ruled that a notice of appeal is a ministerial act and that counsel’s failure to follow Garza’s request to appeal constituted professionally unreasonable behavior, particularly given prior precedent.",
+      "prompt_tokens": 947,
+      "output_tokens": 76,
+      "seconds": 1.1,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The 2018 Supreme Court term presented a diverse range of criminal law cases, primarily revolving around sentencing, constitutional rights, and ambiguities within federal statutes. The Court’s decisions, as outlined in this report, largely focused on clarifying existing legal precedents and addressing novel challenges presented by evolving criminal justice practices.\n\nA significant portion of the term was dedicated to reviewing capital punishment cases, notably *Ford v. Wainwright* and *Panetti v. Quarterman*, which grappled with the Eighth Amendment’s application to individuals with diminished mental capacity. The Court consistently permitted execution where an inmate retained a basic understanding of their punishment, even if memory faded, as exemplified by the rulings in *Madison v. Alabama* and *Bucklew v. Precythe*. *Bucklew v. Precythe* reaffirmed the Baze-Glossip standards for lethal injection challenges, emphasizing the comparison of suffering levels and rejecting arguments based on a readily available alternative. \n\nThe Court also addressed complex issues surrounding firearms and sex offender laws. In *Moore v. Texas*, the Court established that a state’s repeated attempts to invalidate an intellectual disability determination did not alter the outcome, highlighting the importance of established precedent. The Court’s scrutiny of Section 924(c) of the Armed Career Criminal Act (ACCA) – particularly in cases like *United States v. Davis*, *Stokeling v. United States*, *Quarles v. United States*, *Stitt* and *Sims* – resulted in a ruling that the “residual clause” is constitutionally vague. The Court relied on the definition of “offense” involving a “substantial risk of physical force” to justify this determination. Cases like *Stokeling* and *Quarles* clarified the application of this clause to burglary offenses involving remaining unlawfully in a structure. \n\nFurthermore, the Court intervened in several sentencing disputes. The Sixth Circuit’s ruling in *Hill v. United States* was vacated due to misapplication of *Atkins* and *Moore v. United States* precedents, ultimately affirming the lower court’s decision that Mr. Bucklew did not meet the Eighth Amendment standard for his execution method. The Court’s intervention in *Mont v. United States* clarified that pretrial detention tolls the running of supervised release terms, aligning with existing precedent. \n\nBeyond these core areas, the Court addressed significant constitutional concerns. *Timbs v. Indiana* ruled that the use of forfeited drug proceeds to purchase a luxury vehicle constituted an Excessive Fine violating the Eighth Amendment. The Court also addressed the case of *Haymond*, finding that a mandatory minimum term of imprisonment for revoking supervised release based on a preponderance of evidence violated the Sixth and Fifth Amendments. \n\nFinally, the Court reaffirmed the dual sovereignty doctrine, allowing both state and federal prosecutions for the same offense, and clarified the exigent circumstances exception to the Fourth Amendment’s warrant requirement in cases involving loss of consciousness during a probable cause arrest. The *Bartlett* case, concerning warrantless blood tests for drunk driving, underscored the Court’s willingness to uphold law enforcement’s ability to act swiftly in situations of immediate danger.",
+    "prompt_tokens": 2270,
+    "output_tokens": 645,
+    "seconds": 7.22,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2872,
+    "sentences": 89,
+    "text": "This report summarizes twenty criminal law cases decided by the United States Supreme Court during its 2018 term, revealing the Court’s focus on sentencing, pretrial issues, and congressional intent. The term saw a consistent reliance on existing precedent, particularly in capital punishment cases.\n\nThe majority of the cases centered on sentencing issues. Twelve cases dealt with capital punishment, violent crime enhancements, supervised release, and excessive fines. Notably, the Court largely dismissed capital punishment cases, holding that the defendant in *Flowers v. Mississippi* had been subjected to a racially motivated prosecutorial strategy that invalidated the Batson challenge. The Court found that the state’s repeated attempts to exclude African-American jurors demonstrated discriminatory intent, ultimately overturning Flowers’ conviction. Similarly, in *Madison v. Alabama*, the Court acknowledged the inmate’s deteriorating mental condition but ruled that his inability to understand the execution process did not automatically bar his execution, emphasizing the requirement that he “reach a ‘rational understanding’ of why the State wants to execute him.” The Court’s decision in *Moore v. Texas* upheld the state’s resubmission of an intellectual disability analysis, confirming that a previously rejected assessment did not change the outcome. Finally, the Court affirmed the application of *Bucklew v. Precythe*, stating that the state’s method of execution – nitrogen hypoxia – must be demonstrably less painful than other methods, a standard Bucklew had failed to meet.\n\nFive cases addressed pretrial questions, primarily concerning drunk driving, double jeopardy, and lawsuits against law enforcement officers. The Court examined the intent behind firearms regulations and sex offender restrictions in two separate decisions. The *Flowers* case, in particular, highlighted the critical importance of the Batson test in ensuring fair jury selection. The Court’s emphasis on racial bias in the prosecution’s peremptory challenges underscored the ongoing struggle to eliminate discriminatory practices within the criminal justice system.\n\nFinally, the term concluded with an ineffective assistance of counsel decision. This case, concerning an inmate’s claim that his lawyer failed to adequately challenge his sentence, further emphasized the crucial role of competent legal representation in capital cases.\n\nThroughout the term, the Court consistently prioritized established precedent. In *Shoop v. Hill*, the Court reaffirmed that the exception to habeas relief for state inmates only applies to precedents in place at the time of the state proceedings. This demonstrated a commitment to upholding state court decisions and limiting federal intervention. \n\nThe decisions in *Ford v. Wainwright* and *Panetti v. Quarterman* were pivotal in defining the scope of the Eighth Amendment’s protection against cruel and unusual punishment in death penalty cases. The Court’s ruling in *Madison v. Alabama* acknowledged the possibility of executing an inmate with a deteriorating mental condition, but only if he could still understand the rationale behind his execution, while simultaneously rejecting the argument that a simple memory loss automatically warranted a stay of execution. \n\nThe *Moore v. Texas* decision highlighted the Court’s rigorous standards for assessing intellectual disability, emphasizing the need for a comprehensive clinical evaluation that considers adaptive deficits and the onset of those deficits during the defendant’s minority. \n\nFinally, the Court’s decision in *Hill v. United States* underscored the importance of adhering to established legal precedent when determining a prisoner’s competency for execution, reaffirming that federal courts cannot grant habeas relief based on “clearly established” Supreme Court precedent when the precedent is established after the state proceedings concluded.",
+    "prompt_tokens": 2951,
+    "output_tokens": 701,
+    "seconds": 8.03,
+    "cut_off": false
+  }
+}

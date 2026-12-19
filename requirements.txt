@@ -67,3 +67,4 @@ tzdata==2026.5
 urllib3==2.8.0
 xxhash==4.0.1
 yarl==1.25.1
+rouge-score==0.1.2

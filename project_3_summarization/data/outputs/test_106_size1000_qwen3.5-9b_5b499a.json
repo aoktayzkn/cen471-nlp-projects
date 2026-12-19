@@ -1,0 +1,196 @@
+{
+  "doc_id": 106,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "presence_penalty": 0,
+    "think": false,
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1100,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 777,
+      "sentences": 24
+    },
+    {
+      "tokens": 972,
+      "sentences": 20
+    },
+    {
+      "tokens": 998,
+      "sentences": 22
+    },
+    {
+      "tokens": 983,
+      "sentences": 25
+    },
+    {
+      "tokens": 981,
+      "sentences": 29
+    },
+    {
+      "tokens": 977,
+      "sentences": 27
+    },
+    {
+      "tokens": 970,
+      "sentences": 26
+    },
+    {
+      "tokens": 962,
+      "sentences": 25
+    },
+    {
+      "tokens": 987,
+      "sentences": 35
+    },
+    {
+      "tokens": 987,
+      "sentences": 27
+    },
+    {
+      "tokens": 966,
+      "sentences": 24
+    },
+    {
+      "tokens": 993,
+      "sentences": 18
+    },
+    {
+      "tokens": 949,
+      "sentences": 22
+    },
+    {
+      "tokens": 704,
+      "sentences": 15
+    }
+  ],
+  "map": [
+    {
+      "text": "CBP's Border Patrol secures northern land borders via eight sectors and 49 stations, while AMO handles air and marine domains through three branches with 16 units. Supporting offices include Facilities and Asset Management, OIT managing IT networks and field support, and Intelligence providing geospatial data and field groups in Washington and Michigan to aid border security.",
+      "prompt_tokens": 856,
+      "output_tokens": 73,
+      "seconds": 1.68,
+      "cut_off": false
+    },
+    {
+      "text": "Figure 3 details Border Patrol and AMO resources like surveillance towers, sensors, radar, aircraft, vehicles, fencing, and detention facilities. CBP collaborates via task forces, grants like Operation Stonegarden, and centers such as the Northern Border Coordination Center. Partnerships include the Border Enforcement Security Task Force, Puget Sound Regional Coordinating Mechanism with the Coast Guard, DHS Science and Technology Directorate projects, and Canadian agencies through the Cross-Border Law Enforcement Advisory Committee and Integrated Border Enforcement Team Program to combat illicit activity.",
+      "prompt_tokens": 1048,
+      "output_tokens": 108,
+      "seconds": 2.32,
+      "cut_off": false
+    },
+    {
+      "text": "CBP and Canadian officials coordinate intelligence sharing to address northern border threats, primarily contraband smuggling like illicit drugs and currency, which accounted for 2% of total seizures from 2013 to 2017. Illegal immigration remains a bidirectional threat, with 14,319 apprehensions between 2013 and 2017; 61% entered from Mexico while 19% entered from Canada. Alien smuggling organizations also operate in the region, and CBP faces staffing challenges despite identified actions.",
+      "prompt_tokens": 1074,
+      "output_tokens": 114,
+      "seconds": 2.44,
+      "cut_off": false
+    },
+    {
+      "text": "Border Patrol and AMO officials identified staffing and resource challenges limiting northern border enforcement. Competing southwest priorities, including Executive Order 13767, may hinder addressing these issues. DHS released a Northern Border Strategy in June 2018, with an implementation plan pending. Staffing gaps affect agent availability, safety, and mission frequency due to duties, vacancies, and recruitment difficulties.",
+      "prompt_tokens": 1062,
+      "output_tokens": 80,
+      "seconds": 1.9,
+      "cut_off": false
+    },
+    {
+      "text": "CBP agents supported hurricane recovery in 2017 and Super Bowl security in 2018. Recruitment efforts include relocation incentives and a 2019 budget plan to assign new agents to the southwest border. Staffing initiatives address northern border needs via operational mobility and resident agent programs. Radar and surveillance gaps along the northern border are being addressed through DoD technology tests, maritime radar deployments, and a 2017 Canada radar data sharing pilot.",
+      "prompt_tokens": 1060,
+      "output_tokens": 96,
+      "seconds": 2.16,
+      "cut_off": false
+    },
+    {
+      "text": "Officials identified system outages, outdated IT infrastructure, and inadequate bandwidth affecting detainee processing and BigPipe usage. OIG found financial constraints prevented replacing expired equipment. CBP plans network upgrades and VPN pilots. Tactical radio coverage gaps and dead spots hinder secure communications, prompting repeater deployments. Limited barriers, road access, and facility space pose safety risks, while aging vehicles lack full replacement funding despite annual allocations.",
+      "prompt_tokens": 1055,
+      "output_tokens": 82,
+      "seconds": 1.92,
+      "cut_off": false
+    },
+    {
+      "text": "Border Patrol officials noted harsh northern climates strain vehicles and lack reporting technology, though a contract for installation was awarded in August 2018. DHS plans a Northern Border Strategy implementation by 2019 for fiscal years 2020 to 2024. However, resource allocation prioritizes the southwest border per Executive Order 13767, and current performance measures do not specifically assess effectiveness securing the northern border between ports of entry.",
+      "prompt_tokens": 1047,
+      "output_tokens": 95,
+      "seconds": 2.13,
+      "cut_off": false
+    },
+    {
+      "text": "AMO reports air mission launch rates across all borders, excluding specific northern border data. Border Patrol prioritizes southwest border operational control measures for fiscal year 2019, planning northern border implementation in fiscal year 2020. Despite 2012 recommendations, the audit closed related issues in September 2017 due to incomplete coverage and strategic plan uncertainty.",
+      "prompt_tokens": 1036,
+      "output_tokens": 77,
+      "seconds": 1.85,
+      "cut_off": false
+    },
+    {
+      "text": "The report recommends that Border Patrol and Air and Marine Operations develop performance measures to assess northern border security between ports of entry. DHS concurred with both recommendations. Border Patrol plans to apply operational control measures, while AMO will seek approval for a new metric. The study involved interviews with DHS and CBP officials, site visits across multiple U.S. states and Canadian provinces, and reviews of threat analyses from 2017 and 2018.",
+      "prompt_tokens": 1062,
+      "output_tokens": 93,
+      "seconds": 2.16,
+      "cut_off": false
+    },
+    {
+      "text": "The review analyzed Border Patrol apprehension and seizure data from 2013 to 2017, confirming its reliability through testing and interviews. Officials assessed staffing, resources, and capability gaps across eight northern sectors and three AMO branches using September 2018 data. The team also examined performance measures, geospatial intelligence strategies, and sector profiles compiled from Census Bureau estimates and Border Patrol documentation to address specific security questions.",
+      "prompt_tokens": 1063,
+      "output_tokens": 90,
+      "seconds": 2.07,
+      "cut_off": false
+    },
+    {
+      "text": "The analysis categorizes apprehensions by citizenship and entry status, including inadmissible entries from Canada and Mexico, and drug seizures by type and quantity. Data reliability was confirmed through testing, reviews, and interviews covering fiscal years 2013 through 2017. The audit, conducted from October 2017 to March 2019, utilized sufficient evidence to support findings, with the nonsensitive report prepared for public release between March and June 2019.",
+      "prompt_tokens": 1043,
+      "output_tokens": 101,
+      "seconds": 2.24,
+      "cut_off": false
+    },
+    {
+      "text": "The report profiles eight U.S. Border Patrol sectors along the northern border and details Air and Marine Operations (AMO) missions from 2013 to 2017. AMO's Northern Region utilized 14 percent of flight hours and 22 percent of float hours. Specific branches, such as Bellingham and Great Lakes, conducted missions resulting in hundreds of apprehensions, arrests, and drug seizures including methamphetamine, cocaine, heroin, and marijuana. CBP established a new committee in February 2018 to audit asset utilization and ensure alignment with security priorities.",
+      "prompt_tokens": 1074,
+      "output_tokens": 121,
+      "seconds": 2.58,
+      "cut_off": false
+    },
+    {
+      "text": "AMO's Manassas Air Branch in Virginia operated three units with 35 authorized positions as of September 2018. From fiscal years 2013 to 2017, missions yielded 57 apprehensions, 1,347 arrests, and 472 drug seizures. Irregular northbound migration to Canada rose sharply in 2017, with 20,000 interceptions reported by the Royal Canadian Mounted Police, primarily in Quebec.",
+      "prompt_tokens": 1025,
+      "output_tokens": 104,
+      "seconds": 2.28,
+      "cut_off": false
+    },
+    {
+      "text": "Irregular northbound migrants bypassing the 2002 Safe Third Country Agreement can remain in Canada for asylum, a trend driven by perceived policy differences and visa fraud concerns. Rejected claimants may subsequently attempt illegal reentry into the U.S., as seen in April 2018 incidents.",
+      "prompt_tokens": 779,
+      "output_tokens": 63,
+      "seconds": 1.5,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The report outlines the organizational structure and operational scope of U.S. Customs and Border Protection (CBP) along the northern land borders and in the air and marine domains. CBP's Border Patrol secures the northern land borders through eight sectors and 49 stations, while Air and Marine Operations (AMO) manages the air and marine environments via three branches comprising 16 units. These primary operational entities are supported by specialized offices including Facilities and Asset Management, the Office of Information Technology which oversees IT networks and field support, and an Intelligence division that provides geospatial data and maintains field groups in Washington and Michigan. The text details the extensive resources deployed, such as surveillance towers, sensors, radar systems, aircraft, vehicles, fencing, and detention facilities. Collaboration is facilitated through various task forces, grants like Operation Stonegarden, and centers such as the Northern Border Coordination Center. Strategic partnerships extend to federal agencies like the Coast Guard and the DHS Science and Technology Directorate, as well as international cooperation with Canadian agencies through the Cross-Border Law Enforcement Advisory Committee and the Integrated Border Enforcement Team Program to combat illicit activities.\n\nThe analysis of threats and operational data from 2013 to 2017 reveals that contraband smuggling, particularly illicit drugs and currency, accounted for 2% of total seizures during this period. Illegal immigration remains a significant bidirectional threat, with 14,319 apprehensions recorded between 2013 and 2017; notably, 61% of these entries originated from Mexico while 19% came from Canada. The report highlights that alien smuggling organizations operate in the region, creating complex security challenges. Despite identified actions, CBP faces persistent staffing challenges that limit enforcement capabilities. Competing priorities, specifically Executive Order 13767 which directs resources toward the southwest border, may hinder the ability to fully address northern border issues. In response to these challenges, DHS released a Northern Border Strategy in June 2018, though an implementation plan was still pending at the time of the report. Staffing gaps affect agent availability, safety, and mission frequency due to vacancies and recruitment difficulties, prompting initiatives like operational mobility and resident agent programs.\n\nSignificant infrastructure and resource constraints are identified as major impediments to effective border security. Officials noted system outages, outdated IT infrastructure, and inadequate bandwidth that negatively impact detainee processing and the usage of the BigPipe system. Financial constraints prevented the replacement of expired equipment, although CBP plans network upgrades and VPN pilots. Tactical radio coverage gaps and dead spots hinder secure communications, leading to plans for repeater deployments. Physical limitations such as limited barriers, road access issues, and insufficient facility space pose safety risks, while aging vehicles lack full replacement funding despite annual allocations. The harsh northern climate further strains vehicle fleets and limits the use of reporting technology, though a contract for installation was awarded in August 2018. AMO data shows that its Northern Region utilized 14 percent of flight hours and 22 percent of float hours, with specific branches like Bellingham and Great Lakes conducting missions resulting in hundreds of apprehensions and drug seizures. The report concludes with recommendations that Border Patrol and AMO develop specific performance measures to assess northern border security between ports of entry, a request to which DHS concurred. The audit, conducted from October 2017 to March 2019, utilized sufficient evidence including interviews, site visits, and data reviews to support its findings, with the nonsensitive report prepared for public release between March and June 2019.",
+    "prompt_tokens": 1376,
+    "output_tokens": 732,
+    "seconds": 12.69,
+    "cut_off": false
+  },
+  "baseline": {
+    "input_tokens": 2800,
+    "sentences": 67,
+    "text": "Customs and Border Protection serves as the nation's largest federal law enforcement agency, with its Border Patrol and Air and Marine Operations (AMO) acting as the primary uniformed arms responsible for securing U.S. borders between ports of entry across air, land, and maritime environments. Along the northern border, Border Patrol holds primary responsibility for land security, with its jurisdiction divided into eight sectors including Blaine, Spokane, Havre, Grand Forks, Detroit, Buffalo, Swanton, and Houlton. Each sector contains multiple stations, totaling 49 stations along the northern border, where agents patrol international land borders and waterways to prevent the illegal trafficking of people, narcotics, and contraband. Complementing these efforts, AMO secures the air, marine, and land domains through three branches located in Bellingham, Washington; the Great Lakes region in Michigan; and Manassas, Virginia. These branches operate seven air units and nine marine units, employing Air Interdiction Agents who pilot aircraft and Marine Interdiction Agents who operate vessels to conduct surveillance and investigative activities aimed at interdicting smuggled goods.\n\nSupporting these frontline operations are several key offices within CBP, including the Office of Facilities and Asset Management, which oversees real and personal property portfolios such as facilities and vehicle fleets, and the Office of Information and Technology, which manages the agency's technology infrastructure. The Office of Information and Technology provides critical day-to-day field support through Field Technology Officers who repair equipment, upgrade systems, respond to cybersecurity incidents, and deploy new technologies to enhance mission readiness. Additionally, the Office of Intelligence develops a cohesive intelligence enterprise that supports border security while facilitating legitimate trade and travel. Its Field Intelligence Division provides current intelligence to law enforcement personnel and includes two field intelligence groups responsible for the northern border in Washington and Michigan. Through the National Border Geospatial Intelligence Strategy, this office also produces geospatial intelligence products to help identify areas of potential illicit cross-border activity. To secure the border, CBP utilizes a wide array of resources illustrated in the report, including remote video surveillance systems, unattended ground sensors, radar systems, IT and communication networks, various aircraft and vehicles, tactical infrastructure like fencing and roads, and specialized facilities such as detention centers and forward operating bases.\n\nCBP enhances its security efforts through extensive collaborative initiatives involving federal, state, local, and international partners. The Air and Marine Operations Center coordinates with various law enforcement agencies to track and interdict suspect aviation and maritime activity, while the Northern Border Coordination Center serves as a centralized hub for information sharing among the eight northern border sectors and domestic and international partners. The agency also administers the Operation Stonegarden Grant Program to provide funding to state, local, and tribal agencies for joint border security activities, including reimbursement for overtime costs and equipment purchases. Agents frequently serve as task force officers in joint operations led by U.S. Immigration and Customs Enforcement to dismantle transnational criminal organizations. International cooperation is facilitated through mechanisms like the Puget Sound Regional Coordinating Mechanism with the U.S. Coast Guard and the Cross-Border Law Enforcement Advisory Committee and Integrated Border Enforcement Team Program with Canadian agencies. These partnerships focus on mutual national security threats, real-time intelligence sharing, and coordinated operations to combat illicit cross-border activity. Threat analysis indicates that contraband smuggling, particularly the bidirectional flow of illicit drugs, remains the most common threat, followed by violations of immigration and travel controls. Data from fiscal years 2013 through 2017 shows that while a small percentage of total drug seizures occurred along the northern border, illegal immigration is frequently bidirectional, with the majority of apprehended individuals having entered from Mexico before traveling to the northern border. Alien smuggling organizations also operate in the region, utilizing private residences for staging illegal entries. Despite identifying these threats and implementing actions to address staffing and resource challenges, CBP officials note that agent availability limits enforcement activities across all sectors and branches, presenting ongoing operational constraints.",
+    "prompt_tokens": 2880,
+    "output_tokens": 802,
+    "seconds": 14.72,
+    "cut_off": false
+  }
+}

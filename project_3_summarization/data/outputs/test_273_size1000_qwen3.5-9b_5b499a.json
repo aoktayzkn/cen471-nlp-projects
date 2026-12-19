@@ -1,0 +1,185 @@
+{
+  "doc_id": 273,
+  "split": "test",
+  "chunk_size": 1000,
+  "settings": {
+    "model": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "presence_penalty": 0,
+    "think": false,
+    "ollama_version": "ollama version is 0.35.1",
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "final_words": 500,
+    "final_num_predict": 1100,
+    "input_budget": 2896,
+    "map_words_per_token": 0.05,
+    "section_system": "You summarize one section of a long government report. Keep the key facts: names, cases, numbers, dates, decisions and conclusions. Use only information found in the section. Write plain paragraphs without headings, bullet points or introductory phrases.",
+    "final_system": "You write the summary of a long government report. Cover the main points from the beginning, the middle and the end of the text. Use only information found in the text. Write plain paragraphs without headings, bullet points or introductory phrases."
+  },
+  "chunks": [
+    {
+      "tokens": 997,
+      "sentences": 28
+    },
+    {
+      "tokens": 974,
+      "sentences": 23
+    },
+    {
+      "tokens": 978,
+      "sentences": 23
+    },
+    {
+      "tokens": 976,
+      "sentences": 27
+    },
+    {
+      "tokens": 986,
+      "sentences": 32
+    },
+    {
+      "tokens": 989,
+      "sentences": 29
+    },
+    {
+      "tokens": 976,
+      "sentences": 27
+    },
+    {
+      "tokens": 968,
+      "sentences": 28
+    },
+    {
+      "tokens": 993,
+      "sentences": 29
+    },
+    {
+      "tokens": 975,
+      "sentences": 36
+    },
+    {
+      "tokens": 981,
+      "sentences": 22
+    },
+    {
+      "tokens": 970,
+      "sentences": 22
+    },
+    {
+      "tokens": 564,
+      "sentences": 9
+    }
+  ],
+  "map": [
+    {
+      "text": "Records form the basis of open government, requiring federal agencies to preserve documentation of their operations under the Federal Records Act. NARA oversees this process, issuing guidance and managing historic records. A 2016 directive mandated electronic recordkeeping, requiring email management by December 2016 and full electronic management by December 2019. Agencies must submit annual reports detailing compliance, maintain system inventories, and instruct staff on record retention and disposal.",
+      "prompt_tokens": 1074,
+      "output_tokens": 93,
+      "seconds": 2.08,
+      "cut_off": false
+    },
+    {
+      "text": "Electronic records require scheduling and specific retention policies, with the 2014 FRA Amendments mandating copies to official accounts within 20 days. While most agencies complied, NSF and OPM initially failed requirements regarding unscheduled records and Senior Agency Official designation. NSF and OPM later concurred with recommendations, completing plans and designating officials, verified by February 2017.",
+      "prompt_tokens": 1049,
+      "output_tokens": 80,
+      "seconds": 1.88,
+      "cut_off": false
+    },
+    {
+      "text": "Fourteen of seventeen agencies established records management programs, while three, including the Marine Mammal Commission, plan future compliance. Thirteen agencies submitted comprehensive records lists to the Archivist, but four, such as OMB, submitted only partial lists. Agencies risk maintaining irrelevant records without full compliance. The Managing Government Records Directive mandated electronic record management by December 2016 and 2019, requiring NARA to issue revised guidance for transferring and managing electronic records.",
+      "prompt_tokens": 1054,
+      "output_tokens": 97,
+      "seconds": 2.16,
+      "cut_off": false
+    },
+    {
+      "text": "Twelve of fourteen agencies with established records management programs described efforts to manage permanent electronic records in electronic format per directive requirements. Thirteen agencies incorporated electronic records into their overall programs, though OMB lacked evidence. Only three maintained full electronic system inventories, while others partially addressed or failed to document technical characteristics, increasing risks of record loss.",
+      "prompt_tokens": 1050,
+      "output_tokens": 68,
+      "seconds": 1.69,
+      "cut_off": false
+    },
+    {
+      "text": "Two agencies, EAC and OPM, lack plans for permanent electronic records. Of 14 agencies, eight addressed recordkeeping functionalities, one partially did, and five failed to address them despite claims of compliance. Seven agencies included all controls, six partially did, and one did not address requirements. Most agencies lacked implementation timeframes, increasing risks of unreliable record access and retrieval.",
+      "prompt_tokens": 1062,
+      "output_tokens": 77,
+      "seconds": 1.85,
+      "cut_off": false
+    },
+    {
+      "text": "Thirteen agencies managed permanent and temporary email records, while Commerce failed to address this requirement despite using an email system. Nine agencies issued retention instructions, though OPIC, OPM, NSF, OMB, and ONDCP had gaps regarding calendars, drafts, or evidence. Twelve agencies had policies for non-official messaging, but AFRH and EAC lacked written documentation. Without these measures, agencies risk losing access to emails, metadata, and official records needed for business.",
+      "prompt_tokens": 1066,
+      "output_tokens": 97,
+      "seconds": 2.17,
+      "cut_off": false
+    },
+    {
+      "text": "NARA failed to ensure high-risk small and micro agencies from 2017 self-assessments took corrective actions. Although NARA provided helpful guidance and assistance, it did not require these four high-risk agencies to develop improvement plans or monitor progress. Consequently, NARA cannot confirm these agencies manage electronic records according to regulations, and some agencies may still fail to meet statutory requirements.",
+      "prompt_tokens": 1052,
+      "output_tokens": 78,
+      "seconds": 1.87,
+      "cut_off": false
+    },
+    {
+      "text": "NARA issued 42 recommendations to 15 agencies, urging the Archivist to require high-risk small and micro agencies to develop corrective plans and monitor progress. NARA concurred with all findings, while six of 17 other agencies agreed with recommendations, with the CFPB, Commerce, NASA, NSF, OPM, and the Udall Foundation committing to specific actions by December 2020 or June 2021 to address electronic recordkeeping weaknesses.",
+      "prompt_tokens": 1041,
+      "output_tokens": 99,
+      "seconds": 2.2,
+      "cut_off": false
+    },
+    {
+      "text": "OPM plans to issue a digitization strategic plan in FY 2020 and update disposition schedules in FY 2021. The Udall Foundation agreed, targeting infrastructure completion in September 2020 and a formal policy in March 2021. Five agencies did not explicitly agree or disagree but provided technical comments or implementation plans, while seven others submitted no comments.",
+      "prompt_tokens": 1071,
+      "output_tokens": 81,
+      "seconds": 1.91,
+      "cut_off": false
+    },
+    {
+      "text": "GAO staff contributed to this report assessing 17 selected agencies regarding electronic recordkeeping compliance and NARA assistance. From 95 potential agencies, two non-executive branches were excluded, leaving 93; 17 were randomly chosen to ensure category representation. The review analyzed policies, procedures, and documentation against Federal Records Act requirements, including email management and permanent records, while verifying December 31, 2016, deadline submissions. Interviews and follow-ups determined implementation status, and NARA's guidance was evaluated for its role in assisting agencies with electronic records management.",
+      "prompt_tokens": 1047,
+      "output_tokens": 119,
+      "seconds": 2.53,
+      "cut_off": false
+    },
+    {
+      "text": "From March 2018 to February 2020, auditors interviewed NARA officials and 17 agencies, reviewed self-assessments, and used OMB definitions to categorize agencies. Based on this audit, 40 recommendations were issued to 14 of the 17 agencies. Specific actions include establishing inventory timeframes, updating policies for electronic systems, implementing preservation mechanisms, and defining rules for personal email use within 20 days.",
+      "prompt_tokens": 1058,
+      "output_tokens": 97,
+      "seconds": 2.18,
+      "cut_off": false
+    },
+    {
+      "text": "Recommendations 14 through 33 direct various federal agency heads, including the FTC, NASA, NSF, OMB, and OPM, to establish time frames for updating electronic information system inventories, ensuring records schedules are current for NARA, and implementing policies for email retention, preservation mechanisms, and system functionalities to maintain record reliability and retrievability.",
+      "prompt_tokens": 1047,
+      "output_tokens": 74,
+      "seconds": 1.81,
+      "cut_off": false
+    },
+    {
+      "text": "Recommendations 34-42 direct CEOs of the Overseas Private Investment Corporation, Peace Corps, and Udall Foundation to establish timelines for inventorying electronic systems, updating recordkeeping policies, and implementing specific controls for reliability, usability, and preservation.",
+      "prompt_tokens": 641,
+      "output_tokens": 52,
+      "seconds": 1.25,
+      "cut_off": false
+    }
+  ],
+  "reduce_rounds": [],
+  "final": {
+    "text": "The foundation of open government relies on comprehensive records, necessitating that federal agencies preserve documentation of their operations in accordance with the Federal Records Act. The National Archives and Records Administration (NARA) oversees this critical process by issuing guidance and managing historic records. A significant regulatory shift occurred with a 2016 directive that mandated electronic recordkeeping, setting specific deadlines for email management by December 2016 and full electronic management by December 2019. To ensure adherence, agencies are required to submit annual reports detailing their compliance status, maintain inventories of their systems, and instruct staff on proper record retention and disposal procedures. Electronic records specifically require scheduling and specific retention policies, reinforced by the 2014 Federal Records Act Amendments which mandated that copies be sent to official accounts within 20 days. While the majority of agencies complied with these evolving requirements, the National Science Foundation and the Office of Personnel Management initially failed to meet requirements regarding unscheduled records and the designation of Senior Agency Officials. These agencies later concurred with recommendations, completing their plans and designating officials by February 2017.\n\nIn terms of program establishment, fourteen of the seventeen agencies assessed had established records management programs, while three, including the Marine Mammal Commission, planned for future compliance. Thirteen agencies submitted comprehensive records lists to the Archivist, whereas four, such as the Office of Management and Budget, submitted only partial lists. The Managing Government Records Directive further mandated electronic record management, requiring NARA to issue revised guidance for transferring and managing electronic records. Among the agencies with established programs, twelve described efforts to manage permanent electronic records in electronic format, though the Office of Management and Budget lacked evidence of such efforts. Only three agencies maintained full electronic system inventories, while others partially addressed or failed to document technical characteristics, thereby increasing the risks of record loss. Two agencies, the Election Assistance Commission and the Office of Personnel Management, lacked plans for permanent electronic records entirely. Of the fourteen agencies with programs, eight addressed recordkeeping functionalities, one partially did, and five failed to address them despite claims of compliance. Furthermore, seven agencies included all necessary controls, six partially did, and one did not address requirements. Most agencies lacked implementation timeframes, which increased the risks of unreliable record access and retrieval.\n\nThirteen agencies managed both permanent and temporary email records, while the Department of Commerce failed to address this requirement despite utilizing an email system. Nine agencies issued retention instructions, although OPIC, OPM, NSF, OMB, and ONDCP had gaps regarding calendars, drafts, or evidence. Twelve agencies had policies for non-official messaging, but the Armed Forces Retirement Home and the Election Assistance Commission lacked written documentation. Without these measures, agencies risk losing access to emails, metadata, and official records needed for business operations. A significant oversight was identified regarding NARA's role; NARA failed to ensure that high-risk small and micro agencies from 2017 self-assessments took corrective actions. Although NARA provided helpful guidance and assistance, it did not require these four high-risk agencies to develop improvement plans or monitor progress. Consequently, NARA could not confirm that these agencies managed electronic records according to regulations, and some agencies may still fail to meet statutory requirements.\n\nTo address these issues, NARA issued 42 recommendations to 15 agencies, urging the Archivist to require high-risk small and micro agencies to develop corrective plans and monitor progress. NARA concurred with all findings, while six of the 17 other agencies agreed with recommendations. The Consumer Financial Protection Bureau, Department of Commerce, NASA, NSF, OPM, and the Udall Foundation committed to specific actions by December 2020 or June 2021 to address electronic recordkeeping weaknesses. Specific commitments included the Office of Personnel Management planning to issue a digitization strategic plan in FY 2020 and update disposition schedules in FY 2021, and the Udall Foundation agreeing to target infrastructure completion in September 2020 and a formal policy in March 2021. Five agencies did not explicitly agree or disagree but provided technical comments or implementation plans, while seven others submitted no comments. The Government Accountability Office staff contributed to this report by assessing 17 selected agencies regarding electronic recordkeeping compliance and NARA assistance. From 95 potential agencies, two non-executive branches were excluded, leaving 93; 17 were randomly chosen to ensure category representation. The review analyzed policies, procedures, and documentation against Federal Records Act requirements, including email management and permanent records, while verifying December 31, 2016, deadline submissions. From March 2018 to February 2020, auditors interviewed NARA officials and 17 agencies, reviewed self-assessments, and used OMB definitions to categorize agencies. Based on this audit, 40 recommendations were issued to 14 of the 17 agencies. Specific actions include establishing inventory timeframes, updating policies for electronic systems, implementing preservation mechanisms, and defining rules for personal email use within 20 days. Recommendations 14 through 33 direct various federal agency heads, including the FTC, NASA, NSF, OMB, and OPM, to establish time frames for updating electronic information system inventories, ensuring records schedules are current for NARA, and implementing policies for",
+    "prompt_tokens": 1191,
+    "output_tokens": 1100,
+    "seconds": 18.56,
+    "cut_off": true
+  },
+  "baseline": {
+    "input_tokens": 2865,
+    "sentences": 71,
+    "text": "Records serve as the cornerstone of open government, underpinning the principles of transparency, participation, and collaboration. Effective management of federal agency records is essential for efficient government operations, ensuring that sufficient documentation is created, necessary records are easily located and retrieved for daily missions, and historically significant records are identified, preserved, and made available to the public. The Federal Records Act establishes the foundational requirements for managing records in federal agencies, mandating that every agency preserve documentation regarding its organization, functions, policies, decisions, procedures, and essential transactions. This preservation is necessary to protect the legal and financial rights of both the government and individuals affected by agency activities. The National Archives and Records Administration holds regulatory responsibilities for records management and general duties for archiving records. In response to a presidential memorandum to reform records management policies, the Director of the Office of Management and Budget and the Archivist of the United States jointly issued the Managing Government Records Directive. This directive aimed to create a robust framework for electronic records that complied with existing statutes and regulations, requiring agencies to eliminate paper usage and adopt electronic recordkeeping to the fullest extent possible.\n\nThe directive set specific deadlines for agencies to implement requirements related to electronic records. By December 31, 2016, federal agencies were required to manage all permanent and temporary email records in an accessible electronic format within systems that support litigation requirements. By December 31, 2019, agencies were required to manage all permanent electronic records in an electronic format to facilitate their eventual transfer and accessioning by NARA. Under the Federal Records Act and its implementing regulations, NARA oversees agency management of both temporary and permanent records used in everyday operations and ultimately takes control of permanent records deemed to have historic value. NARA's responsibilities include issuing guidance on managing electronic records, assigning appraisal archivists to each agency, providing services such as records scheduling, approving the disposition of records, providing storage facilities, conducting inspections, and reporting to Congress on the state of federal records management. To fulfill its reporting duties, NARA requires all federal agencies to submit annual reports containing a Senior Agency Official Records Management Report, a Federal Email Management Report, and a Records Management Self-Assessment.\n\nThe Federal Records Act covers documentary material regardless of physical form, necessitating that agencies adapt their practices to manage electronic files, including email messages. NARA requires agencies to maintain an inventory of all information systems, keep all federal records in its systems, and provide staff instructions on maintaining operational records and their disposition. Electronic records must be scheduled for either preservation in NARA or destruction. Specific amendments enacted in 2014 introduced disclosure requirements for official business conducted on non-official electronic messaging accounts, mandating that copies be sent to official accounts either at the time of creation or within 20 days. A previous report noted that while most major agencies had taken action in response to the directive, some, such as the National Science Foundation and the Office of Personnel Management, had not fully met all requirements. The National Science Foundation was recommended to establish a date for completing its plans for managing permanent records electronically and identifying unscheduled records, which it subsequently did. The Office of Personnel Management was recommended to designate a Senior Agency Official at the assistant secretary level, a role it later filled with its Chief Information Officer.\n\nA review of 17 selected agencies revealed varying degrees of compliance with ten key requirements. Most agencies addressed requirements related to establishing records management programs, submitting schedules, incorporating electronic records activities, and managing email records. However, agencies struggled with maintaining inventories of electronic information systems, establishing controls for those systems, and issuing specific retention requirements for email. The Federal Records Act requires agencies to establish active, continuing records management programs with comprehensive schedules. Fourteen of the 17 selected agencies had developed policies and procedures outlining their programs, while three agencies—the Marine Mammal Commission, the Presidio Trust, and the Udall Foundation—did not have active programs but indicated intentions to establish them. Regarding the submission of lists and schedules to the Archivist, thirteen agencies had submitted comprehensive lists, while four agencies—Commerce, NSF, OMB, and OPM—had only submitted partial lists and were working toward completion. Without submitting these lists, the four agencies faced risks of maintaining irrelevant records. The Managing Government Records Directive ultimately instructed agencies to manage all permanent and temporary email records in an accessible electronic format by the end of 2016 and all permanent electronic records in an electronic format by the end of 2019 to ensure transparency, efficiency, and accountability.",
+    "prompt_tokens": 2942,
+    "output_tokens": 919,
+    "seconds": 16.7,
+    "cut_off": false
+  }
+}
